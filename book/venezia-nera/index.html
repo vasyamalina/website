@@ -356,6 +356,7 @@ function sharePage(){
   window.ratePage = function(v){
     try{ localStorage.setItem(key, v); }catch(e){}
     setRating(v);
+    try{ if(window.gtag) gtag('event','rate_book',{book:location.pathname,rating:v,value:v}); }catch(e){}
   };
 })();
 
