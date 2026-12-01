@@ -55,6 +55,8 @@ html[data-theme="dark"] .nav-toggle{border-color:#2E362C !important;color:#F2F4F
 html[data-theme="dark"] .theme-toggle{border-color:#2E362C !important;color:#F2F4F0 !important}
 span[style*="width:112px"] picture{display:contents}
 img[alt="THE ACT"]{max-width:66% !important}
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+@media (max-width:760px){.svc-grid{grid-template-columns:1fr}}
 </style>
 <meta name="description" content="Schengen and UK visas handled end to end, plus a trip itinerary: application form, documents, biometrics booking. 7,000 RUB.">
 <meta property="og:type" content="website">
@@ -111,10 +113,10 @@ img[alt="THE ACT"]{max-width:66% !important}
 </section>
 <section style="max-width:1160px;margin:0 auto;padding:32px 24px 8px">
 <h2 style="margin:0 0 24px;font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(24px,6.5vw,36px)">Destinations</h2>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:20px;max-width:760px"><div style="background:#C4D2BF;border:1px solid #9CB393;border-radius:12px;padding:24px"><h3 style="margin:0 0 8px;font-size:18px">All Schengen countries</h3><p style="margin:0;color:#595959;font-size:16px">I’ll prepare and submit your application to any Schengen country: France, Italy, Spain, Germany and more.</p></div><div style="background:#C4D2BF;border:1px solid #9CB393;border-radius:12px;padding:24px"><h3 style="margin:0 0 8px;font-size:18px">United Kingdom</h3><p style="margin:0;color:#595959;font-size:16px">I’ll assemble the documents and file your UK visa application, so all that’s left for you is the biometrics visit.</p></div></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:20px"><div style="background:#C4D2BF;border:1px solid #9CB393;border-radius:12px;padding:24px"><h3 style="margin:0 0 8px;font-size:18px">All Schengen countries</h3><p style="margin:0;color:#595959;font-size:16px">I’ll prepare and submit your application to any Schengen country: France, Italy, Spain, Germany and more.</p></div><div style="background:#C4D2BF;border:1px solid #9CB393;border-radius:12px;padding:24px"><h3 style="margin:0 0 8px;font-size:18px">United Kingdom</h3><p style="margin:0;color:#595959;font-size:16px">I’ll assemble the documents and file your UK visa application, so all that’s left for you is the biometrics visit.</p></div></div>
 </section>
 <section style="max-width:1160px;margin:0 auto;padding:24px 24px 24px">
-<article style="background:#C4D2BF;border:1px solid #9CB393;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:16px;max-width:760px">
+<div class="svc-grid"><article style="background:#C4D2BF;border:1px solid #9CB393;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:16px">
 <div><span style="background:#4F7A52;color:#FFFFFF;border-radius:6px;padding:3px 10px;font-size:13px;font-weight:500">Service</span></div>
 <h2 style="margin:0;font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(22px,5.5vw,30px)">Visa application</h2>
 <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px"><span style="font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(28px,7vw,40px)">7,000 ₽</span><span style="font-size:14px;color:#595959">consular and visa-centre fees are paid separately</span></div>
@@ -123,14 +125,14 @@ img[alt="THE ACT"]{max-width:66% !important}
 <div><a href="#contacts" style="display:inline-block;background:#4F7A52;color:#FFFFFF;text-decoration:none;padding:12px 24px;border-radius:8px;font-weight:500">Order visa assistance</a></div>
 <div style="font-size:13px;color:#8C8C8C">The consulate makes the decision on a visa. I prepare your application so that everything is filed clearly and on time.</div>
 </article>
-<article style="background:#C4D2BF;border:1px solid #9CB393;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:16px;max-width:760px;margin-top:20px">
+<article style="background:#C4D2BF;border:1px solid #9CB393;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:16px">
 <div><span style="background:#4F7A52;color:#FFFFFF;border-radius:6px;padding:3px 10px;font-size:13px;font-weight:500">Service</span></div>
 <h2 style="margin:0;font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(22px,5.5vw,30px)">Trip itinerary</h2>
 <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px"><span style="font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(28px,7vw,40px)">7,000 ₽</span><span style="font-size:14px;color:#595959">a thoughtful trip plan made for you</span></div>
 <div style="font-weight:500">What the itinerary covers</div>
 <ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;color:#333333;font-size:16px"><li>How best to get there: flights and connections</li><li>Where to go and what to see</li><li>Where to eat well</li><li>Booking excursions</li><li>And the small details that make a trip feel effortless</li></ul>
 <div><a href="#contacts" style="display:inline-block;background:#4F7A52;color:#FFFFFF;text-decoration:none;padding:12px 24px;border-radius:8px;font-weight:500">Order an itinerary</a></div>
-</article>
+</article></div>
 </section>
 <section id="contacts" style="background:#B7C8B1;color:#1A1A1A;padding:88px 24px;margin-top:64px">
 <div style="max-width:880px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
