@@ -1,0 +1,18 @@
+/* Карточки, которые реагируют на наведение / касание */
+.sec-grid > div,.svc-grid > article,.svc-grid3 > article,.steps-grid > *,article:not([id]){transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s ease,border-color .3s ease}
+.sec-grid > div{position:relative}
+.sec-grid > div a::after{content:"";position:absolute;inset:0;border-radius:12px}
+.sec-grid > div a{display:inline-block;margin-left:0;transition:margin-left .3s cubic-bezier(.2,.7,.2,1)}
+@media (hover:hover){
+  .sec-grid > div:hover,.svc-grid > article:hover,.svc-grid3 > article:hover,.steps-grid > *:hover,article:not([id]):hover{transform:translateY(-6px);box-shadow:0 16px 32px rgba(30,50,35,.18);border-color:#4F7A52 !important}
+  .sec-grid > div:hover a{margin-left:5px}
+  html[data-theme="dark"] .sec-grid > div:hover,html[data-theme="dark"] .svc-grid > article:hover,html[data-theme="dark"] .svc-grid3 > article:hover,html[data-theme="dark"] .steps-grid > *:hover,html[data-theme="dark"] article:not([id]):hover{box-shadow:0 16px 32px rgba(0,0,0,.45)}
+}
+@media (hover:none){
+  .sec-grid > div:active{transform:scale(.985)}
+}
+@media (prefers-reduced-motion:reduce){
+  .sec-grid > div,.svc-grid > article,.svc-grid3 > article,.steps-grid > *,article:not([id]),.sec-grid > div a{transition:none}
+  .sec-grid > div:hover,.svc-grid > article:hover,.svc-grid3 > article:hover,.steps-grid > *:hover,article:not([id]):hover,.sec-grid > div:hover a{margin-left:0}
+  .sec-grid > div:hover,.svc-grid > article:hover,.svc-grid3 > article:hover,.steps-grid > *:hover,article:not([id]):hover{transform:none}
+}
