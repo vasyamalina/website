@@ -50,7 +50,7 @@
     wrap.innerHTML='';
     var scene=mk('b3d-scene'); scene.tabIndex=0; scene.setAttribute('role','img'); scene.setAttribute('aria-label',(EN?'3D book: ':'3D-книга: ')+title+(EN?'. Drag to rotate.':'. Потяни, чтобы покрутить.'));
     var book=mk('b3d-book');
-    var front=mk('b3d-f b3d-front'); var fi=new Image(); fi.alt=img.alt||title; fi.src=src; front.appendChild(fi);
+    var front=mk('b3d-f b3d-front'); var fi=new Image(); fi.alt=img.alt||title; fi.decoding='async'; if(art.id!=='vesper') fi.loading='lazy'; fi.src=src; front.appendChild(fi);
     var back=mk('b3d-f b3d-back','<div><div class="k"></div><div class="t" style="margin-top:.7em">'+esc(title)+'</div></div><div class="p">'+esc(blurb)+'</div><div class="a">'+(EN?'Lina Krivenko':'Лина Кривенко')+'</div>');
     back.firstChild.firstChild.textContent=kind;
     var spine=mk('b3d-f b3d-spine',esc(title));
