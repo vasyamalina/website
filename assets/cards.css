@@ -24,3 +24,14 @@
 html[data-theme="dark"] .hl{background-image:linear-gradient(transparent 60%,rgba(143,191,143,.32) 60% 90%,transparent 90%)}
 html[data-theme="dark"] .it{color:#9CC79C}
 @media (prefers-reduced-motion:reduce){.hl{animation:none;background-size:100% 100%}}
+
+/* Шапка: закреплена сверху, эффект матового стекла */
+html{scroll-padding-top:88px}
+.glass-bar{position:sticky;top:0;z-index:50;background:rgba(207,218,204,.72);border-bottom:1px solid transparent;transition:background .3s,box-shadow .3s,border-color .3s}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .glass-bar{-webkit-backdrop-filter:blur(16px) saturate(1.35);backdrop-filter:blur(16px) saturate(1.35)}
+  .glass-bar.scrolled{background:rgba(207,218,204,.5)}
+}
+.glass-bar.scrolled{border-bottom-color:rgba(79,122,82,.28);box-shadow:0 6px 24px rgba(30,50,35,.10)}
+html[data-theme="dark"] .glass-bar{background:rgba(30,36,32,.75)}
+html[data-theme="dark"] .glass-bar.scrolled{background:rgba(30,36,32,.55);border-bottom-color:rgba(143,191,143,.22);box-shadow:0 6px 24px rgba(0,0,0,.35)}

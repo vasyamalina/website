@@ -1,6 +1,13 @@
 /* Плавное появление блоков при прокрутке. Без IntersectionObserver и при "уменьшить движение" ничего не делает. */
 (function(){
   try{
+    var bar=document.querySelector('.glass-bar'); if(!bar) return;
+    var on=function(){ bar.classList.toggle('scrolled', window.scrollY>8); };
+    window.addEventListener('scroll',on,{passive:true}); on();
+  }catch(e){}
+})();
+(function(){
+  try{
     if(!('IntersectionObserver' in window)) return;
     if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var st=document.createElement('style');
