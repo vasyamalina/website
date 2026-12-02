@@ -51,6 +51,10 @@ html[data-theme="dark"] a{color:#7FAE82}
 html[data-theme="dark"] a:hover{color:#9FC9A0}
 html[data-theme="dark"] .nav-toggle{border-color:#2E362C !important;color:#F2F4F0 !important}
 html[data-theme="dark"] .theme-toggle{border-color:#2E362C !important;color:#F2F4F0 !important}
+article[id] > div:first-child{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s;box-shadow:0 6px 16px rgba(30,50,35,.18);-webkit-tap-highlight-color:transparent}
+@media (hover:hover){article[id] > div:first-child:hover{transform:perspective(900px) rotateY(9deg) rotateX(4deg) translateY(-10px) scale(1.04);box-shadow:-18px 26px 40px rgba(30,50,35,.35)}}
+@media (hover:none){article[id] > div:first-child:active{transform:perspective(900px) rotateY(9deg) rotateX(4deg) translateY(-6px) scale(1.03);box-shadow:-12px 18px 30px rgba(30,50,35,.3)}}
+@media (prefers-reduced-motion:reduce){article[id] > div:first-child{transition:none}article[id] > div:first-child:hover,article[id] > div:first-child:active{transform:none}}
 </style>
 <meta name="description" content="Lina Krivenko novels: VESPER, VINCULUM and VENEZIA NERA - dark romance and noir on Litnet.">
 <meta property="og:type" content="website">
