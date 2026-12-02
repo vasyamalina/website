@@ -16,3 +16,11 @@
   .sec-grid > div:hover,.svc-grid > article:hover,.svc-grid3 > article:hover,.steps-grid > *:hover,article:not([id]):hover,.sec-grid > div:hover a{margin-left:0}
   .sec-grid > div:hover,.svc-grid > article:hover,.svc-grid3 > article:hover,.steps-grid > *:hover,article:not([id]):hover{transform:none}
 }
+
+/* Акценты в заголовках */
+.hl{background:linear-gradient(transparent 60%,rgba(79,122,82,.34) 60% 90%,transparent 90%) no-repeat 0 0/0% 100%;padding:0 .08em;margin:0 -.08em;border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone;animation:hlDraw .9s .35s cubic-bezier(.3,.7,.2,1) forwards}
+@keyframes hlDraw{to{background-size:100% 100%}}
+.it{font-style:italic;color:#4F7A52}
+html[data-theme="dark"] .hl{background-image:linear-gradient(transparent 60%,rgba(143,191,143,.32) 60% 90%,transparent 90%)}
+html[data-theme="dark"] .it{color:#9CC79C}
+@media (prefers-reduced-motion:reduce){.hl{animation:none;background-size:100% 100%}}
