@@ -41,3 +41,30 @@ html{scroll-padding-top:88px}
 .glass-bar.scrolled{border-bottom-color:rgba(79,122,82,.28);box-shadow:0 6px 24px rgba(30,50,35,.10)}
 html[data-theme="dark"] .glass-bar{background:rgba(30,36,32,.75)}
 html[data-theme="dark"] .glass-bar.scrolled{background:rgba(30,36,32,.55);border-bottom-color:rgba(143,191,143,.22);box-shadow:0 6px 24px rgba(0,0,0,.35)}
+
+/* Карта пути («Обо мне») */
+.route{margin:0;background:radial-gradient(600px 300px at 15% 0%,rgba(255,255,255,.35),transparent 65%),#C4D2BF;border:1px solid #9CB393;border-radius:16px;padding:12px;overflow:hidden}
+.route svg{display:block;width:100%;height:auto}
+.route .r-m{display:none}
+@media (max-width:699px){.route .r-d{display:none}.route .r-m{display:block}}
+.route .grid{stroke:#4F7A52;stroke-opacity:.16;stroke-width:1;fill:none}
+.route .base{stroke:#4F7A52;stroke-opacity:.28;stroke-width:2.5;stroke-dasharray:2 9;stroke-linecap:round;fill:none}
+.route .seg{stroke:#4F7A52;stroke-width:3.5;stroke-linecap:round;fill:none}
+.route .pin circle.dot{fill:#4F7A52;stroke:#F2F6EE;stroke-width:3}
+.route .pin circle.halo{fill:#4F7A52;opacity:.18}
+.route .pin.now circle.dot{fill:#C46A3A}
+.route .pin.now circle.halo{fill:#C46A3A;opacity:.28;transform-box:fill-box;transform-origin:center;animation:rPulse 2.2s ease-out infinite}
+@keyframes rPulse{0%{transform:scale(.6);opacity:.5}100%{transform:scale(2.2);opacity:0}}
+.route .nm{font-family:"Playfair Display",Georgia,serif;font-weight:700;fill:#1A1A1A}
+.route .cp{font-family:Inter,system-ui,sans-serif;fill:#595959}
+.route-ready .pin{opacity:0;transition:opacity .5s ease}
+.route-ready .pin.on{opacity:1}
+html[data-theme="dark"] .route{background:#262F29;border-color:#3b4a40}
+html[data-theme="dark"] .route .nm{fill:#EDEFE9}
+html[data-theme="dark"] .route .cp{fill:#A9B5AB}
+html[data-theme="dark"] .route .seg{stroke:#8FBF8F}
+html[data-theme="dark"] .route .pin circle.dot{fill:#8FBF8F;stroke:#262F29}
+html[data-theme="dark"] .route .pin circle.halo{fill:#8FBF8F}
+html[data-theme="dark"] .route .pin.now circle.dot{fill:#E39A6B}
+html[data-theme="dark"] .route .pin.now circle.halo{fill:#E39A6B}
+@media (prefers-reduced-motion:reduce){.route .pin.now circle.halo{animation:none}}
