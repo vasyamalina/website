@@ -12,7 +12,7 @@
     if(!('IntersectionObserver' in window)) return;
     if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var st=document.createElement('style');
-    st.textContent='.rvl{opacity:0;transform:translateY(22px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}.rvl.rvl-in{opacity:1;transform:none}@media print{.rvl{opacity:1!important;transform:none!important}}';
+    st.textContent='.rvl{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}.rvl.rvl-in{opacity:1;transform:none}@media print{.rvl{opacity:1!important;transform:none!important}}';
     document.head.appendChild(st);
     function ready(fn){ if(document.readyState!=='loading') fn(); else document.addEventListener('DOMContentLoaded',fn); }
     ready(function(){
@@ -37,7 +37,8 @@
         });
       },{threshold:0.08,rootMargin:'0px 0px -6% 0px'});
       targets.forEach(function(t){
-        var el=t[0]; el.classList.add('rvl'); el.style.transitionDelay=(Math.min(t[1],5)*90)+'ms'; io.observe(el);
+        var el=t[0];
+        if(el.getBoundingClientRect().top<window.innerHeight) return; /* то, что видно сразу при загрузке, не анимируем: без прыжков */ el.classList.add('rvl'); el.style.transitionDelay=(Math.min(t[1],5)*90)+'ms'; io.observe(el);
       });
     });
   }catch(e){}

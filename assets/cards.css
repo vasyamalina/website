@@ -1,3 +1,9 @@
+/* Запасные шрифты с теми же метриками, что у Inter и Playfair Display: текст не «прыгает», когда подгружаются настоящие шрифты */
+@font-face{font-family:"Inter";src:local("Arial"),local("Helvetica"),local("Liberation Sans");font-weight:100 599;ascent-override:90.2%;descent-override:22.48%;line-gap-override:0%;size-adjust:107.4%}
+@font-face{font-family:"Inter";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Bold"),local("Liberation Sans Bold");font-weight:600 900;ascent-override:90.2%;descent-override:22.48%;line-gap-override:0%;size-adjust:107.4%}
+@font-face{font-family:"Playfair Display";src:local("Times New Roman"),local("TimesNewRomanPSMT"),local("Liberation Serif"),local("Times");font-weight:100 599;ascent-override:108.2%;descent-override:25.1%;line-gap-override:0%;size-adjust:112%}
+@font-face{font-family:"Playfair Display";src:local("Times New Roman Bold"),local("TimesNewRomanPS-BoldMT"),local("Liberation Serif Bold"),local("Times Bold");font-weight:600 900;ascent-override:108.2%;descent-override:25.1%;line-gap-override:0%;size-adjust:112%}
+
 /* Карточки, которые реагируют на наведение / касание */
 .sec-grid > div,.svc-grid > article,.svc-grid3 > article,.steps-grid > *,article:not([id]){transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s ease,border-color .3s ease}
 .sec-grid > div{position:relative}
