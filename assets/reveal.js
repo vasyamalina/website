@@ -1,5 +1,6 @@
 /* Плавное появление блоков при прокрутке. Без IntersectionObserver и при "уменьшить движение" ничего не делает. */
 (function(){
+  try{ document.addEventListener('touchstart',function(){},{passive:true}); }catch(e){} /* чтобы :active работал на iPhone */
   try{
     var bar=document.querySelector('.glass-bar'); if(!bar) return;
     var on=function(){ bar.classList.toggle('scrolled', window.scrollY>8); };
