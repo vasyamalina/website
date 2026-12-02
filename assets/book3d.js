@@ -1,6 +1,8 @@
 /* 3D-книги: обложку можно крутить мышью или пальцем на 360°. Без JS остаётся обычная плоская обложка. */
 (function(){
   var EN=location.pathname.indexOf('/en/')===0;
+  /* страниц в книге (формат А5, 148 мм): толщина ≈ страниц*0.05 + 3 мм */
+  var PAGES={'vesper':700,'vinculum':500,'venezia-nera':500};
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var st=document.createElement('style');
   st.textContent=[
@@ -62,7 +64,7 @@
 
     var W=0,H=0,D=0;
     function layout(){
-      W=scene.clientWidth; H=scene.clientHeight; if(!W) return; D=Math.round(W*.15);
+      W=scene.clientWidth; H=scene.clientHeight; if(!W) return; var pg=PAGES[art.id]||400; D=Math.round(W*(pg*.05+3)/148);
       front.style.transform='translateZ('+D/2+'px)';
       back.style.transform='rotateY(180deg) translateZ('+D/2+'px)';
       back.style.padding=Math.round(W*.09)+'px';
@@ -71,7 +73,7 @@
       back.querySelector('.t').style.fontSize=Math.round(W*.09)+'px';
       back.querySelector('.a').style.fontSize=Math.round(W*.055)+'px';
       spine.style.width=D+'px'; spine.style.height=H+'px'; spine.style.left=(W/2-D/2)+'px'; spine.style.top='0';
-      spine.style.fontSize=Math.round(D*.42)+'px';
+      spine.style.fontSize=Math.round(Math.min(D*.4,H*.82/(title.length*1.18)))+'px';
       spine.style.transform='rotateY(-90deg) translateZ('+W/2+'px)';
       pr.style.width=D+'px'; pr.style.height=(H-8)+'px'; pr.style.left=(W/2-D/2)+'px'; pr.style.top='4px';
       pr.style.transform='rotateY(90deg) translateZ('+(W/2-3)+'px)';
