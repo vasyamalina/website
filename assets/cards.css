@@ -43,11 +43,10 @@ html[data-theme="dark"] .glass-bar{background:rgba(30,36,32,.75)}
 html[data-theme="dark"] .glass-bar.scrolled{background:rgba(30,36,32,.55);border-bottom-color:rgba(143,191,143,.22);box-shadow:0 6px 24px rgba(0,0,0,.35)}
 
 /* Карта пути («Обо мне») */
-.route{margin:0;background:radial-gradient(600px 300px at 15% 0%,rgba(255,255,255,.35),transparent 65%),#C4D2BF;border:1px solid #9CB393;border-radius:16px;padding:12px;overflow:hidden}
+.route{margin:2px 0;background:radial-gradient(500px 200px at 10% 0%,rgba(255,255,255,.35),transparent 65%),#C4D2BF;border:1px solid #9CB393;border-radius:14px;padding:6px 10px;overflow:hidden}
 .route svg{display:block;width:100%;height:auto}
 .route .r-m{display:none}
 @media (max-width:699px){.route .r-d{display:none}.route .r-m{display:block}}
-.route .grid{stroke:#4F7A52;stroke-opacity:.16;stroke-width:1;fill:none}
 .route .base{stroke:#4F7A52;stroke-opacity:.28;stroke-width:2.5;stroke-dasharray:2 9;stroke-linecap:round;fill:none}
 .route .seg{stroke:#4F7A52;stroke-width:3.5;stroke-linecap:round;fill:none}
 .route .pin circle.dot{fill:#4F7A52;stroke:#F2F6EE;stroke-width:3}
