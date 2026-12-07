@@ -65,8 +65,6 @@
   wall.appendChild(row);
   wall.appendChild(mk('div', 'shelf-board'));
   wrap.appendChild(wall);
-  wrap.appendChild(mk('p', 'shelf-hint', hoverOK ? UI.hint : UI.hintTouch));
-  wrap.appendChild(mk('p', 'shelf-note', UI.note));
   root.appendChild(wrap);
 
   var dlg = null;
