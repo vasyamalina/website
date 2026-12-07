@@ -197,9 +197,15 @@
       if (!chip) return;
       tip.textContent = chip.textContent.replace(/\s+/g, ' ').trim();
       var r = stage.getBoundingClientRect();
-      tip.style.left = Math.max(30, Math.min(r.width - 30, e.clientX - r.left)) + 'px';
-      tip.style.top = (e.clientY - r.top) + 'px';
       tip.classList.add('show');
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var x = e.clientX - r.left, y = e.clientY - r.top;
+      var left = Math.max(4, Math.min(r.width - tw - 4, x - tw / 2));
+      var top = y - th - 14;
+      if (top < 4) top = y + 20;
+      top = Math.max(4, Math.min(r.height - th - 4, top));
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
     }
     function hideTip() { tip.classList.remove('show'); }
     function ccOf(e) { var n = e.target.closest && e.target.closest('[data-cc]'); return n ? n.getAttribute('data-cc') : null; }
