@@ -48,3 +48,6 @@ html[data-theme="dark"] .shelf-meta p{color:#D7DBD2}
 html[data-theme="dark"] .shelf-btn{background:#5C8F5F;border-color:#5C8F5F;color:#10150F !important}
 html[data-theme="dark"] .shelf-btn.alt{background:transparent;color:#7FAE82 !important;border-color:#5C8F5F}
 @media (prefers-reduced-motion:reduce){.sbk{transition:none}.shelf-dialog[open]{animation:none}}
+
+.shelf-note{margin:6px auto 0;max-width:620px;text-align:center;font-size:12px;line-height:1.45;color:#6B6B6B}
+html[data-theme="dark"] .shelf-note{color:#8E978A}
