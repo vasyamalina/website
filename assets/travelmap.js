@@ -329,7 +329,7 @@
     for (var b = 0; b < btns.length; b++) {
       (function (btn) { btn.addEventListener('click', function () { setView(btn.getAttribute('data-v')); }); })(btns[b]);
     }
-    var count = Object.keys(chips).filter(function (k) { return !chips[k].hasAttribute('data-home'); }).length;
+    var count = Object.keys(chips).length;
     var n = root.querySelector('.tmap-n');
     if (n) n.textContent = (root.getAttribute('data-count') || '{n}').replace('{n}', count);
     window.addEventListener('resize', apply);
