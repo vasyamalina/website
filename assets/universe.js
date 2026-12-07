@@ -33,7 +33,7 @@
     },
     vinculum: {
       ru: {
-        legend: '', others: 'Не родственники', c2: 1,
+        legend: 'их связь на всю историю', others: 'Не родственники', c2: 1,
         cols: [
           { title: 'Семья Винченцо', cards: [['adrpar', 'Родители Адриана', 'рыбак и его жена, погибли в пожаре', 'tl'], ['adrian', 'Адриан Винченцо', 'сирота из Сиракуз', 'hot']] },
           { title: 'Семья Романо', cards: [['vittorio', 'Витторио Романо', 'дед, глава теневой Лигурии', 'cu'], ['isabella', 'Изабелла Романо', 'внучка Витторио', 'hot']] }
@@ -42,7 +42,7 @@
         qhint: '', read: 'Читать отрывок →', qmark: 'Есть цитата из книги'
       },
       en: {
-        legend: '', others: 'Not relatives', c2: 1,
+        legend: 'their bond through the whole story', others: 'Not relatives', c2: 1,
         cols: [
           { title: 'House of Vincenzo', cards: [['adrpar', "Adrian's parents", 'a fisherman and his wife, died in a fire', 'tl'], ['adrian', 'Adrian Vincenzo', 'orphan from Syracuse', 'hot']] },
           { title: 'House of Romano', cards: [['vittorio', 'Vittorio Romano', 'grandfather, head of shadow Liguria', 'cu'], ['isabella', 'Isabella Romano', 'Vittorio’s granddaughter', 'hot']] }
