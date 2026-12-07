@@ -12,7 +12,7 @@
     if(!('IntersectionObserver' in window)) return;
     if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var st=document.createElement('style');
-    st.textContent='.rvl{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}.rvl.rvl-in{opacity:1;transform:none}@media print{.rvl{opacity:1!important;transform:none!important}}';
+    st.textContent='.rvl{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}.rvl.rvl-in{opacity:1;transform:none}'+[1,2,3,4,5].map(function(n){return '.rvl[data-rd="'+n+'"]{transition-delay:'+(n*.09)+'s}';}).join('')+'@media print{.rvl{opacity:1!important;transform:none!important}}';
     document.head.appendChild(st);
     function ready(fn){ if(document.readyState!=='loading') fn(); else document.addEventListener('DOMContentLoaded',fn); }
     ready(function(){
@@ -33,12 +33,12 @@
           if(!e.isIntersecting) return;
           var el=e.target; io.unobserve(el);
           el.classList.add('rvl-in');
-          setTimeout(function(){ el.classList.remove('rvl','rvl-in'); el.style.transitionDelay=''; },1100);
+          setTimeout(function(){ el.classList.remove('rvl','rvl-in'); el.removeAttribute('data-rd'); },1100);
         });
       },{threshold:0.08,rootMargin:'0px 0px -6% 0px'});
       targets.forEach(function(t){
         var el=t[0];
-        if(el.getBoundingClientRect().top<window.innerHeight) return; /* то, что видно сразу при загрузке, не анимируем: без прыжков */ el.classList.add('rvl'); el.style.transitionDelay=(Math.min(t[1],5)*90)+'ms'; io.observe(el);
+        if(el.getBoundingClientRect().top<window.innerHeight) return; /* то, что видно сразу при загрузке, не анимируем: без прыжков */ el.classList.add('rvl'); el.setAttribute('data-rd',Math.min(t[1],5)); io.observe(el);
       });
     });
   }catch(e){}
