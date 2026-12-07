@@ -60,7 +60,7 @@
     [front,back,spine,pr,pt,pb].forEach(function(f){book.appendChild(f);});
     scene.appendChild(book); scene.appendChild(mk('b3d-shadow'));
     wrap.appendChild(scene);
-    wrap.appendChild(mk('b3d-hint',EN?'↔ drag to rotate':'↔ потяни, чтобы покрутить'));
+    wrap.appendChild(mk('b3d-hint',EN?'↔ drag to rotate · tap to open':'↔ потяни, чтобы покрутить · нажми, чтобы открыть'));
 
     var W=0,H=0,D=0;
     function layout(){
@@ -106,7 +106,9 @@
     }
     function kick(){ if(!raf) raf=requestAnimationFrame(tick); }
     if('IntersectionObserver' in window) new IntersectionObserver(function(es){visible=es[0].isIntersecting;if(visible)kick();}).observe(scene);
+    var dn=null;
     scene.addEventListener('pointerdown',function(e){
+      dn={x:e.clientX,y:e.clientY,t:performance.now()};
       drag=true;interacted=true;vy=0;lx=e.clientX;ly=e.clientY;
       try{scene.setPointerCapture(e.pointerId);}catch(_){}
       kick();
@@ -118,7 +120,7 @@
       if(e.pointerType==='mouse') rx=Math.max(-40,Math.min(40,rx-dy*.4));
       kick();
     });
-    function up(){drag=false;kick();}
+    function up(e){drag=false;kick();if(e&&e.type==='pointerup'&&dn&&Math.abs(e.clientX-dn.x)<6&&Math.abs(e.clientY-dn.y)<6&&performance.now()-dn.t<500&&window.Flipbook)window.Flipbook.open(art.id);dn=null;}
     scene.addEventListener('pointerup',up);scene.addEventListener('pointercancel',up);
     scene.addEventListener('dblclick',function(){interacted=true;var tgt=Math.round(ry/360)*360;var s=ry,t=performance.now();(function go(n){var k=Math.min(1,(n-t)/500);k=1-Math.pow(1-k,3);ry=s+(tgt-s)*k;rx=REST_X*k+rx*(1-k);apply();if(k<1)requestAnimationFrame(go);})(t);});
     scene.addEventListener('keydown',function(e){

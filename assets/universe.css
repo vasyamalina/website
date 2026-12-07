@@ -1,6 +1,6 @@
 /* "Кто есть кто": family tree of a book, collapsible under the book (books page) */
 .vb-det{margin-top:6px}
-.vb-sum{list-style:none;display:inline-flex;align-items:center;gap:10px;padding:10px 18px 10px 14px;border-radius:999px;border:1.5px solid #4F7A52;color:#4F7A52;font-weight:500;font-size:16px;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;transition:background .2s,color .2s}
+.vb-sum{list-style:none;display:inline-flex;align-items:center;gap:10px;padding:12px 24px;box-sizing:border-box;border-radius:8px;border:1.5px solid #4F7A52;color:#4F7A52;font-weight:500;font-size:inherit;line-height:inherit;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;transition:background .2s,color .2s}
 .vb-sum::-webkit-details-marker{display:none}
 .vb-sum::marker{display:none}
 .vb-sum:hover{background:#4F7A52;color:#fff}
@@ -78,3 +78,5 @@ html[data-theme="dark"] .vt-pr{color:#7FAE82}
 html[data-theme="dark"] .vt-pop{background:#262F29;border-color:#3A4538;color:#F2F4F0}
 html[data-theme="dark"] .vt-popx{background:#1E2420;border-color:#3A4538;color:#F2F4F0}
 @media (prefers-reduced-motion:reduce){.vt-pop[open]{animation:none}}
+
+.vb-ico{display:none}
