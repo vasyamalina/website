@@ -5,7 +5,7 @@
   'use strict';
   var SRC = 'https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json';
   // chip code -> ISO numeric id of the country polygon (ab = Abkhazia, drawn as part of Georgia)
-  var IDS = { it: 380, fr: 250, sk: 703, cy: 196, rs: 688, me: 499, ba: 70, tr: 792, am: 51, kz: 398, ge: 268, by: 112, il: 376, ps: 275, cu: 192, ab: 268 };
+  var IDS = { it: 380, fr: 250, sk: 703, cy: 196, ru: 643, rs: 688, me: 499, ba: 70, tr: 792, am: 51, kz: 398, ge: 268, by: 112, il: 376, ps: 275, cu: 192, ab: 268 };
   var DOTS = { mc: [7.42, 43.74], va: [12.45, 41.9] }; // too small for 110m data: drawn as pins
   var root = document.querySelector('.tmap');
   if (!root) return;
@@ -105,10 +105,19 @@
       if (id === 10) return; // Antarctica
       var polys = g.type === 'Polygon' ? [g.arcs] : g.type === 'MultiPolygon' ? g.arcs : [];
       var d = '';
+      var cc = ccById[id];
+      if (id === 250) { // France: highlight only the European part (not French Guiana etc.)
+        var keep = [], extra = '';
+        polys.forEach(function (rings) {
+          var first = ring(rings[0])[0];
+          if (first[0] < -20) { rings.forEach(function (r) { extra += ringPath(ring(r)); }); } else keep.push(rings);
+        });
+        if (extra) gLand.appendChild(el('path', { d: extra, 'class': 'c' }));
+        polys = keep;
+      }
       polys.forEach(function (rings) { rings.forEach(function (r) { d += ringPath(ring(r)); }); });
       if (!d) return;
-      var cc = ccById[id];
-      var path = el('path', { d: d, 'class': cc ? 'c v' : 'c' });
+      var path = el('path', { d: d, 'class': cc ? (cc === 'ru' ? 'c v home' : 'c v') : 'c' });
       if (cc) {
         path.setAttribute('data-cc', cc);
         path.style.setProperty('--i', order++);
@@ -320,7 +329,7 @@
     for (var b = 0; b < btns.length; b++) {
       (function (btn) { btn.addEventListener('click', function () { setView(btn.getAttribute('data-v')); }); })(btns[b]);
     }
-    var count = Object.keys(chips).length;
+    var count = Object.keys(chips).filter(function (k) { return !chips[k].hasAttribute('data-home'); }).length;
     var n = root.querySelector('.tmap-n');
     if (n) n.textContent = (root.getAttribute('data-count') || '{n}').replace('{n}', count);
     window.addEventListener('resize', apply);
