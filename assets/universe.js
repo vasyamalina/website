@@ -35,20 +35,22 @@
       ru: {
         legend: 'любовный треугольник', others: 'Не родственники',
         cols: [
-          { title: 'Семья Уолтер', cards: [['Джорджо Уолтер', 'отец', 'in'], ['Дамиано Уолтер', 'сын', 'hot']] },
-          { title: 'Семья Ланди-Вейн', cards: [['Лючия Ланди', 'и муж, мистер Вейн', 'in'], ['Несса Ланди-Вейн', 'дочь', 'hot']] },
-          { title: 'Семья Брандолин', cards: [['Оттавио Брандолин', 'дед, Нотариус', 'in'], ['Беатриче', 'дочь, 1973–1994', 'in'], ['Кристиан Ноэль', 'сын, внук Брандолина', 'hot']] }
+          { title: 'Семья Уолтер', cards: [['Джорджо Уолтер', 'отец', 'in'], ['damiano', 'Дамиано Уолтер', 'сын', 'hot']] },
+          { title: 'Семья Ланди-Вейн', cards: [['Лючия Ланди', 'и муж, мистер Вейн', 'in'], ['nessa', 'Несса Ланди-Вейн', 'дочь', 'hot']] },
+          { title: 'Семья Брандолин', cards: [['Оттавио Брандолин', 'дед, Нотариус', 'in'], ['Беатриче', 'дочь, 1973–1994', 'in'], ['kristian', 'Кристиан Ноэль', 'сын, внук Брандолина', 'hot']] }
         ],
-        other: [['Марко', 'пекарь в Милане'], ['Бепи', 'лодочник палаццо'], ['Отец Ансельмо', 'монах Сан-Джорджо'], ['Луиджи Беллини', 'водитель грузовика']]
+        other: [['marco', 'Марко', 'пекарь в Милане'], ['Бепи', 'лодочник палаццо'], ['Отец Ансельмо', 'монах Сан-Джорджо'], ['Луиджи Беллини', 'водитель грузовика']],
+        read: 'Читать отрывок →', qmark: 'Есть цитата из книги'
       },
       en: {
         legend: 'love triangle', others: 'Not relatives',
         cols: [
-          { title: 'House of Walter', cards: [['Giorgio Walter', 'father', 'in'], ['Damiano Walter', 'son', 'hot']] },
-          { title: 'House of Landi-Vane', cards: [['Lucia Landi', 'and husband, Mr. Vane', 'in'], ['Nessa Landi-Vane', 'daughter', 'hot']] },
-          { title: 'House of Brandolin', cards: [['Ottavio Brandolin', 'grandfather, notary', 'in'], ['Beatrice', 'daughter, 1973–1994', 'in'], ['Christian Noel', 'son, Brandolin’s grandson', 'hot']] }
+          { title: 'House of Walter', cards: [['Giorgio Walter', 'father', 'in'], ['damiano', 'Damiano Walter', 'son', 'hot']] },
+          { title: 'House of Landi-Vane', cards: [['Lucia Landi', 'and husband, Mr. Vane', 'in'], ['nessa', 'Nessa Landi-Vane', 'daughter', 'hot']] },
+          { title: 'House of Brandolin', cards: [['Ottavio Brandolin', 'grandfather, notary', 'in'], ['Beatrice', 'daughter, 1973–1994', 'in'], ['kristian', 'Christian Noel', 'son, Brandolin’s grandson', 'hot']] }
         ],
-        other: [['Marco', 'baker in Milan'], ['Beppi', 'palazzo boatman'], ['Father Anselmo', 'monk of San Giorgio'], ['Luigi Bellini', 'truck driver']]
+        other: [['marco', 'Marco', 'baker in Milan'], ['Beppi', 'palazzo boatman'], ['Father Anselmo', 'monk of San Giorgio'], ['Luigi Bellini', 'truck driver']],
+        read: 'Read the excerpt →', qmark: 'Has a quote from the book'
       }
     }
   };
@@ -72,7 +74,20 @@
       adrpar: ['A knot must be stronger than a person’s word, Adrian. A word can be taken back. A good knot never.', "Vinculum · chapter 1, his father's words", '/en/book/vinculum']
     }
   };
-  var Q = EN ? QUOTES.en : QUOTES.ru;
+  var QV = {
+    ru: {
+      nessa: ['Это не гниль. Это патина. След времени.', 'Venezia Nera · глава 1', '/book/venezia-nera'],
+      damiano: ['Нашу цену, Несса. Ты остаёшься с нами. Не как пленница. А как наша главная грешница.', 'Venezia Nera · пролог', '/book/venezia-nera'],
+      kristian: ['Ты снова пытаешься просчитать нас, Несса.', 'Venezia Nera · пролог', '/book/venezia-nera'],
+      marco: ['Ты погубишь свои глаза, девочка. И спину.', 'Venezia Nera · глава 1', '/book/venezia-nera']
+    },
+    en: {
+      nessa: ["It isn't rot. It's patina. The trace of time.", 'Venezia Nera · chapter 1', '/en/book/venezia-nera'],
+      damiano: ['Our price, Nessa. You stay with us. Not as a prisoner. But as our chief sinner.', 'Venezia Nera · prologue', '/en/book/venezia-nera'],
+      kristian: ["You're trying to calculate us again, Nessa.", 'Venezia Nera · prologue', '/en/book/venezia-nera'],
+      marco: ["You'll ruin your eyes, girl. And your back.", 'Venezia Nera · chapter 1', '/en/book/venezia-nera']
+    }
+  };
 
   function mk(tag, cls, text) {
     var n = document.createElement(tag);
@@ -85,8 +100,9 @@
     var book = root.getAttribute('data-book');
     var T = TREES[book] && (EN ? TREES[book].en : TREES[book].ru);
     if (!T) return;
-    var hasQuotes = book === 'vesper';
-    var TT = hasQuotes ? T : { read: '', qmark: '' };
+    var hasQuotes = true;
+    var Q = book === 'venezia' ? (EN ? QV.en : QV.ru) : (EN ? QUOTES.en : QUOTES.ru);
+    var TT = T;
     root.innerHTML = '';
     root.classList.add('vt');
 

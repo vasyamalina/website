@@ -23,7 +23,7 @@
     '.b3d-pages-side{background:repeating-linear-gradient(90deg,#f2e9d6 0 2px,#d8ccb2 2px 3px)}',
     '.b3d-pages-edge{background:repeating-linear-gradient(0deg,#f2e9d6 0 2px,#d8ccb2 2px 3px)}',
     '.b3d-shadow{position:absolute;left:8%;right:2%;bottom:-16px;height:22px;background:radial-gradient(ellipse at center,rgba(20,35,25,.38),transparent 70%);filter:blur(6px);pointer-events:none}',
-    '.b3d-hint{margin-top:26px;text-align:center;font-size:13px;color:#595959;letter-spacing:.02em}',
+    '.b3d-hint{margin-top:26px;text-align:center;line-height:1.6;font-size:13px;color:#595959;letter-spacing:.02em}',
     'html[data-theme="dark"] .b3d-hint{color:#a9b5ab}'
   ].join('\n');
   document.head.appendChild(st);
@@ -60,7 +60,7 @@
     [front,back,spine,pr,pt,pb].forEach(function(f){book.appendChild(f);});
     scene.appendChild(book); scene.appendChild(mk('b3d-shadow'));
     wrap.appendChild(scene);
-    wrap.appendChild(mk('b3d-hint',EN?'↔ drag to rotate · tap to open':'↔ потяни, чтобы покрутить · нажми, чтобы открыть'));
+    wrap.appendChild(mk('b3d-hint',EN?'↔ drag to rotate<br>tap to open':'↔ потяни, чтобы покрутить<br>нажми, чтобы открыть'));
 
     var W=0,H=0,D=0;
     function layout(){

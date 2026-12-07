@@ -28,6 +28,7 @@
     '.fb-leaf.f{transform:rotateY(-180deg)}',
     '.fb-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;box-sizing:border-box;background:#F4ECD8;color:#2A2622}',
     '.fb-face.b{transform:rotateY(180deg)}',
+    '.fb-leaf{--sh:0}.fb-face .sh{position:absolute;inset:0;background:#000;opacity:var(--sh);pointer-events:none;z-index:2}',
     '.fb-face:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.22),rgba(0,0,0,.05) 7%,transparent 18%)}',
     '.fb-face.b:after{background:linear-gradient(270deg,rgba(0,0,0,.22),rgba(0,0,0,.05) 7%,transparent 18%)}',
     '.fb-face.cv{background:#222;border-radius:3px 9px 9px 3px}',
@@ -184,6 +185,7 @@
           face.style.fontSize = fs + 'px';
           if (f.cover) { var im = new Image(); im.alt = B.title; im.src = B.cover; face.appendChild(im); }
           else face.innerHTML = f.html;
+          face.appendChild(mk('div', 'sh'));
           leaf.appendChild(face);
         });
         book.appendChild(leaf); leaves.push(leaf);
@@ -203,17 +205,62 @@
       S.pos = Math.min(S.pos, maxPos);
       prev.addEventListener('click', function () { go(-1); });
       next.addEventListener('click', function () { go(1); });
-      stage.addEventListener('click', function (e) {
-        if (e.target.closest('a')) return;
-        var r = view.getBoundingClientRect(); go(e.clientX < r.left + r.width / 2 ? -1 : 1);
+      stage.style.touchAction = 'none';
+      var D = null;
+      function txFor(pos) {
+        var ss = S.mob ? Math.ceil(pos / 2) : pos;
+        if (S.mob) return (pos % 2 === 0) ? -S.pw : 0;
+        return ss === 0 ? -S.pw / 2 : (ss === S.L ? S.pw / 2 : 0);
+      }
+      stage.addEventListener('pointerdown', function (e) {
+        if (e.target.closest('a') || !S || !S.leaves) return;
+        var bk = S.book.getBoundingClientRect(), sp = bk.left + S.pw, s0 = S.mob ? Math.ceil(S.pos / 2) : S.pos;
+        var side = e.clientX >= sp ? 1 : -1;
+        if (S.mob) { var vr = view.getBoundingClientRect(); side = (S.pos % 2 === 0) ? 1 : -1; if (e.clientX < vr.left || e.clientX > vr.right) return; }
+        var canFlip = S.mob ? (side === 1 ? (S.pos % 2 === 0 && S.pos < S.maxPos) : (S.pos % 2 === 1)) : (side === 1 ? s0 < S.L : s0 > 0);
+        D = { x: e.clientX, y: e.clientY, side: side, canFlip: canFlip, moved: false, sp: sp, leaf: side === 1 ? S.leaves[s0] : S.leaves[s0 - 1], tx0: txFor(S.pos), p: 0, t: performance.now(), lastX: e.clientX, v: 0 };
+        try { stage.setPointerCapture(e.pointerId); } catch (_) {}
       });
-      var sx = null;
-      stage.addEventListener('pointerdown', function (e) { sx = e.clientX; });
-      stage.addEventListener('pointerup', function (e) {
-        if (sx == null) return; var dx = e.clientX - sx; sx = null;
-        if (Math.abs(dx) > 45) { stage.setAttribute('data-sw', '1'); go(dx < 0 ? 1 : -1); setTimeout(function () { stage.removeAttribute('data-sw'); }, 50); }
-      }, true);
-      stage.addEventListener('click', function (e) { if (stage.getAttribute('data-sw')) { e.stopImmediatePropagation(); } }, true);
+      stage.addEventListener('pointermove', function (e) {
+        if (!D) return;
+        var dx = e.clientX - D.x;
+        if (!D.moved) {
+          if (Math.abs(dx) < 6) return;
+          if (!D.canFlip || (D.side === 1 && dx > 0) || (D.side === -1 && dx < 0)) { D.moved = 'swipe'; return; }
+          D.moved = 'drag'; D.leaf.style.transition = 'none'; S.book.style.transition = 'none'; D.leaf.style.zIndex = S.L + 2;
+        }
+        if (D.moved !== 'drag') return;
+        var c = Math.max(-1, Math.min(1, (e.clientX - D.sp) / S.pw)), th = Math.acos(c) * 180 / Math.PI; // 0..180
+        if (S.mob) { var vr2 = view.getBoundingClientRect(), spm = D.side === 1 ? vr2.left : vr2.left + S.pw; c = Math.max(-1, Math.min(1, (e.clientX - spm) / S.pw)); th = Math.acos(c) * 180 / Math.PI; }
+        D.th = th; D.p = D.side === 1 ? th / 180 : 1 - th / 180;
+        D.v = (e.clientX - D.lastX) / Math.max(1, performance.now() - D.t); D.lastX = e.clientX; D.t = performance.now();
+        D.leaf.style.transform = 'rotateY(' + (-th) + 'deg)';
+        D.leaf.style.setProperty('--sh', (Math.sin(th * Math.PI / 180) * .4).toFixed(3));
+        var tgt = txFor(S.pos + D.side);
+        S.book.style.transform = 'translateX(' + (D.tx0 + (tgt - D.tx0) * D.p) + 'px)';
+      });
+      function endDrag(e) {
+        if (!D) return; var d = D; D = null;
+        if (d.moved === 'drag') {
+          var commit = d.p > .35 || (d.side === 1 ? d.v < -.5 : d.v > .5);
+          if (d.side === 1 ? d.v > .5 : d.v < -.5) commit = false;
+          var leaf = d.leaf;
+          leaf.style.transition = ''; S.book.style.transition = '';
+          void leaf.offsetWidth;
+          var dir = commit ? d.side : 0;
+          leaf.style.transform = 'rotateY(' + ((d.side === 1) === commit ? -180 : 0) + 'deg)';
+          leaf.style.setProperty('--sh', 0);
+          S.pos = Math.max(0, Math.min(S.maxPos, S.pos + dir)); apply(false);
+          setTimeout(function () { leaf.style.transform = ''; }, 950);
+        } else if (d.moved === 'swipe') {
+          var dx2 = e.clientX - d.x; go(dx2 < 0 ? 1 : -1);
+        } else {
+          if (e.target.closest && e.target.closest('a')) return;
+          var r = view.getBoundingClientRect(); go(e.clientX < r.left + r.width / 2 ? -1 : 1);
+        }
+      }
+      stage.addEventListener('pointerup', endDrag);
+      stage.addEventListener('pointercancel', function () { if (D) { D = null; apply(true); } });
       apply(true);
       next.focus({ preventScroll: true });
     }).catch(function () {
