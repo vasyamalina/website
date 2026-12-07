@@ -128,5 +128,6 @@
     apply(); kick();
   }
   function init(){[].forEach.call(document.querySelectorAll('article[id]'),build);}
+  window.Book3D={build:build,init:init};
   if(document.readyState!=='loading') init(); else document.addEventListener('DOMContentLoaded',init);
 })();
