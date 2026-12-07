@@ -152,10 +152,10 @@
       svg.setAttribute('viewBox', vb.map(r1).join(' '));
       var px = stage.clientWidth || 320;
       var k = vb[2] / px;
+      root.classList.toggle('zoomed', vb[2] < world[2] * 0.98);
       dots.forEach(function (d) { d[0].setAttribute('r', r1(8 * k)); d[1].setAttribute('r', r1(3.6 * k)); });
     }
     function setView(name) {
-      if (name === view) return;
       view = name;
       var to = name === 'e' ? europe : world, from = vb.slice(), t0 = null;
       cancelAnimationFrame(raf);
@@ -204,12 +204,96 @@
     function hideTip() { tip.classList.remove('show'); }
     function ccOf(e) { var n = e.target.closest && e.target.closest('[data-cc]'); return n ? n.getAttribute('data-cc') : null; }
 
-    svg.addEventListener('pointermove', function (e) { var cc = ccOf(e); if (cc) showTip(cc, e); else hideTip(); });
+    // zoom / pan
+    var ptrs = {}, nptr = 0, drag = null, pinch = null, moved = false;
+    function clampVB() {
+      var w = Math.min(world[2], Math.max(world[2] / 10, vb[2]));
+      vb[2] = w; vb[3] = w / AR;
+      vb[0] = Math.min(Math.max(vb[0], world[0]), world[0] + world[2] - vb[2]);
+      vb[1] = Math.min(Math.max(vb[1], world[1]), world[1] + world[3] - vb[3]);
+    }
+    function manual() {
+      view = null;
+      var bs = root.querySelectorAll('.tmap-b');
+      for (var q = 0; q < bs.length; q++) bs[q].classList.remove('on');
+    }
+    function zoomAt(f, fx, fy) {
+      cancelAnimationFrame(raf);
+      var px = vb[0] + fx * vb[2], py = vb[1] + fy * vb[3];
+      vb[2] = vb[2] / f; vb[3] = vb[2] / AR;
+      vb[0] = px - fx * vb[2]; vb[1] = py - fy * vb[3];
+      clampVB(); manual(); apply();
+    }
+    function frac(e) {
+      var r = stage.getBoundingClientRect();
+      return [Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)), Math.min(1, Math.max(0, (e.clientY - r.top) / r.height))];
+    }
+    var zb = document.createElement('div');
+    zb.className = 'tmap-z';
+    [['+', 1.7, root.getAttribute('data-zin') || 'Zoom in'], ['\u2212', 1 / 1.7, root.getAttribute('data-zout') || 'Zoom out']].forEach(function (z) {
+      var bt = document.createElement('button');
+      bt.type = 'button'; bt.textContent = z[0]; bt.setAttribute('aria-label', z[2]);
+      bt.addEventListener('click', function (e) { e.stopPropagation(); zoomAt(z[1], .5, .5); });
+      zb.appendChild(bt);
+    });
+    stage.appendChild(zb);
+    var hint = root.getAttribute('data-hint');
+    if (hint) { var hp = document.createElement('p'); hp.className = 'tmap-h'; hp.textContent = hint; root.appendChild(hp); }
+
+    svg.addEventListener('pointerdown', function (e) {
+      ptrs[e.pointerId] = { x: e.clientX, y: e.clientY }; nptr++;
+      try { svg.setPointerCapture(e.pointerId); } catch (x) {}
+      if (nptr === 2) {
+        var k2 = Object.keys(ptrs), a1 = ptrs[k2[0]], a2 = ptrs[k2[1]];
+        pinch = { d: Math.hypot(a1.x - a2.x, a1.y - a2.y) || 1, cx: (a1.x + a2.x) / 2, cy: (a1.y + a2.y) / 2 };
+        drag = null; moved = true; hideTip();
+      } else if (nptr === 1) {
+        drag = { x: e.clientX, y: e.clientY, vx: vb[0], vy: vb[1] }; moved = false;
+      }
+    });
+    svg.addEventListener('pointermove', function (e) {
+      if (ptrs[e.pointerId]) { ptrs[e.pointerId].x = e.clientX; ptrs[e.pointerId].y = e.clientY; }
+      if (pinch && nptr === 2) {
+        var k2 = Object.keys(ptrs), a1 = ptrs[k2[0]], a2 = ptrs[k2[1]];
+        var d = Math.hypot(a1.x - a2.x, a1.y - a2.y) || 1, cx = (a1.x + a2.x) / 2, cy = (a1.y + a2.y) / 2;
+        var r = stage.getBoundingClientRect(), kk = vb[2] / r.width;
+        vb[0] -= (cx - pinch.cx) * kk; vb[1] -= (cy - pinch.cy) * kk;
+        zoomAt(d / pinch.d, Math.min(1, Math.max(0, (cx - r.left) / r.width)), Math.min(1, Math.max(0, (cy - r.top) / r.height)));
+        pinch.d = d; pinch.cx = cx; pinch.cy = cy;
+        return;
+      }
+      if (drag && nptr === 1 && vb[2] < world[2] * 0.98) {
+        var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+        if (Math.abs(dx) + Math.abs(dy) > 4) { moved = true; hideTip(); cancelAnimationFrame(raf); manual(); }
+        if (moved) {
+          var kk2 = vb[2] / (stage.clientWidth || 320);
+          vb[0] = drag.vx - dx * kk2; vb[1] = drag.vy - dy * kk2;
+          clampVB(); apply();
+          return;
+        }
+      }
+      if (nptr === 0 || e.pointerType === 'mouse') { var cc = ccOf(e); if (cc) showTip(cc, e); else hideTip(); }
+    });
+    function up(e) {
+      if (ptrs[e.pointerId]) { delete ptrs[e.pointerId]; nptr = Math.max(0, nptr - 1); }
+      pinch = null;
+      if (nptr === 1) { var k1 = Object.keys(ptrs)[0]; drag = { x: ptrs[k1].x, y: ptrs[k1].y, vx: vb[0], vy: vb[1] }; }
+      else drag = null;
+    }
+    svg.addEventListener('pointerup', up);
+    svg.addEventListener('pointercancel', up);
     svg.addEventListener('pointerleave', hideTip);
     svg.addEventListener('click', function (e) {
+      if (moved) { moved = false; return; }
       var cc = ccOf(e);
       if (cc) { highlight(cc); showTip(cc, e); } else { clearOn(); hideTip(); }
     });
+    svg.addEventListener('dblclick', function (e) { var f = frac(e); zoomAt(2, f[0], f[1]); });
+    svg.addEventListener('wheel', function (e) {
+      if (!(e.ctrlKey || e.metaKey)) return;
+      e.preventDefault();
+      var f = frac(e); zoomAt(e.deltaY < 0 ? 1.3 : 1 / 1.3, f[0], f[1]);
+    }, { passive: false });
 
     Object.keys(chips).forEach(function (cc) {
       var c = chips[cc];
@@ -236,4 +320,28 @@
     window.addEventListener('resize', apply);
     root.classList.add('ready');
   }
+})();
+
+/* Hobby cards: equal height while closed; an opened list only grows its own card */
+(function () {
+  var grid = document.querySelector('.hobby-grid');
+  if (!grid) return;
+  function measure() {
+    var cards = [].slice.call(grid.children), cols = 1;
+    try { cols = getComputedStyle(grid).gridTemplateColumns.split(' ').length; } catch (e) {}
+    if (cols < 2) { grid.style.setProperty('--hmin', '0px'); return; }
+    var prev = grid.style.getPropertyValue('--hmin');
+    grid.style.setProperty('--hmin', '0px');
+    var max = 0;
+    cards.forEach(function (c) { if (!c.querySelector('details[open]')) max = Math.max(max, c.offsetHeight); });
+    if (!max && prev) { grid.style.setProperty('--hmin', prev); return; }
+    grid.style.setProperty('--hmin', max + 'px');
+  }
+  var t;
+  function later() { clearTimeout(t); t = setTimeout(measure, 30); }
+  grid.addEventListener('toggle', later, true);
+  window.addEventListener('resize', later);
+  window.addEventListener('load', later);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(later);
+  measure();
 })();
