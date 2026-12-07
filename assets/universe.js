@@ -130,31 +130,32 @@
     root.appendChild(og);
 
     if (hasQuotes) {
-      var panel = mk('div', 'vt-panel');
-      panel.hidden = true;
-      panel.setAttribute('aria-live', 'polite');
-      root.appendChild(panel);
-      var cur = null;
+      var dlg = mk('dialog', 'vt-pop');
+      dlg.setAttribute('aria-label', 'Quote');
+      var inner = mk('div', 'vt-popin');
+      var x = mk('button', 'vt-popx', '\u00d7'); x.type = 'button'; x.setAttribute('aria-label', EN ? 'Close' : '\u0417\u0430\u043a\u0440\u044b\u0442\u044c');
+      dlg.appendChild(x); dlg.appendChild(inner);
+      root.appendChild(dlg);
+      var last = null;
+      function close() { if (dlg.open) dlg.close(); }
+      x.addEventListener('click', close);
+      dlg.addEventListener('click', function (e) { if (e.target === dlg) close(); });
+      dlg.addEventListener('close', function () { if (last) last.focus(); });
       root.addEventListener('click', function (e) {
         var b = e.target.closest && e.target.closest('[data-q]');
         if (!b || !root.contains(b)) return;
-        var id = b.getAttribute('data-q');
-        var all = root.querySelectorAll('.vt-card.on');
-        for (var i = 0; i < all.length; i++) all[i].classList.remove('on');
-        if (cur === id) { cur = null; panel.hidden = true; return; }
-        cur = id; b.classList.add('on');
-        var q = Q[id];
-        panel.innerHTML = '';
-        panel.appendChild(mk('div', 'vt-pn', b.querySelector('.vt-n').textContent));
-        panel.appendChild(mk('div', 'vt-ps', b.querySelector('.vt-s').textContent));
+        var q = Q[b.getAttribute('data-q')];
+        last = b;
+        inner.innerHTML = '';
+        inner.appendChild(mk('div', 'vt-pn', b.querySelector('.vt-n').textContent));
+        inner.appendChild(mk('div', 'vt-ps', b.querySelector('.vt-s').textContent));
         var bq = mk('blockquote', 'vt-pq');
-        bq.appendChild(mk('p', null, '«' + q[0] + '»'));
+        bq.appendChild(mk('p', null, '\u00ab' + q[0] + '\u00bb'));
         bq.appendChild(mk('cite', null, q[1]));
-        panel.appendChild(bq);
+        inner.appendChild(bq);
         var a = mk('a', 'vt-pr', TT.read); a.href = q[2];
-        panel.appendChild(a);
-        panel.hidden = false;
-        panel.classList.remove('swap'); void panel.offsetWidth; panel.classList.add('swap');
+        inner.appendChild(a);
+        if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
       });
     }
     var det = root.closest('details');
