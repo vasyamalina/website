@@ -67,3 +67,6 @@ html[data-theme="dark"] .route .pin circle.halo{fill:#8FBF8F}
 html[data-theme="dark"] .route .pin.now circle.dot{fill:#E39A6B}
 html[data-theme="dark"] .route .pin.now circle.halo{fill:#E39A6B}
 @media (prefers-reduced-motion:reduce){.route .pin.now circle.halo{animation:none}}
+
+/* Тёмная тема: на компьютере у меню не должно быть своего тёмного прямоугольника поверх стеклянной шапки */
+html[data-theme="dark"] .site-nav:not(.open){background:transparent !important}
