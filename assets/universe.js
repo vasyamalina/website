@@ -31,6 +31,26 @@
         qhint: 'Tap a character marked with « to see a line from the book.', read: 'Read the excerpt →', qmark: 'Has a quote from the book'
       }
     },
+    vinculum: {
+      ru: {
+        legend: '', others: 'Не родственники', c2: 1,
+        cols: [
+          { title: 'Семья Винченцо', cards: [['adrpar', 'Родители Адриана', 'рыбак и его жена, погибли в пожаре', 'tl'], ['adrian', 'Адриан Винченцо', 'сирота из Сиракуз', 'hot']] },
+          { title: 'Семья Романо', cards: [['vittorio', 'Витторио Романо', 'дед, глава теневой Лигурии', 'cu'], ['isabella', 'Изабелла Романо', 'внучка Витторио', 'hot']] }
+        ],
+        other: [['mario', 'Марио', 'торговец тунцом'], ['Чезаре', 'семнадцатилетний воришка'], ['Телохранители', 'трое в серых костюмах'], ['Банда из Сиракуз', 'вымогатели, убийцы родителей']],
+        qhint: '', read: 'Читать отрывок →', qmark: 'Есть цитата из книги'
+      },
+      en: {
+        legend: '', others: 'Not relatives', c2: 1,
+        cols: [
+          { title: 'House of Vincenzo', cards: [['adrpar', "Adrian's parents", 'a fisherman and his wife, died in a fire', 'tl'], ['adrian', 'Adrian Vincenzo', 'orphan from Syracuse', 'hot']] },
+          { title: 'House of Romano', cards: [['vittorio', 'Vittorio Romano', 'grandfather, head of shadow Liguria', 'cu'], ['isabella', 'Isabella Romano', 'Vittorio’s granddaughter', 'hot']] }
+        ],
+        other: [['mario', 'Mario', 'tuna trader'], ['Cesare', 'seventeen-year-old thief'], ['Bodyguards', 'three men in grey suits'], ['Syracuse gang', 'racketeers, killed his parents']],
+        qhint: '', read: 'Read the excerpt →', qmark: 'Has a quote from the book'
+      }
+    },
     venezia: {
       ru: {
         legend: 'любовный треугольник', others: 'Не родственники',
@@ -74,6 +94,22 @@
       adrpar: ['A knot must be stronger than a person’s word, Adrian. A word can be taken back. A good knot never.', "Vinculum · chapter 1, his father's words", '/en/book/vinculum']
     }
   };
+  var QVIN = {
+    ru: {
+      adrpar: ['Узел должен быть крепче человеческого слова, Адриан. Слово можно забрать назад. Хороший узел — никогда.', 'Vinculum · глава 1', '/book/vinculum'],
+      adrian: ['Мне всё равно, кто вы. Но если ваш человек сделает ещё один шаг в мою сторону, я всажу ему это в артерию до того, как он успеет спустить курок.', 'Vinculum · глава 1', '/book/vinculum'],
+      vittorio: ['Ни суеты. Ни страха. Ни детских соплей. Только холодный расчёт, ненависть и звериный инстинкт выжить.', 'Vinculum · глава 1', '/book/vinculum'],
+      isabella: ['Дедушка говорит, что вы контролируете правила.', 'Vinculum · пролог', '/book/vinculum'],
+      mario: ['Эй, сирота! Пошёл вон от лавки!', 'Vinculum · глава 1', '/book/vinculum']
+    },
+    en: {
+      adrpar: ['A knot must be stronger than a man\u2019s word, Adrian. A word can be taken back. A good knot \u2014 never.', 'Vinculum \u00b7 chapter 1', '/en/book/vinculum'],
+      adrian: ["I don't care who you are. But if your man takes one more step towards me, I'll put this in his artery before he can pull the trigger.", 'Vinculum \u00b7 chapter 1', '/en/book/vinculum'],
+      vittorio: ['No panic. No fear. No childish blubbering. Just cold calculation, hatred and an animal instinct to survive.', 'Vinculum \u00b7 chapter 1', '/en/book/vinculum'],
+      isabella: ['Grandfather says you control the rules.', 'Vinculum \u00b7 prologue', '/en/book/vinculum'],
+      mario: ['Hey, orphan! Get away from the stall!', 'Vinculum \u00b7 chapter 1', '/en/book/vinculum']
+    }
+  };
   var QV = {
     ru: {
       nessa: ['Это не гниль. Это патина. След времени.', 'Venezia Nera · глава 1', '/book/venezia-nera'],
@@ -101,7 +137,7 @@
     var T = TREES[book] && (EN ? TREES[book].en : TREES[book].ru);
     if (!T) return;
     var hasQuotes = true;
-    var Q = book === 'venezia' ? (EN ? QV.en : QV.ru) : (EN ? QUOTES.en : QUOTES.ru);
+    var Q = book === 'venezia' ? (EN ? QV.en : QV.ru) : book === 'vinculum' ? (EN ? QVIN.en : QVIN.ru) : (EN ? QUOTES.en : QUOTES.ru);
     var TT = T;
     root.innerHTML = '';
     root.classList.add('vt');
@@ -132,13 +168,16 @@
       col.appendChild(grp);
       cols.appendChild(col);
     });
-    cols.appendChild(mk('div', 'vt-tri'));
+    if (T.c2) cols.classList.add('c2');
+    if (T.legend) cols.appendChild(mk('div', 'vt-tri'));
     root.appendChild(cols);
 
-    var lg = mk('div', 'vt-legend');
-    lg.appendChild(mk('span', 'vt-lgl'));
-    lg.appendChild(mk('span', null, T.legend));
-    root.appendChild(lg);
+    if (T.legend) {
+      var lg = mk('div', 'vt-legend');
+      lg.appendChild(mk('span', 'vt-lgl'));
+      lg.appendChild(mk('span', null, T.legend));
+      root.appendChild(lg);
+    }
 
     root.appendChild(mk('div', 'vt-oh', T.others));
     var og = mk('div', 'vt-others');
