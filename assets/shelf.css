@@ -53,3 +53,5 @@ html[data-theme="dark"] .shelf-btn.alt{background:transparent;color:#7FAE82 !imp
 html[data-theme="dark"] .shelf-note{color:#8E978A}
 
 .sec-grid .shelf{--u:.6px;margin:4px 0 0;max-width:none}.sec-grid .shelf-wall{padding:22px 8px 0;border-radius:12px}.sec-grid .shelf-board{height:14px;margin:0 -8px}.sec-grid .shelf-row{min-height:calc(210 * var(--u) + 24px);gap:5px}.sec-grid .sbk-t{font-size:10px!important;letter-spacing:.1em;margin:6px 0}.sec-grid .sbk-a{font-size:8px;margin-bottom:3px}.sec-grid .sbk-sp{padding:8px 0}
+.sec-grid #shelf-root{position:relative;z-index:2;width:78%;margin:0 auto}
+.sec-grid .shelf{--u:.46px}.sec-grid .shelf-wall{padding:16px 6px 0}.sec-grid .shelf-board{height:10px;margin:0 -6px}.sec-grid .shelf-row{min-height:calc(210 * var(--u) + 18px);gap:4px}.sec-grid .sbk-t{font-size:8px!important;margin:4px 0}.sec-grid .sbk-a{font-size:6px}.sec-grid .sbk-sp{padding:6px 0}.sec-grid .sbk-sp:before{top:4px}.sec-grid .sbk-sp:after{bottom:4px}
