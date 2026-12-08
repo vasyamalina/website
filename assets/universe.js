@@ -141,7 +141,7 @@
     var hasQuotes = true;
     var Q = book === 'venezia' ? (EN ? QV.en : QV.ru) : book === 'vinculum' ? (EN ? QVIN.en : QVIN.ru) : (EN ? QUOTES.en : QUOTES.ru);
     var TT = T;
-    var PH = book === 'venezia' ? { nessa: 1, damiano: 1, kristian: 1 } : book === 'vesper' ? { cassian: 1, adrian: 1, isabella: 1 } : {};
+    var PH = book === 'venezia' ? { nessa: 1, damiano: 1, kristian: 1 } : book === 'vesper' ? { cassian: 1, adrian: 1, isabella: 1 } : book === 'vinculum' ? { adrian: 1, isabella: 1 } : {};
     root.innerHTML = '';
     root.classList.add('vt');
 
