@@ -14,7 +14,7 @@
 
   var css = [
     '.fb{border:0;padding:0;margin:0;max-width:none;max-height:none;width:100vw;height:100vh;height:100dvh;background:transparent;color:#F3EEDF;overflow:hidden;font-family:Inter,system-ui,sans-serif}',
-    '.fb::backdrop{background:rgba(14,20,16,.82);backdrop-filter:blur(4px)}',
+    '.fb::backdrop{background:rgba(12,18,14,.9);}',
     '.fb-x{position:absolute;right:14px;top:12px;z-index:5;width:40px;height:40px;border-radius:50%;border:1px solid rgba(243,238,223,.35);background:rgba(20,28,22,.6);color:#F3EEDF;font-size:22px;line-height:1;padding:0;cursor:pointer}',
     '.fb-wrap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:12px}',
     '.fb-stage{perspective:2200px;display:flex;justify-content:center}',
@@ -24,6 +24,8 @@
     '.fb-board{position:absolute;top:-6px;height:calc(100% + 12px);width:calc(50% + 6px);background:linear-gradient(90deg,#3a2a22,#2a1e18);box-shadow:0 18px 40px rgba(0,0,0,.55);border-radius:4px}',
     '.fb-board.l{left:-6px;border-radius:8px 2px 2px 8px;transition:opacity .5s}.fb-board.r{left:50%;border-radius:2px 8px 8px 2px;transition:opacity .5s}',
     '.fb-book.c0 .fb-board.l,.fb-book.cL .fb-board.r{opacity:0}',
+    '.fb-leaf.far{visibility:hidden}',
+    '.fb-leaf.mv{will-change:transform}',
     '.fb-leaf{position:absolute;left:50%;top:0;transform-origin:left center;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.45,.05,.2,1)}',
     '.fb-leaf.f{transform:rotateY(-180deg)}',
     '.fb-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;box-sizing:border-box;background:#F4ECD8;color:#2A2622}',
@@ -176,8 +178,7 @@
       var view = mk('div', 'fb-view' + (mob ? ' m' : ''));
       view.style.width = (mob ? pw : pw * 2) + 'px'; view.style.height = ph + 'px';
       var book = mk('div', 'fb-book'); book.style.width = pw * 2 + 'px'; book.style.height = ph + 'px';
-      book.appendChild(mk('div', 'fb-board l')); book.appendChild(mk('div', 'fb-board r'));
-      var leaves = [];
+            var leaves = [];
       for (var i = 0; i < L; i++) {
         var leaf = mk('div', 'fb-leaf'); leaf.style.width = pw + 'px'; leaf.style.height = ph + 'px';
         [faces[2 * i], faces[2 * i + 1]].forEach(function (f, k) {
@@ -278,10 +279,12 @@
   function apply(instant) {
     var s = S.mob ? Math.ceil(S.pos / 2) : S.pos, L = S.L, pw = S.pw;
     S.leaves.forEach(function (leaf, i) {
+      leaf.classList.toggle('far', i < s - 3 || i > s + 2);
       var flipped = i < s, was = leaf.classList.contains('f');
       if (flipped !== was) {
         leaf.style.zIndex = L + 2; // moving leaf on top while it turns
         setTimeout(function () { leaf.style.zIndex = flipped ? i : L - i; }, instant ? 0 : 480);
+        leaf.classList.add('mv'); setTimeout(function () { leaf.classList.remove('mv'); }, 1000);
         leaf.classList.toggle('f', flipped);
       } else if (leaf.style.zIndex === '') leaf.style.zIndex = flipped ? i : L - i;
     });
