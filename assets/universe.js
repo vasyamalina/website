@@ -158,6 +158,16 @@
       return c;
     }
 
+    function phSrc(id) { return '/assets/img/heroes/' + id + '.webp?v=2'; }
+    var warmed = false;
+    function warm() {
+      if (warmed) return; warmed = true;
+      Object.keys(PH).forEach(function (id) { var i = new Image(); i.decoding = 'async'; i.src = phSrc(id); });
+    }
+    var dt = root.closest('details');
+    if (dt) { dt.addEventListener('toggle', function () { if (dt.open) warm(); }); if (dt.open) warm(); }
+    root.addEventListener('pointerover', warm, { once: true });
+    root.addEventListener('touchstart', warm, { once: true, passive: true });
     var cols = mk('div', 'vt-cols');
     T.cols.forEach(function (c) {
       var col = mk('div', 'vt-col');
@@ -206,7 +216,7 @@
         last = b;
         inner.innerHTML = '';
         var qid = b.getAttribute('data-q');
-        if (PH[qid]) { var im = mk('img', 'vt-pimg'); im.src = '/assets/img/heroes/' + qid + '.jpg?v=1'; im.alt = b.querySelector('.vt-n').textContent; im.width = 720; im.height = 900; im.decoding = 'async'; inner.appendChild(im); }
+        if (PH[qid]) { var im = mk('img', 'vt-pimg'); im.src = phSrc(qid); im.alt = b.querySelector('.vt-n').textContent; im.width = 600; im.height = 750; im.decoding = 'async'; inner.appendChild(im); }
         inner.appendChild(mk('div', 'vt-pn', b.querySelector('.vt-n').textContent));
         inner.appendChild(mk('div', 'vt-ps', b.querySelector('.vt-s').textContent));
         var bq = mk('blockquote', 'vt-pq');
