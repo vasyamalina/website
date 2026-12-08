@@ -79,6 +79,7 @@
   var QUOTES = {
     ru: {
       isabella: ['Я приехала похоронить своего дедушку. Я имею право здесь находиться.', 'Vesper · глава 1', '/book/vesper'],
+      cassian: ['Моя маленькая, в Сити нас с первого дня учат одной простой, циничной истине: выигрывает только тот, кто готов поставить на кон абсолютно всё.', 'Vesper · глава 13', '/book/vesper'],
       adrian: ['Правила созданы для того, чтобы гости чувствовали себя в безопасности, принцесса. Но настоящая власть начинается там, где правила заканчиваются.', 'Vesper · пролог', '/book/vesper'],
       vittorio: ['Стены «Vesper» действительно всё видят и всё помнят.', 'Vesper · пролог', '/book/vesper'],
       vargas: ['Эту рыжую девчонку будет легко сломать. Мы заберём у неё всё ещё до заката.', 'Vesper · глава 1', '/book/vesper'],
@@ -87,6 +88,7 @@
     },
     en: {
       isabella: ['I came to bury my grandfather. I have every right to be here.', 'Vesper · chapter 1', '/en/book/vesper'],
+      cassian: ['Little one, in the City they teach us one simple, cynical truth from day one: the only one who wins is the one ready to stake absolutely everything.', 'Vesper \u00b7 chapter 13', '/en/book/vesper'],
       adrian: ['Rules exist so that guests feel safe, princess. But real power begins where the rules end.', 'Vesper · prologue', '/en/book/vesper'],
       vittorio: ['The walls of Vesper really do see everything and remember everything.', 'Vesper · prologue', '/en/book/vesper'],
       vargas: ["That red-haired girl will be easy to break. We'll take everything from her before sunset.", 'Vesper · chapter 1', '/en/book/vesper'],
@@ -139,7 +141,7 @@
     var hasQuotes = true;
     var Q = book === 'venezia' ? (EN ? QV.en : QV.ru) : book === 'vinculum' ? (EN ? QVIN.en : QVIN.ru) : (EN ? QUOTES.en : QUOTES.ru);
     var TT = T;
-    var PH = book === 'venezia' ? { nessa: 1, damiano: 1, kristian: 1 } : {};
+    var PH = book === 'venezia' ? { nessa: 1, damiano: 1, kristian: 1 } : book === 'vesper' ? { cassian: 1 } : {};
     root.innerHTML = '';
     root.classList.add('vt');
 
