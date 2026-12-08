@@ -139,6 +139,7 @@
     var hasQuotes = true;
     var Q = book === 'venezia' ? (EN ? QV.en : QV.ru) : book === 'vinculum' ? (EN ? QVIN.en : QVIN.ru) : (EN ? QUOTES.en : QUOTES.ru);
     var TT = T;
+    var PH = book === 'venezia' ? { nessa: 1, damiano: 1, kristian: 1 } : {};
     root.innerHTML = '';
     root.classList.add('vt');
 
@@ -202,6 +203,8 @@
         var q = Q[b.getAttribute('data-q')];
         last = b;
         inner.innerHTML = '';
+        var qid = b.getAttribute('data-q');
+        if (PH[qid]) { var im = mk('img', 'vt-pimg'); im.src = '/assets/img/heroes/' + qid + '.jpg?v=1'; im.alt = b.querySelector('.vt-n').textContent; im.width = 720; im.height = 900; im.decoding = 'async'; inner.appendChild(im); }
         inner.appendChild(mk('div', 'vt-pn', b.querySelector('.vt-n').textContent));
         inner.appendChild(mk('div', 'vt-ps', b.querySelector('.vt-s').textContent));
         var bq = mk('blockquote', 'vt-pq');
