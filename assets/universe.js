@@ -79,8 +79,8 @@
   var QUOTES = {
     ru: {
       isapar: ['Она никогда не видела их лиц, не помнила их тепла — лишь холодные, молчаливые портреты в закрытой галерее.', 'Vesper · глава 41', '/book/vesper'],
-      artur: ['Это атака нового типа, мистер Вентури. Позиции открываются не через стандартные биржевые площадки Лондона или Франкфурта.', 'Vesper · глава 23', '/book/vesper'],
-      caspar: ['Именно это качество я в вас и запомнила еще во время нашего разговора в особняке.', 'Vesper · глава 34, леди Элеонора', '/book/vesper'],
+      artur: ["Кассиан — предатель своей семьи! Он сговорился с этой девчонкой из Генуи! Он хочет разрушить наш семейный бизнес!", "Vesper · глава 31", "/book/vesper"],
+      caspar: ["Бывают либо активы, либо пассивы. И мисс Романо — самый токсичный пассив, который ты мог притянуть в свой баланс.", "Vesper · глава 19, леди Элеонора", "/book/vesper"],
       maximilian: ['Вы выглядите невероятно. Лигурийская ночь проиграла вам еще до того, как вы ступили на эту палубу.', 'Vesper · глава 37', '/book/vesper'],
       dupont: ['В этом бизнесе главное — стабильность. А стабильность обеспечивают те, у кого в руках реальные рычаги, а не просто громкое имя на бумаге.', 'Vesper · глава 7', '/book/vesper'],
       donato: ['Изабелла… ты хуже своего деда… Витторио хотя бы убивал честно!', 'Vesper · глава 30', '/book/vesper'],
@@ -97,8 +97,8 @@
     },
     en: {
       isapar: ['She had never seen their faces, never remembered their warmth — only cold, silent portraits in a locked gallery.', 'Vesper \u00b7 chapter 41', '/en/book/vesper'],
-      artur: ['This is a new kind of attack, Mr. Venturi. The positions are not being opened through the standard London or Frankfurt exchanges.', 'Vesper \u00b7 chapter 23', '/en/book/vesper'],
-      caspar: ['That is exactly the quality I remembered in you from our conversation at the mansion.', 'Vesper \u00b7 chapter 34, Lady Eleonora', '/en/book/vesper'],
+      artur: ["Cassian is a traitor to his family! He has conspired with that girl from Genoa! He wants to destroy our family business!", "Vesper · chapter 31", "/en/book/vesper"],
+      caspar: ["There are either assets or liabilities. And Miss Romano is the most toxic liability you could have dragged onto your balance sheet.", "Vesper · chapter 19, Lady Eleonora", "/en/book/vesper"],
       maximilian: ['You look incredible. The Ligurian night lost to you before you even stepped onto this deck.', 'Vesper \u00b7 chapter 37', '/en/book/vesper'],
       dupont: ['In this business what matters is stability. And stability is ensured by those who hold the real levers, not just a loud name on paper.', 'Vesper \u00b7 chapter 7', '/en/book/vesper'],
       donato: ["Isabella… you're worse than your grandfather… At least Vittorio killed honestly!", 'Vesper \u00b7 chapter 30', '/en/book/vesper'],
@@ -132,26 +132,26 @@
   };
   var QV = {
     ru: {
-      giorgio: ['Отец искал архив двадцать лет.', 'Venezia Nera · глава 25, слова Дамиано', '/book/venezia-nera'],
-      lucia: ['Тише, солнышко.', 'Venezia Nera · глава 23', '/book/venezia-nera'],
+      giorgio: ["Вопрос с семьёй Вейн будет решён до Рождества. Печать — моя.", "Venezia Nera · глава 26, письмо Джорджо", "/book/venezia-nera"],
+      lucia: ["Пусть остаётся как есть, солнышко. Некоторые раны нельзя заклеивать.", "Venezia Nera · глава 23", "/book/venezia-nera"],
       ottavio: ['Я знал её с рождения. Лючия Ланди. Самая талантливая хранительница за последние три века.', 'Venezia Nera · глава 24', '/book/venezia-nera'],
-      beatrice: ['Я ничего о ней не знаю, кроме имени. И фотографии.', 'Venezia Nera · глава 27, слова Кристиана', '/book/venezia-nera'],
+      beatrice: ["Беатриче. У неё было имя. Всю жизнь я называл её просто «она».", "Venezia Nera · глава 26, слова Кристиана", "/book/venezia-nera"],
       bepi: ['Строгай. Пока не захочешь что-нибудь сказать.', 'Venezia Nera · глава 27', '/book/venezia-nera'],
       anselmo: ['Я крестил её. И провожал в ту ночь. Я последний, кто видел её в Венеции.', 'Venezia Nera · глава 31', '/book/venezia-nera'],
-      bellini: ['Двадцатого мои родители выехали из Милана по трассе А4. На восток. В Венецию.', 'Venezia Nera · глава 33, слова Нессы', '/book/venezia-nera'],
+      bellini: ["Беллини много лет приходил ко мне за бумагами, у него были долги, тёмные дела в Местре.", "Venezia Nera · глава 33, слова Оттавио", "/book/venezia-nera"],
       nessa: ['Это не гниль. Это патина. След времени.', 'Venezia Nera · глава 1', '/book/venezia-nera'],
       damiano: ['Нашу цену, Несса. Ты остаёшься с нами. Не как пленница. А как наша главная грешница.', 'Venezia Nera · пролог', '/book/venezia-nera'],
       kristian: ['Ты снова пытаешься просчитать нас, Несса.', 'Venezia Nera · пролог', '/book/venezia-nera'],
       marco: ['Ты погубишь свои глаза, девочка. И спину.', 'Venezia Nera · глава 1', '/book/venezia-nera']
     },
     en: {
-      giorgio: ['My father searched for the archive for twenty years.', "Venezia Nera \u00b7 chapter 25, Damiano's words", '/en/book/venezia-nera'],
-      lucia: ['Hush, sunshine.', 'Venezia Nera \u00b7 chapter 23', '/en/book/venezia-nera'],
+      giorgio: ["The matter of the Vane family will be settled before Christmas. The seal is mine.", "Venezia Nera · chapter 26, Giorgio's letter", "/en/book/venezia-nera"],
+      lucia: ["Let it stay as it is, sunshine. Some wounds can't be sealed shut.", "Venezia Nera · chapter 23", "/en/book/venezia-nera"],
       ottavio: ['I knew her from birth. Lucia Landi. The most gifted keeper of the last three centuries.', 'Venezia Nera \u00b7 chapter 24', '/en/book/venezia-nera'],
-      beatrice: ['I know nothing about her except her name. And a photograph.', "Venezia Nera \u00b7 chapter 27, Christian's words", '/en/book/venezia-nera'],
+      beatrice: ["Beatrice. She had a name. All my life I had called her simply \"her\".", "Venezia Nera · chapter 26, Christian's words", "/en/book/venezia-nera"],
       bepi: ["Keep planing the wood. Until you want to say something.", 'Venezia Nera \u00b7 chapter 27', '/en/book/venezia-nera'],
       anselmo: ['I baptised her. And saw her off that night. I was the last one to see her in Venice.', 'Venezia Nera \u00b7 chapter 31', '/en/book/venezia-nera'],
-      bellini: ['On the twentieth my parents left Milan on the A4. East. To Venice.', "Venezia Nera \u00b7 chapter 33, Nessa's words", '/en/book/venezia-nera'],
+      bellini: ["Bellini came to me for papers for many years. He had debts, dark business in Mestre.", "Venezia Nera · chapter 33, Ottavio's words", "/en/book/venezia-nera"],
       nessa: ["It isn't rot. It's patina. The trace of time.", 'Venezia Nera · chapter 1', '/en/book/venezia-nera'],
       damiano: ['Our price, Nessa. You stay with us. Not as a prisoner. But as our chief sinner.', 'Venezia Nera · prologue', '/en/book/venezia-nera'],
       kristian: ["You're trying to calculate us again, Nessa.", 'Venezia Nera · prologue', '/en/book/venezia-nera'],
@@ -173,7 +173,7 @@
     var hasQuotes = true;
     var Q = book === 'venezia' ? (EN ? QV.en : QV.ru) : book === 'vinculum' ? (EN ? QVIN.en : QVIN.ru) : (EN ? QUOTES.en : QUOTES.ru);
     var TT = T;
-    var PH = book === 'venezia' ? { nessa: 1, damiano: 1, kristian: 1, bepi: 1, anselmo: 1, ottavio: 1 } : book === 'vesper' ? { cassian: 1, adrian: 1, isabella: 1, dupont: 1, vargas: 1, caspar: 1, jozef: 1, kowalski: 1, vittorio: 1, artur: 1 } : book === 'vinculum' ? { adrian: 1, isabella: 1, vittorio: 1 } : {};
+    var PH = book === 'venezia' ? { nessa: 1, damiano: 1, kristian: 1, bepi: 1, anselmo: 1, ottavio: 1, lucia: 1, giorgio: 1 } : book === 'vesper' ? { cassian: 1, adrian: 1, isabella: 1, dupont: 1, vargas: 1, caspar: 1, jozef: 1, kowalski: 1, vittorio: 1, artur: 1, donato: 1, salvatore: 1, ciccio: 1, maximilian: 1 } : book === 'vinculum' ? { adrian: 1, isabella: 1, vittorio: 1 } : {};
     root.innerHTML = '';
     root.classList.add('vt');
 
@@ -190,7 +190,7 @@
       return c;
     }
 
-    function phSrc(id) { return '/assets/img/heroes/' + id + '.webp?v=5'; }
+    function phSrc(id) { return '/assets/img/heroes/' + id + '.webp?v=8'; }
     var warmed = false;
     function warm() {
       if (warmed) return; warmed = true;
