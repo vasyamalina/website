@@ -13,7 +13,7 @@
         cols: [
           { title: 'Семья Винченцо', cards: [['adrpar', 'Родители Адриана', 'погибли в пожаре', 'tl'], ['adrian', 'Адриан Винченцо', 'сын, подобран доном', 'hot']] },
           { title: 'Семья Романо', cards: [['vittorio', 'Витторио Романо', 'дед, дон, и жена', 'cu'], ['isapar', 'Родители Изабеллы', 'погибли в аварии', 'cu'], ['isabella', 'Изабелла Романо', 'внучка, наследница', 'hot']] },
-          { title: 'Семья Вентури', cards: [['artur', 'Артур Вентури', 'дядя, предатель', 'in'], ['caspar', 'Отец Кассиана', 'и леди Элеонора', 'in'], ['cassian', 'Кассиан Вентури', 'сын, банкир', 'hot']] }
+          { title: 'Семья Вентури', cards: [['artur', 'Артур Вентури', 'дядя, предатель', 'in'], ['caspar', 'Леди Элеонора', 'мать Кассиана, и её муж', 'in'], ['cassian', 'Кассиан Вентури', 'сын, банкир', 'hot']] }
         ],
         other: [['maximilian', 'Максимилиан', 'граф фон Берн'], ['dupont', 'Жан-Лоран Дюпон', 'главный враг'], ['vargas', 'Марко Варгас', 'капо Синдиката'], ['kowalski', 'Лео Ковальски', 'капо, финансист'],
           ['donato', 'Донато Рицци', 'советник-предатель'], ['jozef', 'Юзеф Ковальски', 'польский клан'], ['ciccio', 'Дон Чиччо', 'клан Палермо'], ['salvatore', 'Дон Сальваторе', 'калабрийский клан']],
@@ -24,7 +24,7 @@
         cols: [
           { title: 'House of Vincenzo', cards: [['adrpar', "Adrian's parents", 'died in a fire', 'tl'], ['adrian', 'Adrian Vincenzo', 'son, taken in by the don', 'hot']] },
           { title: 'House of Romano', cards: [['vittorio', 'Vittorio Romano', 'grandfather, don, and wife', 'cu'], ['isapar', "Isabella's parents", 'died in a car crash', 'cu'], ['isabella', 'Isabella Romano', 'granddaughter, heiress', 'hot']] },
-          { title: 'House of Venturi', cards: [['artur', 'Artur Venturi', 'uncle, traitor', 'in'], ['caspar', "Cassian's father", 'and Lady Eleonora', 'in'], ['cassian', 'Cassian Venturi', 'son, banker', 'hot']] }
+          { title: 'House of Venturi', cards: [['artur', 'Artur Venturi', 'uncle, traitor', 'in'], ['caspar', 'Lady Eleonora', "Cassian's mother, and her husband", 'in'], ['cassian', 'Cassian Venturi', 'son, banker', 'hot']] }
         ],
         other: [['maximilian', 'Maximilian', 'Count von Bern'], ['dupont', 'Jean-Laurent Dupont', 'main enemy'], ['vargas', 'Marco Vargas', 'Syndicate capo'], ['kowalski', 'Leo Kowalski', 'capo, financier'],
           ['donato', 'Donato Ricci', 'advisor, traitor'], ['jozef', 'Józef Kowalski', 'Polish clan'], ['ciccio', 'Don Ciccio', 'Palermo clan'], ['salvatore', 'Don Salvatore', 'Calabrian clan']],
@@ -173,7 +173,7 @@
     var hasQuotes = true;
     var Q = book === 'venezia' ? (EN ? QV.en : QV.ru) : book === 'vinculum' ? (EN ? QVIN.en : QVIN.ru) : (EN ? QUOTES.en : QUOTES.ru);
     var TT = T;
-    var PH = book === 'venezia' ? { nessa: 1, damiano: 1, kristian: 1, bepi: 1, anselmo: 1, ottavio: 1 } : book === 'vesper' ? { cassian: 1, adrian: 1, isabella: 1, dupont: 1, vargas: 1, caspar: 1, jozef: 1 } : book === 'vinculum' ? { adrian: 1, isabella: 1 } : {};
+    var PH = book === 'venezia' ? { nessa: 1, damiano: 1, kristian: 1, bepi: 1, anselmo: 1, ottavio: 1 } : book === 'vesper' ? { cassian: 1, adrian: 1, isabella: 1, dupont: 1, vargas: 1, caspar: 1, jozef: 1, kowalski: 1, vittorio: 1 } : book === 'vinculum' ? { adrian: 1, isabella: 1, vittorio: 1 } : {};
     root.innerHTML = '';
     root.classList.add('vt');
 
@@ -190,7 +190,7 @@
       return c;
     }
 
-    function phSrc(id) { return '/assets/img/heroes/' + id + '.webp?v=3'; }
+    function phSrc(id) { return '/assets/img/heroes/' + id + '.webp?v=4'; }
     var warmed = false;
     function warm() {
       if (warmed) return; warmed = true;
