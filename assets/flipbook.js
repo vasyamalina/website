@@ -6,7 +6,8 @@
   var BOOKS = {
     'vesper': { title: 'VESPER', kind: EN ? 'Vesper Bond · book 1' : 'Vesper Bond · книга 1', cover: '/assets/img/vesper.webp?v=3', lit: 'https://litnet.com/ru/book/vesper-b616988' },
     'vinculum': { title: 'VINCULUM', kind: EN ? 'Vesper Bond · book 2' : 'Vesper Bond · книга 2', cover: '/assets/img/vinculum.webp?v=2', lit: 'https://litnet.com/ru/book/vinculum-b630681' },
-    'venezia-nera': { title: 'VENEZIA NERA', kind: EN ? 'Noir novel' : 'Нуар', cover: '/assets/img/venezianera.webp', lit: 'https://litnet.com/ru/book/venezia-nera-b631092' }
+    'venezia-nera': { title: 'VENEZIA NERA', kind: EN ? 'Noir novel' : 'Нуар', cover: '/assets/img/venezianera.webp', lit: 'https://litnet.com/ru/book/venezia-nera-b631092' },
+    'voce': { title: 'VOCE', kind: EN ? 'Light romance' : 'Лёгкий романтический роман', cover: '/assets/img/voce.webp?v=1', lit: 'https://litnet.com/ru/book/voce-b651925' }
   };
   var T = EN
     ? { close: 'Close', prev: 'Previous page', next: 'Next page', cover: 'Cover', title: 'Title page', endl: 'The end', of: 'of', pages: 'pp.', open: 'Tap to open', author: 'Lina Krivenko', end: 'End of the free excerpt', endp: 'The story continues on Litnet.', lit: 'Read on Litnet', loading: 'Opening the book…', fail: 'Could not load the text.', base: '/en/book/' }
@@ -147,7 +148,7 @@
   function onResize() { clearTimeout(rt); rt = setTimeout(function () { if (S) render(S.id); }, 250); }
 
   function open(id) {
-    if (!BOOKS[id]) return;
+    if (!BOOKS[id] || (EN && id === 'voce')) return;
     ensure();
     var wrap = dlg.querySelector('.fb-wrap'); wrap.innerHTML = '<div class="fb-msg">' + T.loading + '</div>';
     if (!dlg.open) { if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', ''); }
