@@ -2,7 +2,7 @@
 (function(){
   var EN=location.pathname.indexOf('/en/')===0;
   /* страниц в книге (формат А5, 148 мм): толщина ≈ страниц*0.05 + 3 мм */
-  var PAGES={'vesper':700,'vinculum':500,'venezia-nera':500};
+  var PAGES={'vesper':700,'vinculum':500,'venezia-nera':500,'voce':350};
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var st=document.createElement('style');
   st.textContent=[
