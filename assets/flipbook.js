@@ -25,6 +25,8 @@
     '.fb-board{position:absolute;top:-6px;height:calc(100% + 12px);width:calc(50% + 6px);background:linear-gradient(90deg,#3a2a22,#2a1e18);box-shadow:0 18px 40px rgba(0,0,0,.55);border-radius:4px}',
     '.fb-board.l{left:-6px;border-radius:8px 2px 2px 8px;transition:opacity .5s}.fb-board.r{left:50%;border-radius:2px 8px 8px 2px;transition:opacity .5s}',
     '.fb-book.c0 .fb-board.l,.fb-book.cL .fb-board.r{opacity:0}',
+    '.fb,.fb *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}',
+    '.fb ::selection{background:transparent}',
     '.fb-leaf.far{visibility:hidden}',
     '.fb-leaf.mv{will-change:transform}',
     '.fb-leaf{position:absolute;left:50%;top:0;transform-origin:left center;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.45,.05,.2,1)}',
