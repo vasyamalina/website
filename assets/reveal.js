@@ -19,7 +19,7 @@
       var secs=[].slice.call(document.querySelectorAll('section'));
       var targets=[];
       secs.forEach(function(sec,i){
-        if(i===0 || sec.closest('dialog')) return; // первый экран показываем сразу
+        if(i===0 || sec.closest('dialog') || sec.classList.contains('gl-panel')) return; // первый экран показываем сразу
         [].slice.call(sec.children).forEach(function(ch){
           if(ch.tagName==='SCRIPT'||ch.tagName==='STYLE'||ch.tagName==='DIALOG') return;
           var kids=[].slice.call(ch.children);
