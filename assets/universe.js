@@ -55,7 +55,7 @@
       ru: {
         legend: 'история, которая началась с голоса', others: 'Остальные герои', t12: 1,
         cols: [
-          { title: 'Семья Марчелли', cards: [['vera', 'Вера', 'их бабушка, из Ленинграда', 'tl'], ['giulia', 'Джулия', 'сестра Лоренцо', 'in'], ['lorenzo', 'Лоренцо Марчелли', 'винодел из Фраскати', '~hot']] },
+          { title: 'Семья Марчелли', cards: [['vera', 'Вера', 'их бабушка, из Ленинграда', 'tl'], ['otec', 'Отец Лоренцо', 'умер четыре года назад', 'in'], ['mother', 'Мама Лоренцо', 'живёт во Флоренции', '~in'], ['giulia', 'Джулия', 'сестра Лоренцо', 'in'], ['lorenzo', 'Лоренцо Марчелли', 'винодел из Фраскати', '~hot']] },
           { title: 'Семья Воронцовых', cards: [['mama', 'Мама Алисы', 'болеет, нужны лекарства', 'in'], ['vanya', 'Ваня', 'брат Алисы, 19 лет, студент', 'in'], ['alisa', 'Алиса Воронцова', 'переводчица из Самары, 25 лет', '~hot']] },
           { title: 'Люди Сомова', cards: [['somov', 'Виктор Сомов', 'московский ресторатор', 'cu'], ['pavel', 'Павел', 'юрист Сомова', '~in'], ['arkady', 'Аркадий', 'молодой переводчик Сомова', '~in']] }
         ],
@@ -65,7 +65,7 @@
       en: {
         legend: 'a story that began with a voice', others: 'Everyone else', t12: 1,
         cols: [
-          { title: 'House of Marchelli', cards: [['vera', 'Vera', 'their grandmother, from Leningrad', 'tl'], ['giulia', 'Giulia', 'Lorenzo’s sister', 'in'], ['lorenzo', 'Lorenzo Marchelli', 'winemaker from Frascati', '~hot']] },
+          { title: 'House of Marchelli', cards: [['vera', 'Vera', 'their grandmother, from Leningrad', 'tl'], ['otec', 'Lorenzo’s father', 'died four years ago', 'in'], ['mother', 'Lorenzo’s mother', 'lives in Florence', '~in'], ['giulia', 'Giulia', 'Lorenzo’s sister', 'in'], ['lorenzo', 'Lorenzo Marchelli', 'winemaker from Frascati', '~hot']] },
           { title: 'House of Vorontsov', cards: [['mama', 'Alisa’s mother', 'ill, needs medication', 'in'], ['vanya', 'Vanya', 'Alisa’s brother, 19, a student', 'in'], ['alisa', 'Alisa Vorontsova', 'translator from Samara, 25', '~hot']] },
           { title: 'Somov’s people', cards: [['somov', 'Viktor Somov', 'Moscow restaurateur', 'cu'], ['pavel', 'Pavel', 'Somov’s lawyer', '~in'], ['arkady', 'Arkady', 'Somov’s young translator', '~in']] }
         ],
