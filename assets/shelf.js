@@ -92,8 +92,8 @@
     meta.appendChild(mk('p', null, info.blurb));
     var bt = mk('div', 'shelf-btns');
     var a1 = mk('a', 'shelf-btn', UI.lit); a1.href = cfg.lit; a1.target = '_blank'; a1.rel = 'noopener';
-    var a2 = mk('a', 'shelf-btn alt', id === 'voce' ? 'Читать первые две главы' : UI.read); a2.href = UI.readHref + id;
-    bt.appendChild(a1); if (!(EN && id === 'voce')) bt.appendChild(a2); meta.appendChild(bt);
+    var a2 = mk('a', 'shelf-btn alt', id === 'voce' ? (EN ? 'Read first two chapters' : 'Читать первые две главы') : UI.read); a2.href = UI.readHref + id;
+    bt.appendChild(a1); bt.appendChild(a2); meta.appendChild(bt);
     art.appendChild(cw); art.appendChild(meta);
     body.appendChild(art);
     if (window.Book3D && window.Book3D.build) window.Book3D.build(art);

@@ -150,7 +150,7 @@
   function onResize() { clearTimeout(rt); rt = setTimeout(function () { if (S) render(S.id); }, 250); }
 
   function open(id) {
-    if (!BOOKS[id] || (EN && id === 'voce')) return;
+    if (!BOOKS[id]) return;
     ensure();
     var wrap = dlg.querySelector('.fb-wrap'); wrap.innerHTML = '<div class="fb-msg">' + T.loading + '</div>';
     if (!dlg.open) { if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', ''); }

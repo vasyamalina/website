@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){try{if(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1&&Math.min(screen.width,screen.height)<700){var m=document.querySelector('meta[name=viewport]');if(m)m.setAttribute('content','width=1100');}}catch(e){}})();</script>
+<script>(function(){try{if(window.matchMedia('(prefers-color-scheme: dark)').matches){document.documentElement.setAttribute('data-theme','dark')}}catch(e){}})();</script>
+<title>VOCE - chapters one and two | Lina Krivenko</title>
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/assets/favicon/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/favicon/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/favicon/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@500;700&display=swap"></noscript>
+<style>
+#read-time{font-size:13px;color:#888;margin-bottom:8px}.star-rating{display:flex;gap:4px;margin:32px 0 8px;justify-content:center}.star-rating button{background:none;border:none;font-size:28px;cursor:pointer;color:#ccc;padding:0;line-height:1;transition:color .15s}.star-rating button.lit{color:#4F7A52}.star-label{text-align:center;font-size:13px;color:#888;margin-bottom:24px;min-height:18px}
+#read-progress{position:fixed;top:0;left:0;height:3px;background:#4F7A52;width:0%;z-index:100;transition:width .1s linear}
+html{scroll-behavior:smooth}
+body{margin:0}
+a{color:#4F7A52}a:hover{color:#3B5D3E}
+
+.nav-toggle{display:none;background:none;border:1px solid #9CB393;color:#1A1A1A;width:40px;height:40px;border-radius:8px;font-size:18px;cursor:pointer;align-items:center;justify-content:center}
+@media (max-width:680px){
+header{position:relative}
+.nav-toggle{display:inline-flex !important}
+.site-nav{display:none !important;position:absolute;top:100%;left:0;right:0;background:#CFDACC;flex-direction:column !important;align-items:flex-start !important;padding:16px 24px;gap:14px !important;border-top:1px solid #9CB393;z-index:40}
+.site-nav.open{display:flex !important}
+h1{font-size:clamp(24px,7vw,34px) !important}
+h2{font-size:clamp(20px,5.5vw,26px) !important}
+h3{font-size:17px !important}
+p{font-size:15px !important}
+blockquote{font-size:16px !important}
+[style*="color:#333333"]{font-size:15px !important}
+[style*="color:#595959"]{font-size:15px !important}
+footer{font-size:11px !important}
+[style*="padding:12px 24px"]{padding:9px 16px !important;font-size:14px !important}
+}
+
+.reader-tab{background:none;border:none;cursor:pointer;font-family:'Playfair Display',serif;font-size:16px;padding:10px 4px;margin-right:28px;color:#595959;border-bottom:2px solid transparent}
+.reader-tab.active{color:#1A1A1A;border-bottom-color:#4F7A52;font-weight:700}
+.reader-body em{font-style:italic}
+.reader-body p{margin:0 0 22px}
+.reader-body p:last-child{margin-bottom:0}
+
+html[data-theme="dark"] [style*="background:#CFDACC"]{background:#1E2420 !important}
+html[data-theme="dark"] .site-nav{background:#1E2420 !important}
+html[data-theme="dark"] [style*="background:#C4D2BF"]{background:#262F29 !important}
+html[data-theme="dark"] [style*="background:#B7C8B1"]{background:#141917 !important}
+html[data-theme="dark"] [style*="background:#4F7A52"]{background:#5C8F5F !important}
+html[data-theme="dark"] [style*="color:#1A1A1A"]{color:#F2F4F0 !important}
+html[data-theme="dark"] [style*="color:#333333"]{color:#D7DBD2 !important}
+html[data-theme="dark"] [style*="color:#595959"]{color:#AEB6A8 !important}
+html[data-theme="dark"] [style*="color:#8C8C8C"]{color:#7C8778 !important}
+html[data-theme="dark"] [style*="color:#4F7A52"]{color:#7FAE82 !important}
+html[data-theme="dark"] [style*="#9CB393"]{border-color:#2E362C !important}
+html[data-theme="dark"] [style*="#B7C9AF"]{border-color:#3A4537 !important}
+html[data-theme="dark"] a{color:#7FAE82}
+html[data-theme="dark"] a:hover{color:#9FC9A0}
+html[data-theme="dark"] .nav-toggle{border-color:#2E362C !important;color:#F2F4F0 !important}
+html[data-theme="dark"] .theme-toggle{border-color:#2E362C !important;color:#F2F4F0 !important}
+html[data-theme="dark"] .reader-tab{color:#AEB6A8}
+html[data-theme="dark"] .reader-tab.active{color:#F2F4F0;border-bottom-color:#7FAE82}
+/* litnet-btn */
+.litnet-btn{display:inline-flex;align-items:center;gap:8px;background:#4F7A52;color:#FFFFFF !important;text-decoration:none !important;padding:10px 20px;border-radius:8px;font-weight:500;font-size:15px;line-height:1.2;margin:0 0 22px}
+.litnet-btn:hover{background:#3F6642}
+html[data-theme="dark"] .litnet-btn{background:#5C8F5F;color:#FFFFFF !important}
+</style>
+<meta name="description" content="VOCE - read the first two chapters. Alisa, an interpreter in Rome, an Italian businessman named Lorenzo, and the Russian he knows better than she thinks.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://linakrivenko.com/en/book/voce">
+<meta property="og:title" content="VOCE - chapters one and two | Lina Krivenko">
+<meta property="og:description" content="VOCE - read the first two chapters. Alisa, an interpreter in Rome, an Italian businessman named Lorenzo, and the Russian he knows better than she thinks.">
+<meta property="og:image" content="https://linakrivenko.com/assets/img/voce.jpg">
+<meta property="og:image:width" content="853">
+<meta property="og:image:height" content="1280">
+<meta property="og:image:alt" content="VOCE book cover">
+<meta name="twitter:image" content="https://linakrivenko.com/assets/img/voce.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://linakrivenko.com/en/book/voce">
+<link rel="alternate" hreflang="en" href="https://linakrivenko.com/en/book/voce">
+<link rel="alternate" hreflang="ru" href="https://linakrivenko.com/book/voce">
+<link rel="alternate" hreflang="x-default" href="https://linakrivenko.com/en">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F8F3EC">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1A1A1A">
+<!-- Google Analytics -->
+<script>window.addEventListener('load',function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-KBFKP878X7';document.head.appendChild(s);});</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KBFKP878X7');
+</script>
+<meta name="author" content="Lina Krivenko">
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "VOCE",
+    "author": {"@type": "Person", "name": "Lina Krivenko"},
+    "inLanguage": "en",
+    "url": "https://linakrivenko.com/en/book/voce/",
+    "genre": "Novel"
+  }
+</script>
+</head>
+<div id="read-progress"></div>
+<body style="margin:0">
+<div style="background:#CFDACC;color:#1A1A1A;font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6">
+<header style="max-width:1160px;margin:0 auto;padding:24px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+<a href="/en/" style="font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(18px,4vw,22px);color:#1A1A1A;text-decoration:none">Vasilina Krivenko</a>
+<button type="button" class="nav-toggle" onclick="document.querySelector('.site-nav').classList.toggle('open')" aria-label="Menu">☰</button>
+<nav class="site-nav" style="display:flex;flex-wrap:wrap;gap:8px 24px;font-size:15px;align-items:center">
+<a href="/en/" style="color:#595959;text-decoration:none">Home</a>
+<a href="/en/about" style="color:#595959;text-decoration:none">About</a>
+<a href="/en/work" style="color:#595959;text-decoration:none">Work</a>
+<a href="/en/book" style="color:#1A1A1A;text-decoration:underline;text-decoration-color:#4F7A52;text-decoration-thickness:2px;text-underline-offset:8px">Books</a>
+<a href="/en/visa" style="color:#595959;text-decoration:none">Visas</a>
+<a href="/en/hobby" style="color:#595959;text-decoration:none">Hobbies</a>
+<a href="/book/voce" style="display:inline-flex;align-items:center;gap:6px;border:1px solid #9CB393;border-radius:20px;padding:5px 12px;color:#595959;text-decoration:none;font-size:14px"><img src="/assets/flags/ru.svg" width="20" height="15" alt="" style="border-radius:2px">RU</a>
+<button type="button" class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme" style="display:inline-flex;align-items:center;justify-content:center;border:1px solid #9CB393;border-radius:20px;width:34px;height:34px;background:none;cursor:pointer;font-size:15px;color:#1A1A1A">🌙</button>
+<a href="/en/" style="background:#4F7A52;color:#FFFFFF;text-decoration:none;padding:10px 20px;border-radius:8px;font-weight:500">Contact</a>
+</nav>
+</header>
+<section style="max-width:760px;margin:0 auto;padding:40px 24px 0">
+<a href="/en/book" style="color:#595959;font-size:14px;text-decoration:none">&larr; Back to books</a>
+<div style="margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px">
+<span style="font-size:14px;color:#8C8C8C">Standalone novel &middot; 18+</span>
+</div>
+<h1 style="margin:10px 0 28px;font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(28px,7vw,42px)">VOCE</h1>
+<p id="read-time">≈ 50 min · 9,700 words</p>
+<a href="https://litnet.com/ru/book/voce-b651925" class="litnet-btn" target="_blank" rel="noopener" onclick="window.gtag&&gtag('event','click_litnet',{book:'voce',place:'top'})">Read on Litnet <span aria-hidden="true">&#8599;</span></a>
+<div style="border-bottom:1px solid #9CB393;margin-bottom:8px">
+<button type="button" class="reader-tab active" id="tab-0" onclick="showPage(0)">Chapter 1</button>
+<button type="button" class="reader-tab" id="tab-1" onclick="showPage(1)">Chapter 2</button>
+</div>
+</section>
+<section id="page-0" style="max-width:760px;margin:0 auto;padding:28px 24px 0">
+<div style="font-size:14px;letter-spacing:0.08em;text-transform:uppercase;color:#4F7A52;font-weight:500">Chapter 1</div>
+<div class="reader-body" style="font-size:18px;line-height:1.85;color:#333333;margin-top:16px">
+<p>If someone had told me that morning that in a month I would be standing in the middle of Rome, crying over a man I had called a peacock on the very first day, I would have laughed. Then I would have asked how much the fee was, because back then I was ready to do almost anything for money. Almost anything except this.</p>
+<p>Francesca called just as I was standing in Signora Pina’s kitchen in nothing but a T-shirt, scraping yesterday’s eggs off a frying pan. I was in a hurry for a reason. If my landlady woke up and saw what I had done to her cookware, I would get another lecture about how Russian girls treat other people’s things. I had learned that lecture by heart over the past year and could have interpreted it simultaneously, with the intonation and the gestures.</p>
+<p>My phone buzzed in my pocket, and without wiping my hands I pinned it to my ear with my shoulder.</p>
+<p>“Alisa, cara!” Francesca rattled off in English. With foreigners she only ever spoke English, even when they knew Italian better than she did. I had lived in Rome for three years, argued in Italian with market vendors and bus inspectors, but to Francesca I would always be “the girl from Russia” who had to be spoken to in English. “Are you free in October?”</p>
+<p>“All of October?” I asked, also in English, and turned off the tap.</p>
+<p>“All of it! Negotiations, Russian partners, a wine company, very serious. The girl who was supposed to do it broke her leg. Skiing. Can you imagine? Skiing in October!”</p>
+<p>“Terrible,” I said, though I was actually thinking about something else.</p>
+<p>I was thinking about the calendar. It hung on the fridge right in front of me, already turned to October: Signora Pina always flipped it a day early so that I wouldn’t forget. She had circled the twenty-eighth in red marker straight away, and then, probably for good measure, circled it again. That circle held everything: my room with a view of other people’s laundry, my one good blazer, and my pride, of which there was less every month.</p>
+<p>“How much?” I asked.</p>
+<p>Francesca named a figure.</p>
+<p>I was silent for so long that she got worried.</p>
+<p>“Alisa? Are you there?”</p>
+<p>“Say that again, please,” I said. “I think something’s wrong with the line.”</p>
+<p>She patiently repeated it. The line was fine. It was simply the biggest sum anyone had ever offered me for a job. For that kind of money I could pay Signora Pina two months in advance, buy winter boots to replace the ones that had been leaking since last November, and maybe, for the first time in a year, not count every euro in the supermarket.</p>
+<p>“I can do it,” I said, trying to keep my voice from ringing. “When do I start?”</p>
+<p>“Tomorrow, at ten, Via Condotti. I’ll send the address. The Marcelli company, you’ve surely heard of them. Old Roman family, wine, vineyards in Frascati.” Francesca paused for a second, and from the pause I understood that something unpleasant was coming. “And, Alisa… dress properly, okay? These are serious people.”</p>
+<p>“I always dress properly.”</p>
+<p>“You came to the Rossetti wedding in sneakers.”</p>
+<p>“It was a beach wedding!”</p>
+<p>“It was a wedding,” Francesca cut in. And then she added, in a different tone, as if in passing: “The client, by the way, asked for someone younger.”</p>
+<p>“What do you mean, younger?”</p>
+<p>But she had already hung up.</p>
+<p>I stood in the middle of the kitchen with a sponge in one hand and my phone in the other, and foam was dripping from the sponge onto the floor. Someone younger. I repeated it to myself several times, as if tasting the words, and with every repetition I liked them less.</p>
+<p>I knew perfectly well what a request like that meant. In three years I had interpreted at weddings, conferences, excursions, one very awkward divorce, and a dozen business dinners where men over fifty poured me wine I hadn’t asked for and wanted to know whether I was married. When a client orders an interpreter “who’s younger,” what he needs is not interpreting but a pleasant face across the table.</p>
+<p>So the serious man from Via Condotti chose his interpreters the way he chose his wine: by vintage.</p>
+<p>Just wonderful, I thought.</p>
+<p>“My frying pan again?”</p>
+<p>I jumped. Signora Pina was standing in the kitchen doorway in a leopard-print dressing gown and hair curlers, arms crossed over her chest. She said it in Italian, in that drawling Roman accent in which people here can get indignant even about the weather.</p>
+<p>“I’m saving it, Signora,” I answered, also in Italian, and for good measure shielded the pan with my back.</p>
+<p>“You’re killing it.” She walked over to the stove and took out her coffee pot, the old stovetop one that no one was allowed to touch but her. “The twenty-eighth, Alisa.”</p>
+<p>“I remember.”</p>
+<p>“You remembered last month, too. Until the thirtieth.”</p>
+<p>“This time it will be on time,” I said, and was surprised myself at how confident it sounded. “I have a new job, a big one.”</p>
+<p>Signora Pina turned and looked me over from head to foot: the T-shirt with the coffee stain, the bare feet, the wet hands.</p>
+<p>“A wedding?”</p>
+<p>“Negotiations. The Marcelli company.”</p>
+<p>Something in her face changed. She put the pot on the flame and for a while said nothing, watching the fire lick the metal bottom.</p>
+<p>“Marcelli,” she repeated at last. “Old Marcelli died a few years ago. A good man. Drank a lot, but a good man. And the son…” She shrugged. “They say he’s cold as a fish. Doesn’t talk to anyone. No fiancée, either.”</p>
+<p>“Signora, I don’t care whether he has a fiancée.”</p>
+<p>“I’m only saying,” said Signora Pina, with the air of someone who had never in her life said anything just to say it. “Wear something decent. Not sneakers.”</p>
+<p>I rolled my eyes and went to my room before she could remember the beach wedding. Everyone in this city seemed to know about it.</p>
+<p style="text-align:center;color:#8C8C8C;letter-spacing:.4em;margin:28px 0">* * *</p>
+<p>In my room I flung open the wardrobe and looked at its contents for a long time, though I knew perfectly well what I would find.</p>
+<p>My idea of decent clothes was a single blazer, black, bought two years ago at a sale at La Rinascente. Since then it had survived three weddings, a dentists’ conference, and countless tourists from Kazan who asked me in every piazza where one could get a proper meal, “because it’s nothing but pasta everywhere.” The blazer came with a white blouse, a knee-length skirt, and heels that I wore so rarely that every time I had to remember all over again why.</p>
+<p>I held the blazer up against myself and looked in the mirror.</p>
+<p>The mirror showed me a petite girl with dark-blonde hair pulled carelessly into a bun and grey-green eyes with shadows under them from yesterday’s evening tour. And the freckles, my eternal freckles, which I had been covering with foundation every morning since I was thirteen and which still showed through by lunchtime if I blushed or got angry.</p>
+<p>“Younger, then,” I said to my reflection in Russian. When I was angry, I started thinking in my native language again. “Well, brace yourself, serious man.”</p>
+<p>I picked up my phone and texted Dasha.</p>
+<p><strong>Me:</strong> i have a new job for all of october</p>
+<p><strong>Me:</strong> they pay like for a kidney</p>
+<p><strong>Me:</strong> the client asked for an interpreter “who’s younger”</p>
+<p><strong>Me:</strong> i already hate him</p>
+<p>Dasha was awake. Dasha, it seemed, never slept at all: it was an hour later in Moscow, but she always replied instantly, as if she held her phone in her hand around the clock.</p>
+<p><strong>Dasha:</strong> younger?? seriously?</p>
+<p><strong>Dasha:</strong> sounds like an old pervert</p>
+<p><strong>Dasha:</strong> accept and take revenge</p>
+<p><strong>Me:</strong> i already accepted</p>
+<p><strong>Dasha:</strong> then just take revenge</p>
+<p><strong>Dasha:</strong> and report to me every day</p>
+<p><strong>Dasha:</strong> in voice messages, i want to hear your face</p>
+<p>I smiled. Dasha and I had been friends since first grade, since the day she took my pencil and I bit her finger in return. We had gone through school together, our first crushes, my move to Italy and her move to Moscow, and three thousand kilometres between us had changed nothing. Every evening I sent her voice messages, long and chaotic, about everything that had happened that day. It was the only place in all of Rome where I could say what I thought, the way I thought it, in my own language.</p>
+<p><strong>Me:</strong> deal</p>
+<p><strong>Me:</strong> first report tomorrow evening</p>
+<p><strong>Dasha:</strong> waiting</p>
+<p><strong>Dasha:</strong> and don’t forget a photo of the pervert</p>
+<p style="text-align:center;color:#8C8C8C;letter-spacing:.4em;margin:28px 0">* * *</p>
+<p>I left the house at half past eight, though it was only about forty minutes to Via Condotti. I didn’t want to be late on the first day with serious people, and Roman transport loves to spring surprises exactly when you need them least. Once my bus simply stopped in the middle of a bridge, the driver got out for a smoke and came back only twenty minutes later, and all the passengers took it so calmly it might have been planned.</p>
+<p>But that morning Rome seemed to have decided to be kind to me. The bus came on time, I even found a seat on the metro, and I arrived on Via Condotti at twenty to ten.</p>
+<p>The street was only just waking up. Shop assistants were wiping windows behind which a single handbag cost as much as my annual rent, tourists were photographing those windows without daring to go in, and at the end of the street the Spanish Steps glowed white in the morning haze. October in Rome was warm and golden, and on mornings like that I understood especially sharply why I hadn’t been able to leave three years ago.</p>
+<p>A woman walked past me with a small white dog on a leash. The dog was wearing a plaid vest, and the vest, judging by its looks, cost more than my blazer.</p>
+<p>I watched them go and sighed.</p>
+<p>The Marcelli offices occupied the third floor of an old palazzo with a heavy oak door and a brass plate polished to a shine. I stopped in front of it, checked the street number against Francesca’s message, and felt something throb unpleasantly in my heel. My shoes had managed to rub my foot raw within two hundred metres of the metro.</p>
+<p>I looked around: no one on the street, only shop windows and pigeons. I quickly slipped off my left shoe, rubbed my heel, winced, put the shoe back on, tugged my blazer straight, squared my shoulders, and only then raised my eyes.</p>
+<p>A man was standing behind the glass of the door.</p>
+<p>Tall, in a dark suit, he held a phone in his hand but wasn’t looking at it. He was looking at me, calmly and attentively, the way you look at a painting that hangs slightly crooked, when you can’t decide whether to straighten it or leave it as it is.</p>
+<p>We looked at each other for, I think, three seconds. I felt the blood rush to my cheeks and was angry at myself for it. So what if I took off a shoe? A person has the right to take off a shoe if it hurts.</p>
+<p>The man turned and walked away into the depths of the lobby, his expression unchanged.</p>
+<p>Wonderful, I thought, the first impression was a success.</p>
+<p style="text-align:center;color:#8C8C8C;letter-spacing:.4em;margin:28px 0">* * *</p>
+<p>In the lobby I was met by the receptionist, a smiling girl so flawless that next to her I felt like a tourist from Kazan.</p>
+<p>“Signorina Vorontsova?” she asked in Italian, checking her screen. “They’re expecting you. Third floor, the conference room at the end of the corridor. The delegation is already there.”</p>
+<p>“And Signor Marcelli?” I asked, also in Italian.</p>
+<p>“Signor Marcelli always arrives last,” she said with a polite smile in which I thought I detected something like sympathy.</p>
+<p>There was no lift in the palazzo, only a wide marble staircase with steps worn down over several centuries. By the third floor I already hated my shoes, my blazer, and the man who had ordered an interpreter who was younger and hadn’t bothered to install a lift in his office.</p>
+<p>The conference room turned out to be an enormous space with frescoes on the ceiling, where plump cherubs chased clouds, a long table of dark wood, and tall windows looking out over the rooftops. It smelled of coffee, old paper, and something expensive.</p>
+<p>The Moscow delegation was already there. Three men in equally expensive suits and with equally pleased expressions sat on one side of the table, discussing something animatedly. When he saw me, the biggest of them, with grey temples and a gold ring on his little finger, rose to meet me.</p>
+<p>“Ah!” he said in Russian, loudly, for the whole room, so that the cherubs on the ceiling seemed to flinch. “At last, a familiar face in this city! Viktor Andreyevich Somov.”</p>
+<p>He clasped my hand in both of his, warm and damp, and held it a little longer than he should have.</p>
+<p>“Alisa Vorontsova,” I replied, also in Russian, and carefully took my hand back. “I’ll be your interpreter.”</p>
+<p>“Ours,” Somov winked. “Good that she’s ours. Because these Italians, you know…” He waved a hand vaguely in the air. “Where are you from, Alisa?”</p>
+<p>“From Samara.”</p>
+<p>“Almost a fellow countrywoman!” he said happily, though by his accent he was a third-generation Muscovite who had most likely seen Samara only from an aeroplane window. “Meet Igor, my finance director. Pavel, our lawyer.”</p>
+<p>Igor and Pavel nodded at me without the slightest interest. Igor was scrolling through something on a tablet, Pavel was studying the frescoes.</p>
+<p>“Well,” Somov sat down again, leaned back in his chair and folded his hands on his stomach, “now we’ll show these Italians…”</p>
+<p>He didn’t get to finish, because the door opened and he walked in.</p>
+<p>It was the same man from behind the glass. Up close he turned out to be younger than he had seemed from the street, thirty at most. Dark hair combed back, a nose with a bump that had clearly been broken once, and a face that would have been handsome if not for its expression of absolute, impenetrable indifference. His suit sat on him as if it had been sewn on him, and most likely it had been. The only thing out of the picture was his watch on the left wrist, old and worn, on a leather strap. My grandfather had worn one like it.</p>
+<p>But what struck me most was how he carried himself. He walked into a room where three men were waiting for him, each some twenty years older, and behaved as though this palazzo, this street and possibly all of Rome had come to him by inheritance, and the rest of us had shown up uninvited and were now occupying his chairs.</p>
+<p>“Lorenzo Marcelli,” he introduced himself in Italian. His voice turned out to be low and even, without a single superfluous intonation.</p>
+<p>He walked around the table and shook hands with each of the Muscovites. Somov half rose, beaming, and pumped his hand as if they were old friends. Marcelli didn’t smile back.</p>
+<p>Then he stopped across from me.</p>
+<p>I held out my hand. He looked at it, then at me, and in that moment I suddenly understood that he had recognised me. He remembered the girl with the shoe in her hand, I could see it in his eyes, dark, almost black, in which something like mockery flickered for a second.</p>
+<p>At last he shook my hand, briefly and drily, as if signing a document.</p>
+<p>“You are the interpreter,” he said in Italian. It was not a question.</p>
+<p>“Alisa Vorontsova, from Signora Francesca’s agency,” I answered in flawless Italian, on which I had spent three years of my life and all my nerves.</p>
+<p>He raised an eyebrow slightly. Probably he had expected an accent. I was proud of my Italian: Romans sometimes took me for one of their own, until I started arguing with them about the right way to cook carbonara.</p>
+<p>“Young,” he tossed out in Italian, more to himself than to me, and let go of my hand.</p>
+<p>He said that one word in the tone one uses for “rain” or “traffic.”</p>
+<p>My ears burned. Well, of course, someone younger, just as ordered. He had appraised the goods, and whether he was satisfied, his face did not say.</p>
+<p>I smiled at him with my most professional smile, the one I save for drunk witnesses at weddings when they ask for my phone number for the third time.</p>
+<p>“I hope that won’t interfere with the work,” I said in Italian, very politely.</p>
+<p>He looked at me for another second, exactly long enough to make me uncomfortable, and said nothing. He simply turned, walked to his seat at the head of the table, and sat down.</p>
+<p>I took my place between the two sides and laid out my notebook in front of me. My hands were trembling slightly, and I hid them under the table.</p>
+<p>Calm down, I told myself. You’re a professional. You’re paid to interpret, not for him to like you.</p>
+<p>Good thing I wasn’t paid for the second, or I’d have had to return the whole fee.</p>
+<p style="text-align:center;color:#8C8C8C;letter-spacing:.4em;margin:28px 0">* * *</p>
+<p>For the next three hours I interpreted.</p>
+<p>Somov spoke Russian a lot, loudly and with pleasure. He talked about his chain of restaurants in Moscow, about how Russians had come to love Italian wine, about what a great connoisseur of Frascati he was personally, and about his grand plans. He spoke as though he were on a stage, with pauses for applause that no one gave.</p>
+<p>“Tell him, Alisa,” he said to me in Russian, “that we’re ready to take the entire volume. All of it! But the price, of course, has to be… reasonable. He understands, after all, that in his position…”</p>
+<p>“Don’t translate ‘in his position,’” the lawyer Pavel inserted quickly in Russian, without taking his eyes off the frescoes.</p>
+<p>“He won’t understand anyway,” Somov waved it off.</p>
+<p>I translated everything except “in his position.”</p>
+<p>Marcelli listened to my translation, looking not at Somov but at me. He looked at me every time I spoke, and that look dried my throat. When I finished, he narrowed his eyes slightly and was silent for several seconds, as though weighing each of my words on invisible scales.</p>
+<p>“Tell Signor Somov that I have heard him,” he said at last in Italian.</p>
+<p>He added nothing more, and when I translated, Somov gave a satisfied hum, evidently deciding that things were moving along.</p>
+<p>It went on like that all morning. Somov talked a lot, Marcelli little, and each of his phrases was short, precise and cold as a blade. Translating them into Russian, I softened them without meaning to. Instead of “this is unacceptable,” I produced “we need to discuss this”; instead of “you are mistaken,” “allow me to clarify”; and instead of “next question,” “let’s move on to the next item, if you don’t mind.”</p>
+<p>I wasn’t doing it out of pity for Somov. It was simply that in three years I had learned the main thing: an interpreter’s job is not only words, but making sure people don’t quarrel before lunch. If negotiations collapse on the very first day, no one remembers who exactly was rude. They remember the interpreter who “somehow translated it wrong.”</p>
+<p>And I needed this month. I needed the twenty-eighth.</p>
+<p>Toward noon Somov named a price. I translated. Marcelli listened, paused, and said one word in Italian:</p>
+<p>“No.”</p>
+<p>“Signor Marcelli says he is not yet ready to accept this offer,” I translated into Russian.</p>
+<p>That “yet” I added myself, along with “ready to accept,” to give everyone a chance to back down.</p>
+<p>Marcelli slowly turned his head and looked at me the same way he had that morning from behind the glass, long and calm. Only now there was no glass barrier between us, just half a metre of polished wood, and I could see what his eyes were really like: not black, but very dark brown, with golden flecks around the pupil. And those eyes were slowly narrowing.</p>
+<p>A chill ran down my spine.</p>
+<p>He couldn’t have understood, I told myself. He doesn’t know Russian. He’s Italian, the heir to a winery, he probably knows English only every other word. My sentence had simply come out longer than his “no,” and that was what surprised him.</p>
+<p>I held his gaze. It was hard, but I held it, because if I was good at anything, it was not looking away first. Dasha had taught me that back in fifth grade, in the staring game we played at every break.</p>
+<p>Marcelli looked away first. He said nothing, only tapped a finger on the table once and turned his gaze to Somov.</p>
+<p>And I felt as though I had won a small war he didn’t even suspect.</p>
+<p>He understood nothing, I repeated to myself. It’s just that the man has a heavy look. He probably looks at everyone that way: waiters, dogs, pigeons.</p>
+<p style="text-align:center;color:#8C8C8C;letter-spacing:.4em;margin:28px 0">* * *</p>
+<p>At the break the Muscovites went out to smoke on the balcony. They left the door open, and through it the smell of tobacco and October warmth drifted into the conference room.</p>
+<p>“Just a boy,” came to me in Russian. Somov didn’t even lower his voice. “Did you see how he sits? Like a count. And he’s up to his ears in debt, the father’s dead, everything’s on him. I looked into it.”</p>
+<p>“Viktor Andreyevich, maybe quieter?” Pavel said cautiously.</p>
+<p>“Who’s going to understand?” Somov roared with laughter. “Our interpreter? And that one…” He seemed to wave a hand toward the conference room. “We’ll squeeze him in a week. Two at most. He’ll hand over the vineyards for the debts and thank us for it.”</p>
+<p>I was standing at the coffee machine two steps from Marcelli, pouring myself an espresso. From the shock I set the cup on its saucer so sharply that the porcelain gave a pitiful clink.</p>
+<p>He was scrolling through something on his phone and didn’t even raise his head.</p>
+<p>Of course he didn’t, he doesn’t understand a word. Standing here, so proud, in his perfect suit, with his grandfather’s watch, while behind the open door three men calmly discuss how to take from him everything his father left.</p>
+<p>And suddenly I felt a little sorry for him, just a tiny bit. I even thought about telling him, hinting somehow, that he shouldn’t trust Somov. It would be unprofessional, it would be against all the rules, but…</p>
+<p>“Signorina.”</p>
+<p>I flinched and almost spilled my coffee.</p>
+<p>Marcelli still hadn’t looked up from the screen. He said it in Italian, in an even voice, the one used for reprimanding waiters.</p>
+<p>“Do you always treat other people’s porcelain this way?”</p>
+<p>The pity evaporated instantly, as if it had never been there.</p>
+<p>“Only porcelain that costs more than my rent,” I answered him in Italian before I could think.</p>
+<p>“Then be more careful. This service is older than the two of us put together.”</p>
+<p>“Then it’s long overdue for retirement.”</p>
+<p>He finally raised his eyes.</p>
+<p>It seemed to me that something twitched at the corner of his mouth, something very like a smile, but it vanished so fast I couldn’t tell whether it had really been there. His face turned to stone again.</p>
+<p>“Then it’s lucky for it that you are only here for a month,” he said in Italian.</p>
+<p>He put his phone in his pocket, took his cup from the counter, which, as I only now noticed, he hadn’t touched, and went to his seat.</p>
+<p>And I stayed standing by the coffee machine with burning cheeks and one single thought: if I don’t kill him before the end of October, it will be my greatest professional feat.</p>
+<p style="text-align:center;color:#8C8C8C;letter-spacing:.4em;margin:28px 0">* * *</p>
+<p>The negotiations ended at half past six.</p>
+<p>On parting Somov again clasped my hand in both of his and said in Russian:</p>
+<p>“Clever girl, Alisochka. We’ll continue tomorrow. You’re helping us very, very much.”</p>
+<p>There was something in that last “very” that made me want to wash my hands.</p>
+<p>Marcelli said goodbye to the Muscovites in Italian, briefly and politely, nodded to me the way one nods to furniture, and was the first to leave the conference room, without even turning around.</p>
+<p>I went down the marble staircase, came out onto Via Condotti, and the first thing I did was take off both shoes. The paving stones still held the warmth of the day, and it was the best feeling of the whole day. The same woman with the same dog in a vest walked past and looked at me with horror, but I no longer cared.</p>
+<p>I walked barefoot to the Spanish Steps, flooded with evening sun, sat down on the warm steps, set my shoes beside me, took out my phone and recorded a voice message for Dasha, in Russian, of course.</p>
+<p><em>Voice message, 2:47</em></p>
+<p>“Dash, hi. So. I’m alive, that’s the first thing. Second: the money really is huge, I checked the contract three times, and maybe for the first time in my life I’ll pay Signora Pina on time and she’ll faint from the shock. But the client… Dash, it’s a nightmare. He’s simply a walking nightmare in a five-thousand-euro suit. Let me tell you in order. First, he saw me take off my shoe at the entrance. Yes. I’m standing there rubbing my heel like a granny at a bus stop, and he’s standing behind the glass door, watching. Silently. Like at an exhibit. Second, when we were introduced, he looked at me and said ‘young.’ Just ‘young,’ you understand? As if he were checking a shopping list: milk, check; bread, check; interpreter, young, check. Third, all day he looked at me as if I had stolen something from him. And at the break, instead of saying anything remotely normal, he reprimanded me. Do you know what for? For setting my cup down too loudly! His precious porcelain, you see, is older than the two of us. Honestly, you’re older than that porcelain by about two hundred years in manners alone! Strutting around, nose in the air, looking down at everyone as if we were all guests in his house and had tracked in mud by accident. A peacock. I swear, Dash, a genuine peacock. All he’s missing is the tail. That’s it, decided, that’s what I’m going to call him.”</p>
+<p>I released the button, thought for a moment, and recorded another one.</p>
+<p><em>Voice message, 0:19</em></p>
+<p>“And he smells very expensive, by the way. Like… well, I don’t know. Some kind of wood. That’s annoying too.”</p>
+<p>Dasha replied a minute later.</p>
+<p><strong>Dasha:</strong> peacock 😭😭😭</p>
+<p><strong>Dasha:</strong> i’m dying</p>
+<p><strong>Dasha:</strong> send a photo of the peacock asap</p>
+<p><strong>Dasha:</strong> and remind me how much they pay</p>
+<p>I sent her the amount and three exclamation marks. Dasha answered with a voice message in which for almost a minute she simply laughed, and at the end she said: “Hang in there, girl. For that kind of money you can put up with a peacock, an ostrich, and a whole zoo.”</p>
+<p>I laughed out loud, and an elderly couple of tourists on the next step looked at me with concern.</p>
+<p>Then another message came.</p>
+<p><strong>Dasha:</strong> wait</p>
+<p><strong>Dasha:</strong> “smells like wood”?</p>
+<p><strong>Dasha:</strong> you sniffed the peacock?</p>
+<p><strong>Me:</strong> i did NOT!!! he was just standing nearby!!!</p>
+<p><strong>Dasha:</strong> sure sure 🙂</p>
+<p>I put the phone in my bag and closed my eyes. The sun was setting somewhere behind the rooftops, the steps around me hummed with voices in a dozen languages, and I sat barefoot in the middle of it all, tired, angry, and somehow not nearly as miserable as I should have been.</p>
+<p>It’s only a month, I told myself, thirty days or so. I’ll survive the peacock, I’ve survived worse.</p>
+<p>I didn’t know that on the third floor of the palazzo on Via Condotti, a man was standing at a window, looking straight at me.</p>
+<p style="text-align:center;color:#8C8C8C;letter-spacing:.4em;margin:28px 0">* * *</p>
+<p style="text-align:center;font-style:italic;font-weight:700;color:#4F7A52;margin:20px 0 12px">Lorenzo</p>
+<p>I closed the office door and loosened my tie.</p>
+<p>It had been a long day. From early morning the Muscovites had been talking among themselves in Russian and not once lowered their voices. They discussed where I could be pressured, where they could save, how long I would hold out, and how much my father’s vineyards were worth if taken for debts. “Just a boy.” “A count.” “We’ll squeeze him in a week.”</p>
+<p>I listened, nodded, and waited for the translation.</p>
+<p>A week, then. It was almost insulting. My father had held out against his creditors for six years, I had held out for four since his death, and Somov planned to finish me in a week.</p>
+<p>The interpreter translated almost honestly. Not one word of what the Muscovites said among themselves did she pass on to me, and that was right, that was her job. But my own words she softened with such persistence that it was as if I, and not Somov, were the one planning to ruin someone else’s family. “No” became “not yet ready,” “unacceptable” became “let’s discuss.” At first it angered me, and a couple of times I barely stopped myself from correcting her. By lunch it began to amuse me, and by evening I caught myself waiting to see what she would turn my next phrase into.</p>
+<p>I won’t correct her. If she realises I notice, she will become more careful, and I am far more interested in seeing what she is like when she isn’t being careful.</p>
+<p>“Then it’s long overdue for retirement.” That was about my great-grandmother’s service. In four years no interpreter had allowed herself such a tone with me.</p>
+<p>I went to the window.</p>
+<p>Down below, on the steps of the Spanish Steps, she was sitting. Her shoes stood beside her on the next step, neatly, toes together, like a model schoolgirl’s. She held the phone right at her mouth, and her free hand rose and fell as though she were conducting an orchestra.</p>
+<p>Only the noise of the piazza reached the third floor, the voices of tourists and the ringing of a bell somewhere in the distance. What she was saying and to whom, I couldn’t hear from here.</p>
+<p>This morning at the door, when she stood on one foot rubbing her heel, her face had been so focused and so cross that it looked as if the shoe had insulted her personally. And then she raised her eyes, saw me, and instantly blushed to the tips of her ears.</p>
+<p>That was when I noticed the freckles.</p>
+<p>She covers them, but badly: they show when she is angry and blushing. And today she had been angry and blushing often, mostly because of me.</p>
+<p>She suddenly threw back her head and laughed. The elderly couple beside her turned around, she waved at them as if apologising, and buried herself in her phone again.</p>
+<p>Grandmother Vera would have appreciated this girl. She always said that if a Russian woman laughs at you, it isn’t the worst thing. The worst is when she doesn’t notice you.</p>
+<p>I watched her put her shoes on, wincing, rise from the steps and walk off toward the metro, dissolving into the crowd. Her blazer hung on her a little loosely, as if bought to grow into.</p>
+<p>I wonder what she said about me.</p>
+<p>I wasn’t going to tell anyone that I know Russian just yet. Not Somov, and not her.</p>
+</div>
+</section>
+<section id="page-1" style="max-width:760px;margin:0 auto;padding:28px 24px 0;display:none">
+<div style="font-size:14px;letter-spacing:0.08em;text-transform:uppercase;color:#4F7A52;font-weight:500">Chapter 2</div>
+<div class="reader-body" style="font-size:18px;line-height:1.85;color:#333333;margin-top:16px">
+<p>On the second day I came to work in ballet flats.</p>
+<p>My heels were in my bag, wrapped in a supermarket carrier, and the whole way from the metro to Via Condotti I felt like a strategic genius. The plan was simple: walk to the palazzo in comfortable shoes, change on the staircase between the second and third floors where no one would see, and enter the conference room in heels, back straight, like a woman who had never once in her life rubbed her heel on the street.</p>
+<p>The receptionist smiled at me with the same sympathetic smile as yesterday.</p>
+<p>“Buongiorno, Signorina Vorontsova,” she said in Italian. “The delegation isn’t here yet.”</p>
+<p>“And Signor Marcelli will arrive last, as always?” I asked, also in Italian, and it seems there was more venom in my voice than I had meant to pour into it.</p>
+<p>She hesitated slightly.</p>
+<p>“Signor Marcelli is already upstairs.”</p>
+<p>I nodded as if this were completely indifferent to me, and went to the stairs.</p>
+<p>On the landing between the second and third floors I looked around, listened, and, making sure it was quiet, sat down on the bottom step of the next flight. I pulled off a flat, took a shoe out of the bag, and had only begun to put it on when a voice came from above:</p>
+<p>“Today you are at least putting shoes on, not taking them off.”</p>
+<p>It was said in Italian, evenly, without the slightest mockery in the intonation, which made the mockery feel even stronger.</p>
+<p>I raised my head. Marcelli stood on the upper landing, leaning on the banister, a cup of coffee in his hand, looking down at me. Literally down, because I was sitting on a step with one shoe in my hand and one flat on my foot, and he stood over all this like a statue on a cathedral facade.</p>
+<p>I felt my cheeks flare up and mentally cursed every one of my freckles.</p>
+<p>“This is called preparation, Signor Marcelli,” I answered in Italian and put on the other shoe as calmly as I could. “Some people have to walk.”</p>
+<p>“I walk too.”</p>
+<p>“Up the staircase of your own palazzo?”</p>
+<p>“That too.”</p>
+<p>He took a sip of coffee. I stood, smoothed my skirt, stuffed the flats into the bag, the bag into my purse, and climbed to the landing, trying not to click my heels too loudly while not looking as though I was trying not to click them.</p>
+<p>Up close he turned out to be even taller than I had thought. I had to tilt my head back a little to look him in the face, and that was infuriating on its own.</p>
+<p>“I was told you always arrive last,” I said, because being silent next to him was even more unbearable than talking.</p>
+<p>“I always arrive first,” he answered in Italian. “And enter last.”</p>
+<p>It took me a moment to understand what he meant, and when I did, I wanted to roll my eyes so that he would see. So he arrives early, sits in his office with a cup of coffee and waits for everyone to gather, so that he can then enter the conference room and watch them rise to meet him.</p>
+<p>A peacock, I thought. Even his time is fanned out for show, like a tail.</p>
+<p>“Very effective,” I said aloud.</p>
+<p>“It is not for effect.”</p>
+<p>“Then what for?”</p>
+<p>He looked at me over the cup as if deciding whether an answer was worth the words.</p>
+<p>“The one who enters last sees how everyone sits,” he said at last. “Who is nervous, who looks at the clock, who has already agreed with his neighbour. It is useful.”</p>
+<p>I couldn’t think of an answer. It was unexpectedly sensible, and it annoyed me that it was sensible.</p>
+<p>“And why did you come out onto the stairs?” I asked. “To see who puts on their shoes how?”</p>
+<p>Something twitched at the corner of his mouth again, just like yesterday by the coffee machine, and again it vanished before I could be sure.</p>
+<p>“The delegation will arrive in twenty minutes, Signorina,” he said instead of answering. “The coffee machine is where it was yesterday. Try to spare the china today.”</p>
+<p>And he went off to his office, leaving me on the landing with my bag in my hands and the feeling that I had once again lost a round of a game whose rules no one had explained to me.</p>
+<p style="text-align:center;color:#8C8C8C;letter-spacing:.4em;margin:28px 0">* * *</p>
+<p>The delegation arrived not in twenty minutes but in forty, and Somov entered the conference room apologising loudly in Russian for the Roman traffic, though it was a five-minute walk from his hotel to Via Condotti.</p>
+<p>“Alisochka!” He caught my hand in both of his again. “How did you sleep? No dreams about Italians?”</p>
+<p>“Thank you, Viktor Andreyevich, I slept wonderfully,” I answered in Russian and took my hand back, this time a bit faster than yesterday.</p>
+<p>Marcelli, as promised, entered last, exactly a minute after the Muscovites had sat down. He walked to his seat, sat, and swept the table with a brief glance, and I suddenly caught myself looking at the table together with him. Igor was scrolling his tablet and glancing at his watch from time to time. Pavel was typing something quickly on his phone under the table. Somov sprawled in his chair, but his fingers drummed on the armrest.</p>
+<p>Who is nervous, who looks at the clock, who has already agreed with his neighbour.</p>
+<p>I turned my gaze to Marcelli and found that he was looking at me. He saw that I was testing his theory, and it seemed to amuse him. I quickly buried myself in my notebook.</p>
+<p>The second day turned out harder than the first. Somov had changed tactics. Yesterday he had been a generous guest with a wide smile; today he came with figures, graphs, and a folder that, as he said in Russian, held “the whole truth about their vineyards.”</p>
+<p>“Tell him,” he said, spreading papers on the table, “that we have carried out an audit. Yields have been falling for the third year. The equipment is old. The debts to the bank… well, he knows that himself. Let him think about who else will offer him anything at all.”</p>
+<p>I translated. Carefully, word for word, without “let him think” and without “anything at all,” but with the figures, because figures can’t be softened.</p>
+<p>Marcelli listened without touching the papers. Then he took the top sheet, ran his eyes over it, put it back, and said in Italian:</p>
+<p>“Yields are falling because we reduced the load on the vine. Fewer bunches, higher quality. If Signor Somov wants wine that is plentiful, he should buy it elsewhere. If he wants good wine, he is sitting in the right room.”</p>
+<p>I translated, and almost nothing had to be softened. It was so well said that I felt sorry to spoil it.</p>
+<p>Somov turned red, just barely, along the edges of his ears, but I noticed it, which meant Marcelli had too.</p>
+<p>“Fine,” Somov said in Russian, smiling wider than before. “Fine. The boy has teeth. Tell him we value quality. And that we are ready to return to this question.”</p>
+<p>The “boy,” of course, I did not translate.</p>
+<p style="text-align:center;color:#8C8C8C;letter-spacing:.4em;margin:28px 0">* * *</p>
+<p>At lunch Marcelli went to his office, Igor and Pavel went down to the café on the corner, and Somov lingered in the conference room. I was sitting over my notebook, rewriting the figures from the morning conversation, when he came over and perched on the edge of the table next to me. The table creaked piteously.</p>
+<p>“Alisochka,” he said in Russian, lowering his voice for the first time in two days. “Could I have a minute? As countrymen.”</p>
+<p>I put down my pen.</p>
+<p>“Of course, Viktor Andreyevich.”</p>
+<p>“You’re a clever girl, I saw that right away.” He smiled, and the smile made me shiver. “And your Italian is excellent. I suppose you understand everything they say among themselves here? Well, when he says something to his staff on the phone, or to the accountant, or when the secretary whispers something to him.”</p>
+<p>“I translate what is said at the negotiations.”</p>
+<p>“Yes, yes, of course.” He waved a hand. “I’m not talking about work. I mean… you understand, we’re compatriots. You’re alone here in a foreign country, life, I understand, is no picnic. The agencies pay peanuts, I know, my daughter in London did some translating on the side too. And if you were to occasionally, in a friendly way, tell me what you hear…” He paused. “I’m a grateful man. Very grateful.”</p>
+<p>I looked at the ring on his little finger and thought about the twenty-eighth. About the boots that leaked. About Signora Pina saying, “You remembered last month, too.”</p>
+<p>And then I thought about how Marcelli had stood on the stairs that morning with a cup of coffee, and his “fewer bunches, higher quality,” and how Somov had said on the balcony, “he’ll hand it over for the debts and thank us for it.”</p>
+<p>“Viktor Andreyevich,” I said in Russian as politely as I could, “I am an interpreter. I interpret. If you need someone else, Signora Francesca’s agency can find you someone.”</p>
+<p>He looked at me for a few more seconds. The smile on his face stayed the same, only the eyes above it changed, becoming cold and attentive.</p>
+<p>“Of course,” he said at last. “Of course, Alisochka. I didn’t mean anything by it. I’m joking, joking. Don’t take offence at an old man.”</p>
+<p>He patted me on the shoulder, slid off the table, and left the conference room whistling something from “Laskovy Mai.”</p>
+<p>I sat looking at my notebook, and the figures swam before my eyes. My hands were shaking, and this time I didn’t hide them under the table, because there was no one to hide them from.</p>
+<p>It was the stupidest thing I had done in three years in Rome. With a single call to Francesca, Somov could make sure I was never invited to any negotiations again. He could say I was rude, that I translated badly, that I smelled of cheese. Francesca would believe him, not me, because Somov pays and I get paid.</p>
+<p>And still I couldn’t make myself regret it.</p>
+<p style="text-align:center;color:#8C8C8C;letter-spacing:.4em;margin:28px 0">* * *</p>
+<p>After lunch the negotiations dragged. Somov was pointedly courteous to everyone, including me, and that courtesy set my teeth on edge. Marcelli was the same as always, cold and brief, and for some reason I was grateful to him for it. At least his coldness didn’t make me want to wash my hands.</p>
+<p>At five Somov announced that the delegation was tired, they had dinner plans, and they could continue tomorrow. The Muscovites left, saying loud goodbyes in Russian. I had packed my notebook and was reaching for my bag when Marcelli, without raising his head from his papers, said:</p>
+<p>“Signorina, stay a moment.”</p>
+<p>He said it in Italian, in the very same tone in which yesterday he had reprimanded me about the porcelain.</p>
+<p>I froze. My first thought was that Somov had already managed to complain. The second, that he was firing me over a cup. The third, completely idiotic, that “someone younger” was about to acquire its true meaning.</p>
+<p>“Yes, Signor Marcelli?” I asked in Italian and did not sit back down.</p>
+<p>He raised his eyes and seemed to read all three thoughts on my face at once.</p>
+<p>“I need a translation,” he said. “An appendix to their contract. It is in Russian, twelve pages. My lawyer reads only Italian, and I need to know what it says by tomorrow morning.”</p>
+<p>He held out a folder. I took it and felt the air go out of me along with the tension.</p>
+<p>“Written translation isn’t part of the contract,” I said out of habit.</p>
+<p>“The agency will issue a separate invoice. Double, for urgency.”</p>
+<p>Double. I quickly counted in my head and realised that the twenty-eighth had just become not scary at all.</p>
+<p>“Where should I sit?”</p>
+<p>“Here,” he said and nodded at the table. “I need you to translate aloud. I will take notes.”</p>
+<p>“Aloud? All twelve pages?”</p>
+<p>“Do you have other plans?”</p>
+<p>I had plans. My plans were called “take off my shoes, buy a pizza on the corner, and spend half an hour complaining to Dasha in voice messages.” But the double invoice for urgency fitted into those plans better.</p>
+<p>“No, Signor Marcelli,” I said, and sat down.</p>
+<p style="text-align:center;color:#8C8C8C;letter-spacing:.4em;margin:28px 0">* * *</p>
+<p>The next two hours were the strangest of my professional life.</p>
+<p>It was getting dark beyond the windows of the conference room. The staff had turned off the lights on their way out, and only one lamp burned over our end of the table. The rest of the room drowned in half-darkness, and the cherubs on the ceiling turned into vague shadows. It was quiet, only the pages rustled, his pen scratched (he wrote with a fountain pen, of course, what else) and my voice sounded.</p>
+<p>I translated slowly, clause by clause. He listened, sometimes stopping me with a short “again,” and wrote. His handwriting turned out to be unexpectedly sprawling, not at all as neat as everything else about him.</p>
+<p>On the fifth page I stumbled.</p>
+<p>“Here it says that in case of non-fulfilment of delivery obligations…” I began in Italian and fell silent.</p>
+<p>“Continue.”</p>
+<p>“…the buyer has the right to demand compensation in the form of…” I reread the sentence once more, because I didn’t believe my eyes. “In the form of transfer of rights to the land plots listed in appendix number three.”</p>
+<p>He stopped writing.</p>
+<p>“Which appendix?”</p>
+<p>“Number three. It isn’t here, only the reference.”</p>
+<p>For a few seconds the room was so quiet that I could hear a dog barking somewhere in the street, maybe the very one in the vest.</p>
+<p>“I see,” he said at last. His voice stayed just as even, but he put down his pen. “Continue, please.”</p>
+<p>I continued, but now I read more carefully, searching for meaning between the lines. And the further I read, the clearer became what Somov had said on the balcony yesterday. This was not a contract for the supply of wine. It was a trap, neatly laid out over twelve pages, and it was meant to snap shut on the vineyards.</p>
+<p>I wanted to tell him. Not about the balcony, of course, that would have broken every rule, but at least about what I could see: this clause, and this one, and this one on page nine were connected. But an interpreter doesn’t comment, an interpreter interprets, and I translated and he wrote. Only once, when I read a particularly vile clause about penalties, did he quietly hum, as if he expected nothing else.</p>
+<p>On the eleventh page he stood, poured himself coffee from the machine and, without asking, set a second cup in front of me.</p>
+<p>I looked at it.</p>
+<p>“No sugar,” I said.</p>
+<p>“You take it with sugar?”</p>
+<p>“No. I just knew you take yours without sugar.”</p>
+<p>He looked at me with mild bewilderment, as if I had spoken to him in Swahili.</p>
+<p>“Why?”</p>
+<p>Because you’re a peacock, I thought. Because sugar is too human for you.</p>
+<p>“Intuition,” I said aloud and took a sip. The coffee was bitter and very strong and, to my great annoyance, very good.</p>
+<p>He sat back down but didn’t write. He looked at me over his cup.</p>
+<p>“Why Rome?” he asked suddenly in Italian.</p>
+<p>I was taken aback. In two days it was the first question he had asked me that wasn’t about work.</p>
+<p>“What do you mean?”</p>
+<p>“You are from Russia. You could work in Moscow, in Petersburg. They pay more there. Why are you here, in a room at Signora…” he frowned slightly, “from whom do you rent?”</p>
+<p>“How do you know I rent a room?”</p>
+<p>“Your blazer,” he said calmly. “Girls who have their own flat buy more than one blazer.”</p>
+<p>My breath caught. I set down the cup, this time very, very carefully, so the porcelain wouldn’t clink.</p>
+<p>“My blazer, Signor Marcelli,” I said in Italian, slowly and distinctly, “has survived three weddings, a dentists’ conference and two hundred tourists. It has earned respect.”</p>
+<p>“I respect it,” he replied imperturbably. “I simply asked a question. Why Rome?”</p>
+<p>I wanted to say something cutting. Something about how it was none of his business, that he was neither my friend nor my therapist but a client who had asked for someone younger. But the room was dark and quiet, the cherubs on the ceiling were asleep, the coffee was good, and I suddenly grew tired of being angry.</p>
+<p>“Because here you can speak loudly,” I said. “At home all my life I was told to be quieter. At school, at home, at my first job: a girl isn’t supposed to, a girl shouldn’t. And here everyone shouts. The vendors shout, the drivers shout, Signora Pina shouts at her frying pan. And no one asks me to be quieter.”</p>
+<p>I fell silent and instantly regretted every word. Why had I told him that? Why tell him anything at all?</p>
+<p>He was silent. He looked at me with the same long look, only now there was no mockery in it. There was something in it I couldn’t put a name to, and that made me even more uncomfortable than the mockery.</p>
+<p>“Signora Pina,” he repeated at last. “Is that the one you rent from?”</p>
+<p>“Yes.”</p>
+<p>“You have a Roman accent,” he said suddenly. “Not a bookish one. A real one, from Trastevere. Like my nanny.”</p>
+<p>I didn’t know whether it was a compliment or an insult. Probably both at once, in his style.</p>
+<p>“Thank you,” I said, just in case.</p>
+<p>“It was not said so that you would thank me,” he said and picked up his pen again. “Page twelve, Signorina.”</p>
+<p>And everything returned to its place: the cold voice, the folder, the lamp over the table. As if the last five minutes had never happened.</p>
+<p>I finished reading the twelfth page, he wrote down the last clause, closed his notebook and said “thank you, Signorina, that is all.” Not “grazie mille” and not “you were a great help,” just “thank you, that is all,” in the tone in which one dismisses a waiter who has brought the bill.</p>
+<p>I gathered my bag and left without saying goodbye. Not because I wanted to be rude, but because I was afraid that if I opened my mouth I would say something that would turn the double invoice into zero.</p>
+<p style="text-align:center;color:#8C8C8C;letter-spacing:.4em;margin:28px 0">* * *</p>
+<p>It was dark on the staircase. A light burned only on the ground floor, by the reception desk, where the girl with the sympathetic smile had long since gone home. The palazzo had emptied, and my heels rapped on the marble so loudly that the echo carried to the roof.</p>
+<p>On the landing between the second and third floors, the very one where I had changed shoes in the morning, I stopped. I sat on a step, pulled off the heels, took the flats from my bag, and as I was pulling them on I realised I couldn’t keep this in for one more second.</p>
+<p>I took out my phone. No one around, the office empty, Marcelli sitting in his office on the third floor behind a heavy door, drinking his sugarless coffee. I pressed the microphone and started speaking in Russian, not even trying to lower my voice.</p>
+<p><em>Voice message, 3:58</em></p>
+<p>“Dash. Dasha. You won’t believe what happened today. First, in order. This morning I decided to be smart: I came in ballet flats so I could change on the staircase, you know, so as not to embarrass myself again. I sit down on a step, take off a flat, and who do you think is standing over me with a cup of coffee? Right. The peacock. Standing there, looking down at me, and says: ‘Today you are at least putting shoes on.’ Dash, I almost died. I almost threw a shoe at him. Next. It turns out he always arrives first and enters last. Know why? To watch who sits how. As if we were all taking an exam in front of him. A peacock, I told you, the real thing, he even fans out his time like a tail. But that’s still the easy part. At lunch this Somov sat down next to me, the main Muscovite, the one with the ring, and offered me… Dash, he offered me to spy. To tell him what the peacock says on the phone to his people. For money, ‘as countrymen.’ I told him I’m an interpreter, not an informer. Well, not in those words, but that’s the gist. And now I’m sitting here thinking that he’ll probably get me fired through Francesca. So what. I can’t do it, you understand? Even if a peacock is a peacock, it doesn’t mean you can do that to him. And in the evening the peacock kept me to translate some paper for him, twelve pages aloud, imagine? The two of us sitting in the dark, like in a horror film, he’s writing with a fountain pen, I’m reading. And you know what he told me about my blazer? That girls who have their own flat buy more than one blazer. That’s his way of letting me know I’m a pauper, you understand? Politely like that, in Italian. And he drinks his coffee without sugar! I guessed! I told you yesterday! That’s it, I can’t anymore. I’m going to eat pizza. If they fire me tomorrow, I’ll go work for Signora Pina as a frying pan.”</p>
+<p>I released the button and exhaled. I felt lighter, as always after voice messages to Dasha. As if I had carried the rubbish out of my head and dumped it down a chute three thousand kilometres from here.</p>
+<p>My phone buzzed.</p>
+<p><strong>Dasha:</strong> wait, hold on</p>
+<p><strong>Dasha:</strong> he offered you to SPY??</p>
+<p><strong>Dasha:</strong> are you living in some tv series</p>
+<p><strong>Dasha:</strong> and why are you defending the peacock?</p>
+<p>I stared at the last message.</p>
+<p><strong>Me:</strong> i’m not defending the peacock</p>
+<p><strong>Me:</strong> i’m defending professional ethics</p>
+<p><strong>Dasha:</strong> sure sure</p>
+<p><strong>Dasha:</strong> second “sure sure” in two days, alisa, i’m keeping count</p>
+<p>I snorted, stuffed the phone in my bag, picked up my heels and went down the dark staircase to the single lit lamp by reception. I wanted pizza, a hot shower, and not to think about a man who drinks coffee without sugar and studies other people’s blazers.</p>
+<p>I never once looked back upstairs.</p>
+<p style="text-align:center;color:#8C8C8C;letter-spacing:.4em;margin:28px 0">* * *</p>
+<p style="text-align:center;font-style:italic;font-weight:700;color:#4F7A52;margin:20px 0 12px">Lorenzo</p>
+<p>I could have read that appendix myself. I had read it a week ago, on the very first evening after Somov sent the documents, and I knew all about appendix number three. What interested me was something else: would she warn me.</p>
+<p>She didn’t warn me. She translated honestly, word for word, and only her voice grew quieter with every page, and on the fifth she stumbled and reread the sentence twice, as if she didn’t believe her own eyes. An interpreter does not comment. I knew that rule, and she knew it, and we both pretended not to notice how much she wanted to break it.</p>
+<p>When she left, I came out of my office to see her off. It would have been polite: after seven the palazzo is dark, the staircase is steep, and she was in heels. I reached the third-floor landing and stopped, because from the half-landing below came her voice.</p>
+<p>She was speaking Russian, loudly, quickly, not lowering her voice, the way people speak only in an empty house where they are sure there is no one.</p>
+<p>At first I wanted to leave. Grandmother Vera had drilled into me since childhood that eavesdropping is the worst thing, though she herself adored listening to what the neighbours whispered about at the market. But then I heard “flat” and “standing over me with a cup of coffee,” understood who it was about, and stayed where I was.</p>
+<p>“A peacock. Standing there, looking down at me…”</p>
+<p>A peacock.</p>
+<p>I leaned my shoulder against the wall, in the dark, where I certainly could not be seen from below, and listened.</p>
+<p>I listened to her telling her friend about the staircase and about how I fan out my time like a tail. About the blazer, and how I, you see, had let her know she was a pauper. That wasn’t what I meant. I wanted to say… It doesn’t matter what I wanted to say. It came out as it came out.</p>
+<p>And then she spoke about Somov.</p>
+<p>“…offered me to spy. To tell him what the peacock says on the phone to his people. For money.”</p>
+<p>I stopped breathing.</p>
+<p>“I told him I’m an interpreter, not an informer.”</p>
+<p>Below, she went on talking, about how she would probably be fired through the agency, about the fountain pen and the sugarless coffee, but I was hardly listening anymore. I stood in the dark, my shoulder pressed to the cold wall, trying to understand what I felt.</p>
+<p>Somov had offered her money. I knew what the agency paid, I had signed the contract myself. I had seen her blazer, her shoes, her flats in a supermarket bag. I had seen her flinch when I mentioned the double invoice, and how quickly she calculated something in her head. She needed money, badly.</p>
+<p>And she had refused him. Because of me, because of the peacock.</p>
+<p>“Even if a peacock is a peacock, it doesn’t mean you can do that to him.”</p>
+<p>She fell silent, then came a rustle, the knock of shoes she picked up in her hand, and her footsteps, soft, in flats, going down the stairs. She passed the lamp by reception, the heavy door slammed, and the palazzo went quiet.</p>
+<p>I stood on the landing for a long time.</p>
+<p>That Somov wanted my vineyards I had known from the start. Now I also knew that to get them he had wanted to buy my interpreter. And that he had failed.</p>
+<p>I went back to the office, sat at my desk and looked at my notebook, covered in sprawling handwriting. Somewhere between those lines was what I had said to her about the blazer. I didn’t remember the exact words, but I remembered how she had set down the cup, slowly and very carefully, as if afraid that if the porcelain clinked she wouldn’t hold back and would smash it over my head.</p>
+<p>A peacock.</p>
+<p>Grandmother Vera would have laughed until she cried. She would have said the girl was right and that I really had walked like a peacock since I turned fifteen. And that if I wanted to be called something else, I should stop fanning out my tail.</p>
+<p>I opened my phone, found the agency’s number and wrote Francesca a short message in Italian: the interpreter suited me completely, no replacements until the end of the contract, whatever complaints might come in.</p>
+<p>Then I thought and added: “Especially from Signor Somov.”</p>
+</div>
+</section>
+<section id="reader-nav" style="max-width:760px;margin:0 auto;padding:28px 24px 56px">
+<div class="star-rating" id="star-rating" aria-label="Rate">
+  <button type="button" data-v="1" onclick="ratePage(1)" aria-label="1 star">★</button>
+  <button type="button" data-v="2" onclick="ratePage(2)" aria-label="2 stars">★</button>
+  <button type="button" data-v="3" onclick="ratePage(3)" aria-label="3 stars">★</button>
+  <button type="button" data-v="4" onclick="ratePage(4)" aria-label="4 stars">★</button>
+  <button type="button" data-v="5" onclick="ratePage(5)" aria-label="5 stars">★</button>
+</div>
+<p class="star-label" id="star-label"></p>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:12px;padding-top:24px;border-top:1px solid #9CB393">
+<div style="flex:1;min-width:120px"><button type="button" id="prevBtn" onclick="prevPage()" style="display:none;border:1px solid #9CB393;background:none;color:#1A1A1A;padding:11px 20px;border-radius:8px;cursor:pointer;font-size:15px;font-family:Inter,system-ui,sans-serif">&larr; Chapter 1</button></div>
+<div style="flex:1;min-width:120px;text-align:right"><button type="button" id="nextBtn" onclick="nextPage()" style="border:1px solid #9CB393;background:none;color:#1A1A1A;padding:11px 20px;border-radius:8px;cursor:pointer;font-size:15px;font-family:Inter,system-ui,sans-serif">Chapter 2 &rarr;</button></div>
+</div>
+</section>
+<footer style="max-width:1160px;margin:0 auto;padding:28px 24px;color:#8C8C8C;font-size:14px">&copy; 2026 Lina Krivenko</footer>
+</div>
+
+<button type="button" id="sharebtn" onclick="sharePage()" aria-label="Share" style="position:fixed;right:16px;bottom:68px;width:44px;height:44px;border-radius:50%;background:#4F7A52;color:#FFFFFF;border:none;box-shadow:0 4px 14px rgba(0,0,0,.4);cursor:pointer;font-size:18px;display:flex;align-items:center;justify-content:center;z-index:50">&#8599;</button>
+<button type="button" id="backtotop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top" style="position:fixed;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;background:#4F7A52;color:#FFFFFF;border:none;box-shadow:0 4px 14px rgba(0,0,0,.4);cursor:pointer;font-size:18px;line-height:1;display:flex;align-items:center;justify-content:center;z-index:50;opacity:0;pointer-events:none;transition:opacity .25s ease">&uarr;</button>
+<script>
+(function(){
+  var btn = document.getElementById("backtotop");
+  function update(){
+    var doc = document.documentElement;
+    var nearTop = window.scrollY < 350;
+    var nearBottom = (window.scrollY + window.innerHeight) > (doc.scrollHeight - 260);
+    var show = !nearTop && !nearBottom;
+    btn.style.opacity = show ? "1" : "0";
+    btn.style.pointerEvents = show ? "auto" : "none";
+  }
+  window.addEventListener("scroll", update, {passive:true});
+  window.addEventListener("resize", update);
+  update();
+})();
+function toggleTheme(){
+  var html = document.documentElement;
+  var isDark = html.getAttribute("data-theme") === "dark";
+  if (isDark) { html.removeAttribute("data-theme"); }
+  else { html.setAttribute("data-theme","dark"); }
+  updateThemeIcon();
+}
+function updateThemeIcon(){
+  var btn = document.querySelector(".theme-toggle");
+  if (btn) { btn.textContent = document.documentElement.getAttribute("data-theme") === "dark" ? "☀️" : "🌙"; }
+}
+updateThemeIcon();
+try{
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function(e){
+    if (e.matches) { document.documentElement.setAttribute('data-theme','dark'); }
+    else { document.documentElement.removeAttribute('data-theme'); }
+    updateThemeIcon();
+  });
+}catch(e){}
+
+var currentPage = 0;
+var pages = [document.getElementById("page-0"), document.getElementById("page-1")];
+var tabs = [document.getElementById("tab-0"), document.getElementById("tab-1")];
+function showPage(idx){
+  currentPage = idx;
+  for (var i=0;i<pages.length;i++){
+    pages[i].style.display = (i===idx) ? "block" : "none";
+    tabs[i].classList.toggle("active", i===idx);
+  }
+  document.getElementById("prevBtn").style.display = (idx === 0) ? "none" : "inline-block";
+  document.getElementById("nextBtn").style.display = (idx === pages.length-1) ? "none" : "inline-block";
+  window.scrollTo(0,0);
+}
+function nextPage(){ if (currentPage < pages.length-1) showPage(currentPage+1); }
+function prevPage(){ if (currentPage > 0) showPage(currentPage-1); }
+
+// прогресс чтения
+(function(){
+  var bar = document.getElementById('read-progress');
+  function upd(){
+    var d = document.documentElement;
+    var pct = d.scrollTop / (d.scrollHeight - d.clientHeight) * 100;
+    if(bar) bar.style.width = Math.min(pct,100) + '%';
+  }
+  window.addEventListener('scroll', upd, {passive:true});
+  upd();
+})();
+// запомнить страницу читалки
+(function(){
+  var key = 'reader_page_' + location.pathname;
+  try {
+    var saved = localStorage.getItem(key);
+    if(saved !== null && typeof showPage === 'function') showPage(parseInt(saved,10));
+  } catch(e){}
+  var orig = window.showPage;
+  window.showPage = function(idx){
+    orig(idx);
+    try{ localStorage.setItem(key, idx); }catch(e){}
+  };
+})();
+// поделиться
+function sharePage(){
+  if(navigator.share){
+    navigator.share({title: document.title, url: location.href});
+  } else {
+    navigator.clipboard.writeText(location.href).then(function(){
+      var btn = document.getElementById('sharebtn');
+      btn.textContent = '✓';
+      setTimeout(function(){ btn.innerHTML = '&#8599;'; }, 1500);
+    });
+  }
+}
+
+
+// звёздочки
+(function(){
+  var key = 'rating_' + location.pathname;
+  var labels = ['','Didn\'t like it','So-so','Not bad','Good','Excellent!'];
+  function setRating(v){
+    document.querySelectorAll('.star-rating button').forEach(function(btn){
+      btn.classList.toggle('lit', parseInt(btn.dataset.v,10) <= v);
+    });
+    var lbl = document.getElementById('star-label');
+    if(lbl) lbl.textContent = v ? labels[v] : '';
+  }
+  try{ var saved = localStorage.getItem(key); if(saved) setRating(parseInt(saved,10)); }catch(e){}
+  window.ratePage = function(v){
+    try{ localStorage.setItem(key, v); }catch(e){}
+    setRating(v);
+    try{ if(window.gtag) gtag('event','rate_book',{book:location.pathname,rating:v,value:v}); }catch(e){}
+  };
+})();
+
+</script>
+</body>
+</html>
