@@ -55,21 +55,21 @@
       ru: {
         legend: 'история, которая началась с голоса', others: 'Остальные герои', t12: 1,
         cols: [
-          { title: 'Семья Марчелли', cards: [['vera', 'Вера', 'их бабушка, из Ленинграда', 'tl'], ['otec', 'Отец Лоренцо', 'умер четыре года назад', 'in'], ['mother', 'Мама Лоренцо', 'живёт во Флоренции', '~in'], ['giulia', 'Джулия', 'сестра Лоренцо', 'in'], ['lorenzo', 'Лоренцо Марчелли', 'винодел из Фраскати', '~hot']] },
-          { title: 'Семья Воронцовых', cards: [['mama', 'Мама Алисы', 'болеет, нужны лекарства', 'in'], ['vanya', 'Ваня', 'брат Алисы, 19 лет, студент', 'in'], ['alisa', 'Алиса Воронцова', 'переводчица из Самары, 25 лет', '~hot']] },
-          { title: 'Люди Сомова', cards: [['somov', 'Виктор Сомов', 'московский ресторатор', 'cu'], ['pavel', 'Павел', 'юрист Сомова', '~in'], ['arkady', 'Аркадий', 'молодой переводчик Сомова', '~in']] }
+          { title: 'Семья Марчелли', cards: [['vera', 'Вера', 'бабушка', 'tl'], ['otec', 'Отец Лоренцо', 'умер', 'in'], ['mother', 'Мама Лоренцо', 'во Флоренции', '~in'], ['giulia', 'Джулия', 'сестра', 'in'], ['lorenzo', 'Лоренцо Марчелли', 'винодел', '~hot']] },
+          { title: 'Семья Воронцовых', cards: [['mama', 'Мама Алисы', 'из Самары', 'in'], ['vanya', 'Ваня', 'брат', 'in'], ['alisa', 'Алиса Воронцова', 'переводчица', '~hot']] },
+          { title: 'Люди Сомова', cards: [['somov', 'Виктор Сомов', 'ресторатор из Москвы', 'cu'], ['pavel', 'Павел', 'юрист', '~in'], ['arkady', 'Аркадий', 'переводчик', '~in']] }
         ],
-        other: [['dasha', 'Даша', 'подруга Алисы'], ['pina', 'Синьора Пина', 'хозяйка квартиры Алисы'], ['francesca', 'Франческа', 'даёт Алисе заказы'], ['matteo', 'Маттео', 'ассистент Лоренцо'], ['igor', 'Игорь', 'финансовый директор Сомова'], ['beppe', 'Беппе', 'работник виноградника'], ['federico', 'Федерико', 'гость на празднике']],
+        other: [['dasha', 'Даша', 'подруга Алисы'], ['pina', 'Синьора Пина', 'хозяйка квартиры'], ['francesca', 'Франческа', 'даёт заказы'], ['matteo', 'Маттео', 'ассистент'], ['igor', 'Игорь', 'финдиректор'], ['beppe', 'Беппе', 'виноградарь'], ['federico', 'Федерико', 'гость']],
         qhint: '', read: 'Читать отрывок →', qmark: 'Есть цитата из книги'
       },
       en: {
         legend: 'a story that began with a voice', others: 'Everyone else', t12: 1,
         cols: [
-          { title: 'House of Marchelli', cards: [['vera', 'Vera', 'their grandmother, from Leningrad', 'tl'], ['otec', 'Lorenzo’s father', 'died four years ago', 'in'], ['mother', 'Lorenzo’s mother', 'lives in Florence', '~in'], ['giulia', 'Giulia', 'Lorenzo’s sister', 'in'], ['lorenzo', 'Lorenzo Marchelli', 'winemaker from Frascati', '~hot']] },
-          { title: 'House of Vorontsov', cards: [['mama', 'Alisa’s mother', 'ill, needs medication', 'in'], ['vanya', 'Vanya', 'Alisa’s brother, 19, a student', 'in'], ['alisa', 'Alisa Vorontsova', 'translator from Samara, 25', '~hot']] },
-          { title: 'Somov’s people', cards: [['somov', 'Viktor Somov', 'Moscow restaurateur', 'cu'], ['pavel', 'Pavel', 'Somov’s lawyer', '~in'], ['arkady', 'Arkady', 'Somov’s young translator', '~in']] }
+          { title: 'House of Marchelli', cards: [['vera', 'Vera', 'grandmother', 'tl'], ['otec', 'Lorenzo’s father', 'died', 'in'], ['mother', 'Lorenzo’s mother', 'in Florence', '~in'], ['giulia', 'Giulia', 'sister', 'in'], ['lorenzo', 'Lorenzo Marchelli', 'winemaker', '~hot']] },
+          { title: 'House of Vorontsov', cards: [['mama', 'Alisa’s mother', 'from Samara', 'in'], ['vanya', 'Vanya', 'brother', 'in'], ['alisa', 'Alisa Vorontsova', 'translator', '~hot']] },
+          { title: 'Somov’s people', cards: [['somov', 'Viktor Somov', 'restaurateur from Moscow', 'cu'], ['pavel', 'Pavel', 'lawyer', '~in'], ['arkady', 'Arkady', 'translator', '~in']] }
         ],
-        other: [['dasha', 'Dasha', 'Alisa’s friend'], ['pina', 'Signora Pina', 'Alisa’s landlady'], ['francesca', 'Francesca', 'gives Alisa her jobs'], ['matteo', 'Matteo', 'Lorenzo’s assistant'], ['igor', 'Igor', 'Somov’s finance director'], ['beppe', 'Beppe', 'vineyard worker'], ['federico', 'Federico', 'party guest']],
+        other: [['dasha', 'Dasha', 'Alisa’s friend'], ['pina', 'Signora Pina', 'landlady'], ['francesca', 'Francesca', 'gives her jobs'], ['matteo', 'Matteo', 'assistant'], ['igor', 'Igor', 'finance director'], ['beppe', 'Beppe', 'vineyard worker'], ['federico', 'Federico', 'guest']],
         qhint: '', read: 'Read the excerpt →', qmark: 'Has a quote from the book'
       }
     },
