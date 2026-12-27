@@ -57,9 +57,9 @@
         cols: [
           { title: 'Семья Марчелли', cards: [['vera', 'Вера', 'бабушка', 'tl'], ['otec', 'Отец Лоренцо', 'умер', 'in'], ['mother', 'Мама Лоренцо', 'во Флоренции', '~in'], ['giulia', 'Джулия', 'сестра', 'in'], ['lorenzo', 'Лоренцо Марчелли', 'винодел', '~hot']] },
           { title: 'Семья Воронцовых', cards: [['mama', 'Мама Алисы', 'из Самары', 'in'], ['vanya', 'Ваня', 'брат', 'in'], ['alisa', 'Алиса Воронцова', 'переводчица', '~hot']] },
-          { title: 'Люди Сомова', cards: [['somov', 'Виктор Сомов', 'ресторатор из Москвы', 'cu'], ['pavel', 'Павел', 'юрист', '~in'], ['arkady', 'Аркадий', 'переводчик', '~in']] }
+          { title: 'Люди Сомова', cards: [['somov', 'Виктор Сомов', 'ресторатор из Москвы', 'cu'], ['igor', 'Игорь', 'финдиректор', '~in'], ['pavel', 'Павел', 'юрист', '~in'], ['arkady', 'Аркадий', 'переводчик', '~in']] }
         ],
-        other: [['dasha', 'Даша', 'подруга Алисы'], ['pina', 'Синьора Пина', 'хозяйка квартиры'], ['francesca', 'Франческа', 'даёт заказы'], ['matteo', 'Маттео', 'ассистент'], ['igor', 'Игорь', 'финдиректор'], ['beppe', 'Беппе', 'виноградарь'], ['federico', 'Федерико', 'гость']],
+        other: [['dasha', 'Даша', 'подруга Алисы'], ['pina', 'Синьора Пина', 'хозяйка квартиры'], ['francesca', 'Франческа', 'даёт заказы'], ['matteo', 'Маттео', 'ассистент'], ['beppe', 'Беппе', 'виноградарь'], ['federico', 'Федерико', 'гость']],
         qhint: '', read: 'Читать отрывок →', qmark: 'Есть цитата из книги'
       },
       en: {
@@ -67,9 +67,9 @@
         cols: [
           { title: 'House of Marchelli', cards: [['vera', 'Vera', 'grandmother', 'tl'], ['otec', 'Lorenzo’s father', 'died', 'in'], ['mother', 'Lorenzo’s mother', 'in Florence', '~in'], ['giulia', 'Giulia', 'sister', 'in'], ['lorenzo', 'Lorenzo Marchelli', 'winemaker', '~hot']] },
           { title: 'House of Vorontsov', cards: [['mama', 'Alisa’s mother', 'from Samara', 'in'], ['vanya', 'Vanya', 'brother', 'in'], ['alisa', 'Alisa Vorontsova', 'translator', '~hot']] },
-          { title: 'Somov’s people', cards: [['somov', 'Viktor Somov', 'restaurateur from Moscow', 'cu'], ['pavel', 'Pavel', 'lawyer', '~in'], ['arkady', 'Arkady', 'translator', '~in']] }
+          { title: 'Somov’s people', cards: [['somov', 'Viktor Somov', 'restaurateur from Moscow', 'cu'], ['igor', 'Igor', 'finance director', '~in'], ['pavel', 'Pavel', 'lawyer', '~in'], ['arkady', 'Arkady', 'translator', '~in']] }
         ],
-        other: [['dasha', 'Dasha', 'Alisa’s friend'], ['pina', 'Signora Pina', 'landlady'], ['francesca', 'Francesca', 'gives her jobs'], ['matteo', 'Matteo', 'assistant'], ['igor', 'Igor', 'finance director'], ['beppe', 'Beppe', 'vineyard worker'], ['federico', 'Federico', 'guest']],
+        other: [['dasha', 'Dasha', 'Alisa’s friend'], ['pina', 'Signora Pina', 'landlady'], ['francesca', 'Francesca', 'gives her jobs'], ['matteo', 'Matteo', 'assistant'], ['beppe', 'Beppe', 'vineyard worker'], ['federico', 'Federico', 'guest']],
         qhint: '', read: 'Read the excerpt →', qmark: 'Has a quote from the book'
       }
     },
