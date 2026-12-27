@@ -53,21 +53,23 @@
     },
     voce: {
       ru: {
-        legend: 'история, которая началась с голоса', others: 'Остальные герои', c2: 1,
+        legend: 'история, которая началась с голоса', others: 'Остальные герои', t12: 1,
         cols: [
-          { title: 'Семья Марчелли', cards: [['vera', 'Вера', 'бабушка Лоренцо, ленинградка', 'tl'], ['lorenzo', 'Лоренцо Марчелли', 'винодел из Фраскати', 'hot']] },
-          { title: 'Переводчица', cards: [['alisa', 'Алиса Воронцова', 'переводчица из Самары, 25 лет', 'hot']] }
+          { title: 'Семья Марчелли', cards: [['vera', 'Вера', 'их бабушка, из Ленинграда', 'tl'], ['giulia', 'Джулия', 'сестра Лоренцо', 'in'], ['lorenzo', 'Лоренцо Марчелли', 'винодел из Фраскати', '~hot']] },
+          { title: 'Семья Воронцовых', cards: [['mama', 'Мама Алисы', 'болеет, нужны лекарства', 'in'], ['vanya', 'Ваня', 'брат Алисы, 19 лет, студент', 'in'], ['alisa', 'Алиса Воронцова', 'переводчица из Самары, 25 лет', '~hot']] },
+          { title: 'Люди Сомова', cards: [['somov', 'Виктор Сомов', 'московский ресторатор', 'cu'], ['pavel', 'Павел', 'юрист Сомова', '~in'], ['arkady', 'Аркадий', 'молодой переводчик Сомова', '~in']] }
         ],
-        other: [['giulia', 'Джулия', 'сестра Лоренцо'], ['dasha', 'Даша', 'подруга Алисы'], ['pina', 'Синьора Пина', 'хозяйка квартиры Алисы'], ['francesca', 'Франческа', 'даёт Алисе заказы'], ['matteo', 'Маттео', 'ассистент Лоренцо'], ['somov', 'Виктор Сомов', 'московский партнёр'], ['pavel', 'Павел', 'юрист Сомова'], ['arkady', 'Аркадий', 'переводчик Сомова'], ['beppe', 'Беппе', 'работник виноградника'], ['federico', 'Федерико', 'гость на празднике']],
+        other: [['dasha', 'Даша', 'подруга Алисы'], ['pina', 'Синьора Пина', 'хозяйка квартиры Алисы'], ['francesca', 'Франческа', 'даёт Алисе заказы'], ['matteo', 'Маттео', 'ассистент Лоренцо'], ['igor', 'Игорь', 'финансовый директор Сомова'], ['beppe', 'Беппе', 'работник виноградника'], ['federico', 'Федерико', 'гость на празднике']],
         qhint: '', read: 'Читать отрывок →', qmark: 'Есть цитата из книги'
       },
       en: {
-        legend: 'a story that began with a voice', others: 'Everyone else', c2: 1,
+        legend: 'a story that began with a voice', others: 'Everyone else', t12: 1,
         cols: [
-          { title: 'House of Marchelli', cards: [['vera', 'Vera', 'Lorenzo’s grandmother, from Leningrad', 'tl'], ['lorenzo', 'Lorenzo Marchelli', 'winemaker from Frascati', 'hot']] },
-          { title: 'The translator', cards: [['alisa', 'Alisa Vorontsova', 'translator from Samara, 25', 'hot']] }
+          { title: 'House of Marchelli', cards: [['vera', 'Vera', 'their grandmother, from Leningrad', 'tl'], ['giulia', 'Giulia', 'Lorenzo’s sister', 'in'], ['lorenzo', 'Lorenzo Marchelli', 'winemaker from Frascati', '~hot']] },
+          { title: 'House of Vorontsov', cards: [['mama', 'Alisa’s mother', 'ill, needs medication', 'in'], ['vanya', 'Vanya', 'Alisa’s brother, 19, a student', 'in'], ['alisa', 'Alisa Vorontsova', 'translator from Samara, 25', '~hot']] },
+          { title: 'Somov’s people', cards: [['somov', 'Viktor Somov', 'Moscow restaurateur', 'cu'], ['pavel', 'Pavel', 'Somov’s lawyer', '~in'], ['arkady', 'Arkady', 'Somov’s young translator', '~in']] }
         ],
-        other: [['giulia', 'Giulia', 'Lorenzo’s sister'], ['dasha', 'Dasha', 'Alisa’s friend'], ['pina', 'Signora Pina', 'Alisa’s landlady'], ['francesca', 'Francesca', 'gives Alisa her jobs'], ['matteo', 'Matteo', 'Lorenzo’s assistant'], ['somov', 'Viktor Somov', 'Moscow partner'], ['pavel', 'Pavel', 'Somov’s lawyer'], ['arkady', 'Arkady', 'Somov’s translator'], ['beppe', 'Beppe', 'vineyard worker'], ['federico', 'Federico', 'party guest']],
+        other: [['dasha', 'Dasha', 'Alisa’s friend'], ['pina', 'Signora Pina', 'Alisa’s landlady'], ['francesca', 'Francesca', 'gives Alisa her jobs'], ['matteo', 'Matteo', 'Lorenzo’s assistant'], ['igor', 'Igor', 'Somov’s finance director'], ['beppe', 'Beppe', 'vineyard worker'], ['federico', 'Federico', 'party guest']],
         qhint: '', read: 'Read the excerpt →', qmark: 'Has a quote from the book'
       }
     },
@@ -226,14 +228,16 @@
       col.appendChild(mk('div', 'vt-title', c.title));
       var grp = mk('div', 'vt-grp');
       c.cards.forEach(function (cd, i) {
-        var tone = cd[cd.length - 1];
-        if (i) grp.appendChild(mk('div', 'vt-ar', '↓'));
+        var tone = cd[cd.length - 1], noAr = tone.charAt(0) === '~';
+        if (noAr) tone = tone.slice(1);
+        if (i && !noAr) grp.appendChild(mk('div', 'vt-ar', '↓'));
         grp.appendChild(card(cd.slice(0, -1).length === 3 ? cd : cd, tone, true));
       });
       col.appendChild(grp);
       cols.appendChild(col);
     });
     if (T.c2) cols.classList.add('c2');
+    if (T.t12) cols.classList.add('t12');
     if (T.legend) cols.appendChild(mk('div', 'vt-tri'));
     root.appendChild(cols);
 

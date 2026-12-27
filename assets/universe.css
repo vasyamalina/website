@@ -85,3 +85,5 @@ html[data-theme="dark"] .vt-popx{background:#1E2420;border-color:#3A4538;color:#
 
 .vt-pimg{display:block;width:auto;max-width:100%;height:min(52vh,460px);aspect-ratio:4/5;object-fit:cover;object-position:50% 8%;border-radius:12px;margin:0 auto 16px;background:#1A1A1A}
 .vt-pop{max-height:92vh;overflow:auto}
+
+.vt-cols.t12 .vt-tri{left:calc(100% / 6);right:50%}
