@@ -16,6 +16,8 @@
   if(!dlg||!dlg.showModal)return;
   var img=dlg.querySelector('.gl-lb-img'),cnt=dlg.querySelector('.gl-lb-count'),cq=dlg.querySelector('.gl-lb-q'),cc=dlg.querySelector('.gl-lb-ch'),stage=dlg.querySelector('.gl-lb-stage');
   var list=[],idx=0;
+  var cap=dlg.querySelector('.gl-lb-cap');
+  function fit(){var h=cap?cap.offsetHeight:150;dlg.style.setProperty('--cap',(h+8)+'px')}
   function load(i){
     idx=(i+list.length)%list.length;
     var b=list[idx];
@@ -25,12 +27,14 @@
     cq.textContent=q;cq.style.display=q?'':'none';
     cc.textContent=q?((tb?tb.firstChild.textContent+' \u00B7 ':'')+b.getAttribute('data-ch')):'';
     cnt.textContent=(idx+1)+' / '+list.length;
+    fit();
     [1,-1].forEach(function(d){var n=list[(idx+d+list.length)%list.length];var p=new Image();p.src=n.getAttribute('data-full')});
   }
   function open(btn){
     list=[].slice.call(btn.closest('.gl-panel').querySelectorAll('.gl-btn'));
     load(list.indexOf(btn));
     dlg.showModal();
+    fit();
   }
   document.addEventListener('click',function(e){
     var b=e.target.closest&&e.target.closest('.gl-btn');
@@ -43,6 +47,7 @@
   dlg.addEventListener('keydown',function(e){
     if(e.key==='ArrowLeft'){load(idx-1)}else if(e.key==='ArrowRight'){load(idx+1)}
   });
+  window.addEventListener('resize',function(){if(dlg.open)fit()});
   // свайп с «тягой» за пальцем
   var sx=0,sy=0,dx=0,drag=false,lock=null;
   stage.addEventListener('pointerdown',function(e){
