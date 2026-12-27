@@ -238,7 +238,7 @@
     var hasQuotes = true;
     var Q = book === 'voce' ? (EN ? QVO.en : QVO.ru) : book === 'venezia' ? (EN ? QV.en : QV.ru) : book === 'vinculum' ? (EN ? QVIN.en : QVIN.ru) : (EN ? QUOTES.en : QUOTES.ru);
     var TT = T;
-    var PH = book === 'venezia' ? { nessa: 1, damiano: 1, kristian: 1, bepi: 1, anselmo: 1, ottavio: 1, lucia: 1, giorgio: 1, marco: 1, beatrice: 1, bellini: 1 } : book === 'vesper' ? { cassian: 1, adrian: 1, isabella: 1, dupont: 1, vargas: 1, caspar: 1, jozef: 1, kowalski: 1, vittorio: 1, artur: 1, donato: 1, salvatore: 1, ciccio: 1, maximilian: 1 } : book === 'vinculum' ? { adrian: 1, isabella: 1, vittorio: 1 } : book === 'voce' ? { lorenzo: 1, francesca: 1, matteo: 1, dasha: 1, giulia: 1, arkady: 1, igor: 1, vera: 1, somov: 1, federico: 1, pina: 1, beppe: 1, pavel: 1 } : {};
+    var PH = book === 'venezia' ? { nessa: 1, damiano: 1, kristian: 1, bepi: 1, anselmo: 1, ottavio: 1, lucia: 1, giorgio: 1, marco: 1, beatrice: 1, bellini: 1 } : book === 'vesper' ? { cassian: 1, adrian: 1, isabella: 1, dupont: 1, vargas: 1, caspar: 1, jozef: 1, kowalski: 1, vittorio: 1, artur: 1, donato: 1, salvatore: 1, ciccio: 1, maximilian: 1 } : book === 'vinculum' ? { adrian: 1, isabella: 1, vittorio: 1 } : book === 'voce' ? { alisa: 1, lorenzo: 1, francesca: 1, matteo: 1, dasha: 1, giulia: 1, arkady: 1, igor: 1, vera: 1, somov: 1, federico: 1, pina: 1, beppe: 1, pavel: 1 } : {};
     root.innerHTML = '';
     root.classList.add('vt');
 
