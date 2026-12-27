@@ -51,6 +51,26 @@
         qhint: '', read: 'Read the excerpt →', qmark: 'Has a quote from the book'
       }
     },
+    voce: {
+      ru: {
+        legend: 'история, которая началась с голоса', others: 'Остальные герои', c2: 1,
+        cols: [
+          { title: 'Семья Марчелли', cards: [['vera', 'Вера', 'бабушка Лоренцо, ленинградка', 'tl'], ['lorenzo', 'Лоренцо Марчелли', 'винодел из Фраскати', 'hot']] },
+          { title: 'Переводчица', cards: [['alisa', 'Алиса Воронцова', 'переводчица из Самары, 25 лет', 'hot']] }
+        ],
+        other: [['giulia', 'Джулия', 'сестра Лоренцо'], ['dasha', 'Даша', 'подруга Алисы'], ['pina', 'Синьора Пина', 'хозяйка квартиры Алисы'], ['francesca', 'Франческа', 'даёт Алисе заказы'], ['matteo', 'Маттео', 'ассистент Лоренцо'], ['somov', 'Виктор Сомов', 'московский партнёр'], ['pavel', 'Павел', 'юрист Сомова'], ['arkady', 'Аркадий', 'переводчик Сомова'], ['beppe', 'Беппе', 'работник виноградника'], ['federico', 'Федерико', 'гость на празднике']],
+        qhint: '', read: 'Читать отрывок →', qmark: 'Есть цитата из книги'
+      },
+      en: {
+        legend: 'a story that began with a voice', others: 'Everyone else', c2: 1,
+        cols: [
+          { title: 'House of Marchelli', cards: [['vera', 'Vera', 'Lorenzo’s grandmother, from Leningrad', 'tl'], ['lorenzo', 'Lorenzo Marchelli', 'winemaker from Frascati', 'hot']] },
+          { title: 'The translator', cards: [['alisa', 'Alisa Vorontsova', 'translator from Samara, 25', 'hot']] }
+        ],
+        other: [['giulia', 'Giulia', 'Lorenzo’s sister'], ['dasha', 'Dasha', 'Alisa’s friend'], ['pina', 'Signora Pina', 'Alisa’s landlady'], ['francesca', 'Francesca', 'gives Alisa her jobs'], ['matteo', 'Matteo', 'Lorenzo’s assistant'], ['somov', 'Viktor Somov', 'Moscow partner'], ['pavel', 'Pavel', 'Somov’s lawyer'], ['arkady', 'Arkady', 'Somov’s translator'], ['beppe', 'Beppe', 'vineyard worker'], ['federico', 'Federico', 'party guest']],
+        qhint: '', read: 'Read the excerpt →', qmark: 'Has a quote from the book'
+      }
+    },
     venezia: {
       ru: {
         legend: 'любовный треугольник', others: 'Не родственники',
@@ -171,7 +191,7 @@
     var T = TREES[book] && (EN ? TREES[book].en : TREES[book].ru);
     if (!T) return;
     var hasQuotes = true;
-    var Q = book === 'venezia' ? (EN ? QV.en : QV.ru) : book === 'vinculum' ? (EN ? QVIN.en : QVIN.ru) : (EN ? QUOTES.en : QUOTES.ru);
+    var Q = book === 'voce' ? {} : book === 'venezia' ? (EN ? QV.en : QV.ru) : book === 'vinculum' ? (EN ? QVIN.en : QVIN.ru) : (EN ? QUOTES.en : QUOTES.ru);
     var TT = T;
     var PH = book === 'venezia' ? { nessa: 1, damiano: 1, kristian: 1, bepi: 1, anselmo: 1, ottavio: 1, lucia: 1, giorgio: 1, marco: 1, beatrice: 1, bellini: 1 } : book === 'vesper' ? { cassian: 1, adrian: 1, isabella: 1, dupont: 1, vargas: 1, caspar: 1, jozef: 1, kowalski: 1, vittorio: 1, artur: 1, donato: 1, salvatore: 1, ciccio: 1, maximilian: 1 } : book === 'vinculum' ? { adrian: 1, isabella: 1, vittorio: 1 } : {};
     root.innerHTML = '';
