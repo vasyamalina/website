@@ -55,21 +55,21 @@
       ru: {
         legend: 'история, которая началась с голоса', others: 'Остальные герои', t12: 1,
         cols: [
-          { title: 'Семья Марчелли', cards: [['vera', 'Вера', 'бабушка', 'tl'], ['otec', 'Отец Лоренцо', 'умер', 'tl'], ['mother', 'Мама Лоренцо', 'во Флоренции', '~tl'], ['giulia', 'Джулия', 'сестра', 'tl'], ['lorenzo', 'Лоренцо Марчелли', 'винодел', '~hot']] },
-          { title: 'Семья Воронцовых', cards: [['mama', 'Мама Алисы', 'из Самары', 'in'], ['vanya', 'Ваня', 'брат', 'in'], ['alisa', 'Алиса Воронцова', 'переводчица', '~hot']] },
-          { title: 'Люди Сомова', cards: [['somov', 'Виктор Сомов', 'ресторатор из Москвы', 'cu'], ['igor', 'Игорь', 'финдиректор', '~cu'], ['pavel', 'Павел', 'юрист', '~cu'], ['arkady', 'Аркадий', 'переводчик', '~cu']] }
+          { title: 'Семья Марчелли', cards: [['vera', 'Вера', 'бабушка Лоренцо и Джулии', 'tl'], ['otec', 'Отец Лоренцо', 'умер', 'tl'], ['mother', 'Мама Лоренцо', 'живёт во Флоренции', '~tl'], ['giulia', 'Джулия', 'сестра Лоренцо', 'tl'], ['lorenzo', 'Лоренцо Марчелли', 'винодел из Фраскати', '~hot']] },
+          { title: 'Семья Воронцовых', cards: [['mama', 'Мама Алисы', 'из Самары', 'in'], ['vanya', 'Ваня', 'брат Алисы', 'in'], ['alisa', 'Алиса Воронцова', 'переводчица из Самары', '~hot']] },
+          { title: 'Люди Сомова', cards: [['somov', 'Виктор Сомов', 'ресторатор из Москвы', 'cu'], ['igor', 'Игорь', 'финдиректор Сомова', '~cu'], ['pavel', 'Павел', 'юрист Сомова', '~cu'], ['arkady', 'Аркадий', 'переводчик Сомова', '~cu']] }
         ],
-        other: [['dasha', 'Даша', 'подруга Алисы'], ['pina', 'Синьора Пина', 'хозяйка квартиры'], ['francesca', 'Франческа', 'даёт заказы'], ['matteo', 'Маттео', 'ассистент'], ['beppe', 'Беппе', 'виноградарь'], ['federico', 'Федерико', 'гость']],
+        other: [['dasha', 'Даша', 'подруга Алисы'], ['pina', 'Синьора Пина', 'хозяйка квартиры Алисы'], ['francesca', 'Франческа', 'даёт Алисе заказы'], ['matteo', 'Маттео', 'ассистент Лоренцо'], ['beppe', 'Беппе', 'виноградарь у Марчелли'], ['federico', 'Федерико', 'друг Джулии']],
         qhint: '', read: 'Читать отрывок →', qmark: 'Есть цитата из книги'
       },
       en: {
         legend: 'a story that began with a voice', others: 'Everyone else', t12: 1,
         cols: [
-          { title: 'House of Marchelli', cards: [['vera', 'Vera', 'grandmother', 'tl'], ['otec', 'Lorenzo’s father', 'died', 'tl'], ['mother', 'Lorenzo’s mother', 'in Florence', '~tl'], ['giulia', 'Giulia', 'sister', 'tl'], ['lorenzo', 'Lorenzo Marchelli', 'winemaker', '~hot']] },
-          { title: 'House of Vorontsov', cards: [['mama', 'Alisa’s mother', 'from Samara', 'in'], ['vanya', 'Vanya', 'brother', 'in'], ['alisa', 'Alisa Vorontsova', 'translator', '~hot']] },
-          { title: 'Somov’s people', cards: [['somov', 'Viktor Somov', 'restaurateur from Moscow', 'cu'], ['igor', 'Igor', 'finance director', '~cu'], ['pavel', 'Pavel', 'lawyer', '~cu'], ['arkady', 'Arkady', 'translator', '~cu']] }
+          { title: 'House of Marchelli', cards: [['vera', 'Vera', 'grandmother of Lorenzo and Giulia', 'tl'], ['otec', 'Lorenzo’s father', 'died', 'tl'], ['mother', 'Lorenzo’s mother', 'lives in Florence', '~tl'], ['giulia', 'Giulia', 'Lorenzo’s sister', 'tl'], ['lorenzo', 'Lorenzo Marchelli', 'winemaker from Frascati', '~hot']] },
+          { title: 'House of Vorontsov', cards: [['mama', 'Alisa’s mother', 'from Samara', 'in'], ['vanya', 'Vanya', 'Alisa’s brother', 'in'], ['alisa', 'Alisa Vorontsova', 'translator from Samara', '~hot']] },
+          { title: 'Somov’s people', cards: [['somov', 'Viktor Somov', 'restaurateur from Moscow', 'cu'], ['igor', 'Igor', 'Somov’s finance director', '~cu'], ['pavel', 'Pavel', 'Somov’s lawyer', '~cu'], ['arkady', 'Arkady', 'translator from Samara', '~cu']] }
         ],
-        other: [['dasha', 'Dasha', 'Alisa’s friend'], ['pina', 'Signora Pina', 'landlady'], ['francesca', 'Francesca', 'gives her jobs'], ['matteo', 'Matteo', 'assistant'], ['beppe', 'Beppe', 'vineyard worker'], ['federico', 'Federico', 'guest']],
+        other: [['dasha', 'Dasha', 'Alisa’s friend'], ['pina', 'Signora Pina', 'Alisa’s landlady'], ['francesca', 'Francesca', 'gives Alisa jobs'], ['matteo', 'Matteo', 'Lorenzo’s assistant'], ['beppe', 'Beppe', 'vineyard worker at Marchelli’s'], ['federico', 'Federico', 'Giulia’s friend']],
         qhint: '', read: 'Read the excerpt →', qmark: 'Has a quote from the book'
       }
     },
@@ -181,6 +181,49 @@
     }
   };
 
+  var QVO = {
+    ru: {
+      vera: ["Она всегда говорила, что если русская женщина над тобой смеётся, это ещё не худшее. Худшее, когда она тебя не замечает.", "VOCE · глава 1, мысли Лоренцо", '/book/voce'],
+      otec: ["Этот мальчик всё слышит и ничего не говорит, из него выйдет или поэт, или шпион.", "VOCE · глава 7, слова Беппе об отце Лоренцо", ''],
+      mother: ["Лоренцо, давай продадим. Ты не обязан жить его жизнью.", "VOCE · глава 16, слова мамы Лоренцо", ''],
+      giulia: ["…я думала, ты выше.", "VOCE · глава 7, слова Джулии Алисе", ''],
+      lorenzo: ["Веснушка падает. Причём регулярно. С лестниц, на винограднике, в коридорах.", "VOCE · глава 12", ''],
+      mama: ["Мама болеет, у неё сердце, ей нельзя работать полную ставку.", "VOCE · глава 7, слова Алисы о маме", ''],
+      vanya: ["Он никогда не был за границей, я коплю ему на билет.", "VOCE · глава 7, слова Алисы о брате", ''],
+      alisa: ["Моя хозяйка кричит на сковородку.", "VOCE · глава 8", ''],
+      somov: ["Да кто тут поймёт? Переводчица наша.", "VOCE · глава 1", '/book/voce'],
+      igor: ["Может, правда в банк звонит?", "VOCE · глава 14", ''],
+      pavel: ["Я работаю с ним шесть лет. Есть вещи, которые он делает, когда кто-то ему мешает. Не на переговорах, потом.", "VOCE · глава 11, слова Павла о Сомове", ''],
+      arkady: ["Полтора года. По обмену.", "VOCE · глава 12", ''],
+      dasha: ["Я вела таблицу. И я сейчас не буду говорить «я же говорила», хотя очень хочется.", "VOCE · глава 10", ''],
+      pina: ["Мужчины врут всегда, когда боятся. Вопрос в том, чего он боялся.", "VOCE · глава 11", ''],
+      francesca: ["Весь! Переговоры, русские партнёры, винная компания, очень серьёзно.", "VOCE · глава 1", '/book/voce'],
+      matteo: ["Что-то не так, синьор?", "VOCE · глава 4", ''],
+      beppe: ["Винодел. Это между поэтом и шпионом.", "VOCE · глава 7, слова Беппе о Лоренцо", ''],
+      federico: ["Римский. Откуда у тебя римский?", "VOCE · глава 8", '']
+    },
+    en: {
+      vera: ["She always said that if a Russian woman laughs at you, that is not the worst of it. The worst is when she doesn't notice you at all.", "VOCE · chapter 1, mind of Lorenzo", ''],
+      otec: ["This boy hears everything and says nothing. He'll turn out either a poet or a spy.", "VOCE · chapter 7, Beppe on Lorenzo's father", ''],
+      mother: ["Lorenzo, let's sell. You don't have to live his life.", "VOCE · chapter 16, Lorenzo's mother", ''],
+      giulia: ["…I thought you'd be taller.", "VOCE · chapter 7, Giulia to Alisa", ''],
+      lorenzo: ["Freckle falls. Regularly, in fact. Off stairs, in the vineyard, in corridors.", "VOCE · chapter 12", ''],
+      mama: ["Mum is ill, it's her heart, she can't work full time.", "VOCE · chapter 7, Alisa about her mother", ''],
+      vanya: ["He has never been abroad, I'm saving up for his ticket.", "VOCE · chapter 7, Alisa about her brother", ''],
+      alisa: ["My landlady shouts at the frying pan.", "VOCE · chapter 8", ''],
+      somov: ["Who's going to understand? Our translator.", "VOCE · chapter 1", ''],
+      igor: ["Maybe he really is calling the bank?", "VOCE · chapter 14", ''],
+      pavel: ["I've worked with him for six years. There are things he does when someone gets in his way. Not at the negotiations, later.", "VOCE · chapter 11, Pavel on Somov", ''],
+      arkady: ["A year and a half. On an exchange.", "VOCE · chapter 12", ''],
+      dasha: ["I kept a spreadsheet. And I won't say “I told you so” right now, though I really want to.", "VOCE · chapter 10", ''],
+      pina: ["Men always lie when they're afraid. The question is what he was afraid of.", "VOCE · chapter 11", ''],
+      francesca: ["All of it! Negotiations, Russian partners, a wine company, very serious.", "VOCE · chapter 1", ''],
+      matteo: ["Is something wrong, signore?", "VOCE · chapter 4", ''],
+      beppe: ["A winemaker. That's somewhere between a poet and a spy.", "VOCE · chapter 7, Beppe on Lorenzo", ''],
+      federico: ["Roman. Where did you get a Roman accent?", "VOCE · chapter 8", '']
+    }
+  };
+
   function mk(tag, cls, text) {
     var n = document.createElement(tag);
     if (cls) n.className = cls;
@@ -193,7 +236,7 @@
     var T = TREES[book] && (EN ? TREES[book].en : TREES[book].ru);
     if (!T) return;
     var hasQuotes = true;
-    var Q = book === 'voce' ? {} : book === 'venezia' ? (EN ? QV.en : QV.ru) : book === 'vinculum' ? (EN ? QVIN.en : QVIN.ru) : (EN ? QUOTES.en : QUOTES.ru);
+    var Q = book === 'voce' ? (EN ? QVO.en : QVO.ru) : book === 'venezia' ? (EN ? QV.en : QV.ru) : book === 'vinculum' ? (EN ? QVIN.en : QVIN.ru) : (EN ? QUOTES.en : QUOTES.ru);
     var TT = T;
     var PH = book === 'venezia' ? { nessa: 1, damiano: 1, kristian: 1, bepi: 1, anselmo: 1, ottavio: 1, lucia: 1, giorgio: 1, marco: 1, beatrice: 1, bellini: 1 } : book === 'vesper' ? { cassian: 1, adrian: 1, isabella: 1, dupont: 1, vargas: 1, caspar: 1, jozef: 1, kowalski: 1, vittorio: 1, artur: 1, donato: 1, salvatore: 1, ciccio: 1, maximilian: 1 } : book === 'vinculum' ? { adrian: 1, isabella: 1, vittorio: 1 } : {};
     root.innerHTML = '';
@@ -280,8 +323,7 @@
         bq.appendChild(mk('p', null, '\u00ab' + q[0] + '\u00bb'));
         bq.appendChild(mk('cite', null, q[1]));
         inner.appendChild(bq);
-        var a = mk('a', 'vt-pr', TT.read); a.href = q[2];
-        inner.appendChild(a);
+        if (q[2]) { var a = mk('a', 'vt-pr', TT.read); a.href = q[2]; inner.appendChild(a); }
         if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
       });
     }
