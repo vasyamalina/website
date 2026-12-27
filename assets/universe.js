@@ -231,6 +231,7 @@
         var tone = cd[cd.length - 1], noAr = tone.charAt(0) === '~';
         if (noAr) tone = tone.slice(1);
         if (i && !noAr) grp.appendChild(mk('div', 'vt-ar', '↓'));
+        if (i && noAr) grp.appendChild(mk('div', 'vt-gap'));
         grp.appendChild(card(cd.slice(0, -1).length === 3 ? cd : cd, tone, true));
       });
       col.appendChild(grp);
