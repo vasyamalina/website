@@ -55,9 +55,9 @@
       ru: {
         legend: 'история, которая началась с голоса', others: 'Остальные герои', t12: 1,
         cols: [
-          { title: 'Семья Марчелли', cards: [['vera', 'Вера', 'бабушка', 'tl'], ['otec', 'Отец Лоренцо', 'умер', 'in'], ['mother', 'Мама Лоренцо', 'во Флоренции', '~in'], ['giulia', 'Джулия', 'сестра', 'in'], ['lorenzo', 'Лоренцо Марчелли', 'винодел', '~hot']] },
+          { title: 'Семья Марчелли', cards: [['vera', 'Вера', 'бабушка', 'tl'], ['otec', 'Отец Лоренцо', 'умер', 'tl'], ['mother', 'Мама Лоренцо', 'во Флоренции', '~tl'], ['giulia', 'Джулия', 'сестра', 'tl'], ['lorenzo', 'Лоренцо Марчелли', 'винодел', '~hot']] },
           { title: 'Семья Воронцовых', cards: [['mama', 'Мама Алисы', 'из Самары', 'in'], ['vanya', 'Ваня', 'брат', 'in'], ['alisa', 'Алиса Воронцова', 'переводчица', '~hot']] },
-          { title: 'Люди Сомова', cards: [['somov', 'Виктор Сомов', 'ресторатор из Москвы', 'cu'], ['igor', 'Игорь', 'финдиректор', '~in'], ['pavel', 'Павел', 'юрист', '~in'], ['arkady', 'Аркадий', 'переводчик', '~in']] }
+          { title: 'Люди Сомова', cards: [['somov', 'Виктор Сомов', 'ресторатор из Москвы', 'cu'], ['igor', 'Игорь', 'финдиректор', '~cu'], ['pavel', 'Павел', 'юрист', '~cu'], ['arkady', 'Аркадий', 'переводчик', '~cu']] }
         ],
         other: [['dasha', 'Даша', 'подруга Алисы'], ['pina', 'Синьора Пина', 'хозяйка квартиры'], ['francesca', 'Франческа', 'даёт заказы'], ['matteo', 'Маттео', 'ассистент'], ['beppe', 'Беппе', 'виноградарь'], ['federico', 'Федерико', 'гость']],
         qhint: '', read: 'Читать отрывок →', qmark: 'Есть цитата из книги'
@@ -65,9 +65,9 @@
       en: {
         legend: 'a story that began with a voice', others: 'Everyone else', t12: 1,
         cols: [
-          { title: 'House of Marchelli', cards: [['vera', 'Vera', 'grandmother', 'tl'], ['otec', 'Lorenzo’s father', 'died', 'in'], ['mother', 'Lorenzo’s mother', 'in Florence', '~in'], ['giulia', 'Giulia', 'sister', 'in'], ['lorenzo', 'Lorenzo Marchelli', 'winemaker', '~hot']] },
+          { title: 'House of Marchelli', cards: [['vera', 'Vera', 'grandmother', 'tl'], ['otec', 'Lorenzo’s father', 'died', 'tl'], ['mother', 'Lorenzo’s mother', 'in Florence', '~tl'], ['giulia', 'Giulia', 'sister', 'tl'], ['lorenzo', 'Lorenzo Marchelli', 'winemaker', '~hot']] },
           { title: 'House of Vorontsov', cards: [['mama', 'Alisa’s mother', 'from Samara', 'in'], ['vanya', 'Vanya', 'brother', 'in'], ['alisa', 'Alisa Vorontsova', 'translator', '~hot']] },
-          { title: 'Somov’s people', cards: [['somov', 'Viktor Somov', 'restaurateur from Moscow', 'cu'], ['igor', 'Igor', 'finance director', '~in'], ['pavel', 'Pavel', 'lawyer', '~in'], ['arkady', 'Arkady', 'translator', '~in']] }
+          { title: 'Somov’s people', cards: [['somov', 'Viktor Somov', 'restaurateur from Moscow', 'cu'], ['igor', 'Igor', 'finance director', '~cu'], ['pavel', 'Pavel', 'lawyer', '~cu'], ['arkady', 'Arkady', 'translator', '~cu']] }
         ],
         other: [['dasha', 'Dasha', 'Alisa’s friend'], ['pina', 'Signora Pina', 'landlady'], ['francesca', 'Francesca', 'gives her jobs'], ['matteo', 'Matteo', 'assistant'], ['beppe', 'Beppe', 'vineyard worker'], ['federico', 'Federico', 'guest']],
         qhint: '', read: 'Read the excerpt →', qmark: 'Has a quote from the book'
@@ -77,9 +77,9 @@
       ru: {
         legend: 'любовный треугольник', others: 'Не родственники',
         cols: [
-          { title: 'Семья Уолтер', cards: [['giorgio', 'Джорджо Уолтер', 'отец', 'in'], ['damiano', 'Дамиано Уолтер', 'сын', 'hot']] },
+          { title: 'Семья Уолтер', cards: [['giorgio', 'Джорджо Уолтер', 'отец', 'tl'], ['damiano', 'Дамиано Уолтер', 'сын', 'hot']] },
           { title: 'Семья Ланди-Вейн', cards: [['lucia', 'Лючия Ланди', 'и муж, мистер Вейн', 'in'], ['nessa', 'Несса Ланди-Вейн', 'дочь', 'hot']] },
-          { title: 'Семья Брандолин', cards: [['ottavio', 'Оттавио Брандолин', 'дед, Нотариус', 'in'], ['beatrice', 'Беатриче', 'дочь, 1973–1994', 'in'], ['kristian', 'Кристиан Ноэл', 'сын, внук Брандолина', 'hot']] }
+          { title: 'Семья Брандолин', cards: [['ottavio', 'Оттавио Брандолин', 'дед, Нотариус', 'cu'], ['beatrice', 'Беатриче', 'дочь, 1973–1994', 'cu'], ['kristian', 'Кристиан Ноэл', 'сын, внук Брандолина', 'hot']] }
         ],
         other: [['marco', 'Марко', 'пекарь в Милане'], ['bepi', 'Бепи', 'лодочник палаццо'], ['anselmo', 'Отец Ансельмо', 'монах Сан-Джорджо'], ['bellini', 'Луиджи Беллини', 'водитель грузовика']],
         read: 'Читать отрывок →', qmark: 'Есть цитата из книги'
@@ -87,9 +87,9 @@
       en: {
         legend: 'love triangle', others: 'Not relatives',
         cols: [
-          { title: 'House of Walter', cards: [['giorgio', 'Giorgio Walter', 'father', 'in'], ['damiano', 'Damiano Walter', 'son', 'hot']] },
+          { title: 'House of Walter', cards: [['giorgio', 'Giorgio Walter', 'father', 'tl'], ['damiano', 'Damiano Walter', 'son', 'hot']] },
           { title: 'House of Landi-Vane', cards: [['lucia', 'Lucia Landi', 'and husband, Mr. Vane', 'in'], ['nessa', 'Nessa Landi-Vane', 'daughter', 'hot']] },
-          { title: 'House of Brandolin', cards: [['ottavio', 'Ottavio Brandolin', 'grandfather, notary', 'in'], ['beatrice', 'Beatrice', 'daughter, 1973–1994', 'in'], ['kristian', 'Christian Noel', 'son, Brandolin’s grandson', 'hot']] }
+          { title: 'House of Brandolin', cards: [['ottavio', 'Ottavio Brandolin', 'grandfather, notary', 'cu'], ['beatrice', 'Beatrice', 'daughter, 1973–1994', 'cu'], ['kristian', 'Christian Noel', 'son, Brandolin’s grandson', 'hot']] }
         ],
         other: [['marco', 'Marco', 'baker in Milan'], ['bepi', 'Beppi', 'palazzo boatman'], ['anselmo', 'Father Anselmo', 'monk of San Giorgio'], ['bellini', 'Luigi Bellini', 'truck driver']],
         read: 'Read the excerpt →', qmark: 'Has a quote from the book'
